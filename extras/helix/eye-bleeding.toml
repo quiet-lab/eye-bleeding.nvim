@@ -1,4 +1,4 @@
-attribute = { fg = "#acff26", modifiers = ["italic"] }
+attribute = { fg = "#acff26" }
 comment = { fg = "#666666", modifiers = ["italic"] }
 "comment.block.documentation" = { fg = "#5a7796", modifiers = ["italic"] }
 constant = { fg = "#ff8800" }
@@ -6,9 +6,9 @@ constant = { fg = "#ff8800" }
 "constant.builtin.boolean" = { fg = "#ff8800" }
 "constant.character" = { fg = "#4ed457" }
 "constant.character.escape" = { fg = "#cf69ff" }
-"constant.numeric" = { fg = "#ff8800" }
-"constant.numeric.float" = { fg = "#ff8800" }
-"constant.numeric.integer" = { fg = "#ff8800" }
+"constant.numeric" = { fg = "#ff8800", modifiers = ["italic"] }
+"constant.numeric.float" = { fg = "#ff8800", modifiers = ["italic"] }
+"constant.numeric.integer" = { fg = "#ff8800", modifiers = ["italic"] }
 constructor = { fg = "#00d4fd" }
 "diagnostic.error" = { underline = { style = "curl" } }
 "diagnostic.hint" = { underline = { style = "curl" } }
@@ -82,7 +82,7 @@ type = { fg = "#00d4fd" }
 "ui.text.info" = { bg = "#0c0c0c", fg = "#bababa" }
 "ui.virtual.inlay-hint" = { bg = "#001312", fg = "#00bab4" }
 "ui.window" = { fg = "#444444", modifiers = ["bold"] }
-variable = { modifiers = ["bold", "italic"] }
+variable = { modifiers = ["bold"] }
 "variable.builtin" = { modifiers = ["bold"] }
 "variable.other.member" = { fg = "#2fbab6" }
 "variable.parameter" = { fg = "#ffd500" }

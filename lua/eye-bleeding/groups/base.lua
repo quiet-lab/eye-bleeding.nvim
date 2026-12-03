@@ -85,6 +85,8 @@ function M.get(c, opts)
     Identifier                  = { fg = c.magenta, style = opts.styles.variables }, -- (preferred) any variable name
     Italic                      = { italic = true, fg = c.fg }, -- (preferred) any italic text
     Keyword                     = { fg = c.cyan, style = opts.styles.keywords }, --  any other keyword
+    Number                      = { fg = c.orange, italic = true }, -- a number constant: 234, 0xff
+    Float                       = "Number", -- a floating point constant: 2.3e10
     Operator                    = { fg = c.blue5 }, -- "sizeof", "+", "*", etc.
     PreProc                     = { fg = c.cyan }, -- (preferred) generic Preprocessor
     Special                     = { fg = c.blue1 }, -- (preferred) any special symbol

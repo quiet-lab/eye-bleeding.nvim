@@ -46,7 +46,7 @@ require("eye-bleeding").setup({
   terminal_colors = true, -- цвета `:terminal`
   styles = {
     comments = { italic = true }, -- любое значение attr-list из `:help nvim_set_hl`
-    keywords = { italic = true },
+    keywords = {},
     functions = {},
     variables = {},
     sidebars = "dark", -- "dark", "transparent" или "normal"

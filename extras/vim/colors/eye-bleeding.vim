@@ -87,7 +87,7 @@ hi IlluminatedWordText guibg=#444444
 hi IlluminatedWordWrite guibg=#444444
 hi IncSearch guibg=#ff8800 guifg=#000000
 hi Italic gui=italic guibg=NONE guifg=#bababa
-hi Keyword gui=italic guibg=NONE guifg=#00fafa
+hi Keyword guibg=NONE guifg=#00fafa
 hi LineNr guibg=NONE guifg=#444444
 hi LineNrAbove guibg=NONE guifg=#444444
 hi LineNrBelow guibg=NONE guifg=#444444
@@ -194,6 +194,7 @@ hi Normal guibg=#000000 guifg=#bababa
 hi NormalFloat guibg=#0c0c0c guifg=#bababa
 hi NormalNC guibg=#000000 guifg=#bababa
 hi NormalSB guibg=#0c0c0c guifg=#959595
+hi Number gui=italic guibg=NONE guifg=#ff8800
 hi Operator guibg=NONE guifg=#2feaea
 hi Pmenu guibg=#0c0c0c guifg=#bababa
 hi PmenuMatch guibg=#0c0c0c guifg=#00d4fd
@@ -272,6 +273,7 @@ hi qfFileName guibg=NONE guifg=#00aeff
 hi qfLineNr guibg=NONE guifg=#7a7a7a
 hi! link CurSearch IncSearch
 hi! link Delimiter Special
+hi! link Float Number
 hi! link FzfLuaCursor IncSearch
 hi! link FzfLuaFilePart FzfLuaFzfNormal
 hi! link FzfLuaFzfCursorLine Visual

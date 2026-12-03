@@ -83,8 +83,7 @@ local colors = {
 local highlights = {
   ["@annotation"] = "PreProc",
   ["@attribute"] = {
-    fg = "#acff26",
-    italic = true
+    fg = "#acff26"
   },
   ["@attribute.builtin"] = {
     bold = true
@@ -165,8 +164,7 @@ local highlights = {
   },
   ["@keyword.coroutine"] = {
     bold = true,
-    fg = "#a1ba23",
-    italic = true
+    fg = "#a1ba23"
   },
   ["@keyword.debug"] = "Debug",
   ["@keyword.directive"] = "PreProc",
@@ -181,8 +179,7 @@ local highlights = {
   },
   ["@keyword.import"] = {
     bold = true,
-    fg = "#66b280",
-    italic = true
+    fg = "#66b280"
   },
   ["@keyword.operator"] = {
     fg = "#cf69ff"
@@ -402,8 +399,7 @@ local highlights = {
   ["@type.definition"] = "Typedef",
   ["@type.qualifier"] = "@keyword",
   ["@variable"] = {
-    bold = true,
-    italic = true
+    bold = true
   },
   ["@variable.builtin"] = {
     bold = true
@@ -1054,6 +1050,7 @@ local highlights = {
     bold = true,
     fg = "#bababa"
   },
+  Float = "Number",
   FloatBorder = {
     bg = "#0c0c0c",
     fg = "#00aaca"
@@ -1275,8 +1272,7 @@ local highlights = {
     italic = true
   },
   Keyword = {
-    fg = "#00fafa",
-    italic = true
+    fg = "#00fafa"
   },
   LazyProgressDone = {
     bold = true,
@@ -2007,6 +2003,10 @@ local highlights = {
   },
   NotifyWARNTitle = {
     fg = "#ffd500"
+  },
+  Number = {
+    fg = "#ff8800",
+    italic = true
   },
   NvimTreeFolderIcon = {
     bg = "NONE",
