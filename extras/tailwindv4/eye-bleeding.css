@@ -37,7 +37,7 @@
   --color-eye-bleeding-fg-gutter: oklch(from #444444 l c h);
   --color-eye-bleeding-fg-sidebar: var(--color-eye-bleeding-fg-dark);
   --color-eye-bleeding-git-add: oklch(from #66b280 l c h);
-  --color-eye-bleeding-git-change: oklch(from #5a7796 l c h);
+  --color-eye-bleeding-git-change: oklch(from #3d7bbd l c h);
   --color-eye-bleeding-git-delete: oklch(from #e62727 l c h);
   --color-eye-bleeding-git-ignore: var(--color-eye-bleeding-dark3);
   --color-eye-bleeding-green: oklch(from #4ed457 l c h);

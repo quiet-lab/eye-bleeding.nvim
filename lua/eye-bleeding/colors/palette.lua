@@ -43,7 +43,7 @@ local ret = {
   yellow         = "#ffd500",
   git = {
     add    = "#66b280",
-    change = "#5a7796",
+    change = "#3d7bbd",
     delete = Util.blend("#ff2b2b", 0.9, bg),
   },
 }

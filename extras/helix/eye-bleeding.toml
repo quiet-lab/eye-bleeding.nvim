@@ -1,6 +1,6 @@
 attribute = { fg = "#acff26" }
 comment = { fg = "#666666", modifiers = ["italic"] }
-"comment.block.documentation" = { fg = "#5a7796", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "#3d7bbd", modifiers = ["italic"] }
 constant = { fg = "#ff8800" }
 "constant.builtin" = { fg = "#4ed457", modifiers = ["bold"] }
 "constant.builtin.boolean" = { fg = "#ff8800" }
@@ -9,12 +9,12 @@ constant = { fg = "#ff8800" }
 "constant.numeric" = { fg = "#ff8800", modifiers = ["italic"] }
 "constant.numeric.float" = { fg = "#ff8800", modifiers = ["italic"] }
 "constant.numeric.integer" = { fg = "#ff8800", modifiers = ["italic"] }
-constructor = { fg = "#00d4fd" }
+constructor = { fg = "#ffd500" }
 "diagnostic.error" = { underline = { style = "curl" } }
 "diagnostic.hint" = { underline = { style = "curl" } }
 "diagnostic.info" = { underline = { style = "curl" } }
 "diagnostic.warning" = { underline = { style = "curl" } }
-"diff.delta" = { bg = "#00090d", fg = "#5a7796" }
+"diff.delta" = { bg = "#00090d", fg = "#3d7bbd" }
 "diff.delta.moved" = { fg = "#00aeff" }
 "diff.minus" = { bg = "#400404", fg = "#e62727" }
 "diff.plus" = { bg = "#002826", fg = "#66b280" }
@@ -22,7 +22,7 @@ error = { fg = "#ff0f0f" }
 function = { fg = "#00aeff" }
 "function.builtin" = { fg = "#4ed457", modifiers = ["bold"] }
 "function.macro" = { fg = "#ff0303", modifiers = ["bold"] }
-"function.method" = { fg = "#00aeff" }
+"function.method" = { fg = "#4ed457" }
 "function.special" = { fg = "#00fafa" }
 hint = { fg = "#00bab4" }
 info = { fg = "#00bab4" }
@@ -51,17 +51,17 @@ label = { fg = "#00aeff" }
 "markup.raw" = { fg = "#4ed457" }
 "markup.raw.inline" = { bg = "#4d4d4d", fg = "#00aeff" }
 "markup.strikethrough" = { modifiers = ["crossed_out"] }
-namespace = { fg = "#00fafa" }
+namespace = { fg = "#bababa" }
 operator = { fg = "#2feaea" }
 special = { fg = "#00d4fd" }
 string = { fg = "#4ed457" }
 "string.regexp" = { fg = "#ff5999" }
 "string.special" = { fg = "#00d4fd" }
 tag = { fg = "#cf69ff" }
-type = { fg = "#00d4fd" }
-"type.builtin" = { fg = "#00aaca" }
-"type.enum" = { fg = "#ffd500" }
-"type.enum.variant" = { fg = "#ff8800" }
+type = { fg = "#ffd500" }
+"type.builtin" = { fg = "#ffd500", modifiers = ["bold"] }
+"type.enum" = 
+"type.enum.variant" = { fg = "#ff8800", modifiers = ["bold"] }
 "ui.background" = { bg = "bg" }
 "ui.bufferline.active" = { bg = "bg_visual", fg = "fg" }
 "ui.cursor" = { bg = "#bababa", fg = "#000000" }
@@ -84,8 +84,8 @@ type = { fg = "#00d4fd" }
 "ui.window" = { fg = "#444444", modifiers = ["bold"] }
 variable = { modifiers = ["bold"] }
 "variable.builtin" = { modifiers = ["bold"] }
-"variable.other.member" = { fg = "#2fbab6" }
-"variable.parameter" = { fg = "#ffd500" }
+"variable.other.member" = { fg = "#bababa" }
+"variable.parameter" = { fg = "#bababa" }
 warning = { fg = "#ffd500" }
 
 [palette]
@@ -124,7 +124,7 @@ fg_float = "#bababa"
 fg_gutter = "#444444"
 fg_sidebar = "#959595"
 "git.add" = "#66b280"
-"git.change" = "#5a7796"
+"git.change" = "#3d7bbd"
 "git.delete" = "#e62727"
 "git.ignore" = "#555555"
 green = "#4ed457"

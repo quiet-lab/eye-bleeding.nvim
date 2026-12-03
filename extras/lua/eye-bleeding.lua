@@ -38,7 +38,7 @@ local colors = {
   fg_sidebar = "#959595",
   git = {
     add = "#66b280",
-    change = "#5a7796",
+    change = "#3d7bbd",
     delete = "#e62727",
     ignore = "#555555"
   },
@@ -96,6 +96,11 @@ local highlights = {
     fg = "#666666",
     italic = true
   },
+  ["@comment.documentation"] = {
+    fg = "#666666",
+    italic = true,
+    nocombine = true
+  },
   ["@comment.error"] = {
     bold = true,
     fg = "#ff2b2b"
@@ -106,6 +111,7 @@ local highlights = {
   ["@comment.info"] = {
     fg = "#00bab4"
   },
+  ["@comment.luadoc"] = "@comment",
   ["@comment.note"] = {
     bold = true,
     fg = "#bababa"
@@ -119,14 +125,22 @@ local highlights = {
     fg = "#e86c00"
   },
   ["@constant"] = {
+    bold = true,
     fg = "#ff8800"
   },
   ["@constant.builtin"] = {
     bold = true,
     fg = "#4ed457"
   },
+  ["@constant.builtin.luadoc"] = "@comment",
+  ["@constant.comment"] = "@comment",
   ["@constant.macro"] = "Define",
   ["@constructor"] = {
+    fg = "#ffd500",
+    italic = true,
+    nocombine = true
+  },
+  ["@constructor.lua"] = {
     fg = "#cf69ff"
   },
   ["@constructor.tsx"] = {
@@ -136,24 +150,43 @@ local highlights = {
   ["@diff.minus"] = "DiffDelete",
   ["@diff.plus"] = "DiffAdd",
   ["@function"] = {
-    fg = "#4ed457"
+    fg = "#4ed457",
+    nocombine = true
   },
   ["@function.builtin"] = {
     bold = true,
     fg = "#4ed457"
   },
+  ["@function.builtin.dunder"] = {
+    bold = true,
+    fg = "#4ed457",
+    nocombine = true
+  },
+  ["@function.builtin.dunder.call"] = {
+    bold = true,
+    fg = "#4ed457",
+    italic = true,
+    nocombine = true
+  },
   ["@function.call"] = {
     fg = "#4ed457",
-    italic = true
+    italic = true,
+    nocombine = true
   },
+  ["@function.jsdoc"] = "@comment",
   ["@function.macro"] = {
     bold = true,
     fg = "#ff0303"
   },
-  ["@function.method"] = "Function",
+  ["@function.macro.luadoc"] = "@comment",
+  ["@function.method"] = {
+    fg = "#4ed457",
+    nocombine = true
+  },
   ["@function.method.call"] = {
     fg = "#4ed457",
-    italic = true
+    italic = true,
+    nocombine = true
   },
   ["@keyword"] = {
     bold = true
@@ -166,6 +199,7 @@ local highlights = {
     bold = true,
     fg = "#a1ba23"
   },
+  ["@keyword.coroutine.luadoc"] = "@comment",
   ["@keyword.debug"] = "Debug",
   ["@keyword.directive"] = "PreProc",
   ["@keyword.directive.define"] = "Define",
@@ -177,10 +211,15 @@ local highlights = {
     bold = true,
     fg = "#4ed457"
   },
+  ["@keyword.function.luadoc"] = "@comment",
   ["@keyword.import"] = {
     bold = true,
     fg = "#66b280"
   },
+  ["@keyword.import.luadoc"] = "@comment",
+  ["@keyword.jsdoc"] = "@comment",
+  ["@keyword.luadoc"] = "@comment",
+  ["@keyword.modifier.luadoc"] = "@comment",
   ["@keyword.operator"] = {
     fg = "#cf69ff"
   },
@@ -192,6 +231,7 @@ local highlights = {
     bold = true,
     fg = "#ff29c6"
   },
+  ["@keyword.return.luadoc"] = "@comment",
   ["@keyword.storage"] = "StorageClass",
   ["@keyword.type"] = {
     bold = true,
@@ -201,22 +241,23 @@ local highlights = {
     fg = "#00aeff"
   },
   ["@lsp.type.boolean"] = "@boolean",
-  ["@lsp.type.builtinType"] = "@type.builtin",
+  ["@lsp.type.builtinType"] = {},
+  ["@lsp.type.class"] = {},
   ["@lsp.type.comment"] = "@comment",
   ["@lsp.type.decorator"] = "@attribute",
   ["@lsp.type.deriveHelper"] = "@attribute",
-  ["@lsp.type.enum"] = "@type",
+  ["@lsp.type.enum"] = {},
   ["@lsp.type.enumMember"] = "@constant",
   ["@lsp.type.escapeSequence"] = "@string.escape",
   ["@lsp.type.formatSpecifier"] = "@markup.list",
+  ["@lsp.type.function"] = {},
   ["@lsp.type.generic"] = "@variable",
-  ["@lsp.type.interface"] = {
-    fg = "#38cce9"
-  },
+  ["@lsp.type.interface"] = {},
   ["@lsp.type.keyword"] = "@keyword",
   ["@lsp.type.lifetime"] = "@keyword.storage",
+  ["@lsp.type.method"] = {},
   ["@lsp.type.namespace"] = "@module",
-  ["@lsp.type.namespace.python"] = "@variable",
+  ["@lsp.type.namespace.python"] = "@module",
   ["@lsp.type.number"] = "@number",
   ["@lsp.type.operator"] = "@operator",
   ["@lsp.type.parameter"] = "@variable.parameter",
@@ -224,30 +265,33 @@ local highlights = {
   ["@lsp.type.selfKeyword"] = "@variable.builtin",
   ["@lsp.type.selfTypeKeyword"] = "@variable.builtin",
   ["@lsp.type.string"] = "@string",
-  ["@lsp.type.typeAlias"] = "@type.definition",
+  ["@lsp.type.struct"] = {},
+  ["@lsp.type.type"] = {},
+  ["@lsp.type.typeAlias"] = {},
+  ["@lsp.type.typeParameter"] = {},
   ["@lsp.type.unresolvedReference"] = {
     sp = "#ff0f0f",
     undercurl = true
   },
   ["@lsp.type.variable"] = {},
-  ["@lsp.typemod.class.defaultLibrary"] = "@type.builtin",
-  ["@lsp.typemod.enum.defaultLibrary"] = "@type.builtin",
+  ["@lsp.typemod.class.defaultLibrary"] = {},
+  ["@lsp.typemod.enum.defaultLibrary"] = {},
   ["@lsp.typemod.enumMember.defaultLibrary"] = "@constant.builtin",
+  ["@lsp.typemod.function.declaration"] = {},
   ["@lsp.typemod.function.defaultLibrary"] = "@function.builtin",
+  ["@lsp.typemod.function.definition"] = {},
   ["@lsp.typemod.keyword.async"] = "@keyword.coroutine",
   ["@lsp.typemod.keyword.injected"] = "@keyword",
   ["@lsp.typemod.macro.defaultLibrary"] = "@function.builtin",
+  ["@lsp.typemod.method.declaration"] = {},
   ["@lsp.typemod.method.defaultLibrary"] = "@function.builtin",
+  ["@lsp.typemod.method.definition"] = {},
   ["@lsp.typemod.operator.injected"] = "@operator",
   ["@lsp.typemod.string.injected"] = "@string",
-  ["@lsp.typemod.struct.defaultLibrary"] = "@type.builtin",
-  ["@lsp.typemod.type.defaultLibrary"] = {
-    fg = "#00aaca"
-  },
-  ["@lsp.typemod.typeAlias.defaultLibrary"] = {
-    fg = "#00aaca"
-  },
-  ["@lsp.typemod.variable.callable"] = "@function",
+  ["@lsp.typemod.struct.defaultLibrary"] = {},
+  ["@lsp.typemod.type.defaultLibrary"] = {},
+  ["@lsp.typemod.typeAlias.defaultLibrary"] = {},
+  ["@lsp.typemod.variable.callable"] = {},
   ["@lsp.typemod.variable.defaultLibrary"] = "@variable.builtin",
   ["@lsp.typemod.variable.injected"] = "@variable",
   ["@lsp.typemod.variable.static"] = "@constant",
@@ -335,32 +379,52 @@ local highlights = {
   ["@markup.underline"] = {
     underline = true
   },
-  ["@module"] = "Include",
-  ["@module.builtin"] = {
-    fg = "#ff2b2b"
+  ["@module"] = {
+    fg = "#bababa",
+    nocombine = true
   },
+  ["@module.builtin"] = {
+    fg = "#bababa",
+    nocombine = true
+  },
+  ["@module.luadoc"] = "@comment",
   ["@namespace.builtin"] = "@variable.builtin",
-  ["@none"] = {},
+  ["@none"] = {
+    fg = "#bababa",
+    nocombine = true
+  },
   ["@number"] = "Number",
+  ["@number.comment"] = "@comment",
   ["@number.float"] = "Float",
+  ["@number.luadoc"] = "@comment",
   ["@operator"] = {
     fg = "#2feaea"
   },
+  ["@operator.luadoc"] = "@comment",
   ["@property"] = {
-    fg = "#2fbab6"
+    fg = "#bababa",
+    nocombine = true
   },
+  ["@property.jsdoc"] = "@comment",
   ["@punctuation"] = {
     bold = true
   },
   ["@punctuation.bracket"] = {
     bold = true
   },
+  ["@punctuation.bracket.comment"] = "@comment",
+  ["@punctuation.bracket.jsdoc"] = "@comment",
+  ["@punctuation.bracket.luadoc"] = "@comment",
   ["@punctuation.delimiter"] = {
     fg = "#2feaea"
   },
+  ["@punctuation.delimiter.comment"] = "@comment",
+  ["@punctuation.delimiter.jsdoc"] = "@comment",
+  ["@punctuation.delimiter.luadoc"] = "@comment",
   ["@punctuation.special"] = {
     fg = "#2feaea"
   },
+  ["@punctuation.special.luadoc"] = "@comment",
   ["@punctuation.special.markdown"] = {
     fg = "#ff8800"
   },
@@ -369,17 +433,22 @@ local highlights = {
     italic = true
   },
   ["@string.documentation"] = {
-    fg = "#5a7796",
+    fg = "#3d7bbd",
     italic = true
   },
   ["@string.escape"] = {
     fg = "#cf69ff"
   },
+  ["@string.luadoc"] = "@comment",
   ["@string.regexp"] = {
     fg = "#ff5999"
   },
+  ["@string.special.path.luadoc"] = "@comment",
+  ["@string.special.url.comment"] = "@comment",
   ["@tag"] = "Label",
-  ["@tag.attribute"] = "@property",
+  ["@tag.attribute"] = {
+    fg = "#2fbab6"
+  },
   ["@tag.delimiter"] = "Delimiter",
   ["@tag.delimiter.tsx"] = {
     fg = "#007ab3"
@@ -391,12 +460,21 @@ local highlights = {
     fg = "#ff2b2b"
   },
   ["@type"] = {
-    fg = "#ffd500"
+    fg = "#ffd500",
+    nocombine = true
   },
   ["@type.builtin"] = {
-    fg = "#00aaca"
+    bold = true,
+    fg = "#ffd500",
+    nocombine = true
   },
-  ["@type.definition"] = "Typedef",
+  ["@type.builtin.luadoc"] = "@comment",
+  ["@type.definition"] = {
+    fg = "#ffd500",
+    nocombine = true
+  },
+  ["@type.jsdoc"] = "@comment",
+  ["@type.luadoc"] = "@comment",
   ["@type.qualifier"] = "@keyword",
   ["@variable"] = {
     bold = true
@@ -404,15 +482,27 @@ local highlights = {
   ["@variable.builtin"] = {
     bold = true
   },
-  ["@variable.member"] = {
-    fg = "#2fbab6"
+  ["@variable.builtin.dunder"] = {
+    bold = true,
+    fg = "#bababa",
+    nocombine = true
   },
+  ["@variable.builtin.luadoc"] = "@comment",
+  ["@variable.jsdoc"] = "@comment",
+  ["@variable.luadoc"] = "@comment",
+  ["@variable.member"] = {
+    fg = "#bababa",
+    nocombine = true
+  },
+  ["@variable.member.luadoc"] = "@comment",
   ["@variable.parameter"] = {
-    fg = "#ffd500"
+    fg = "#bababa"
   },
   ["@variable.parameter.builtin"] = {
-    fg = "#f1d025"
+    fg = "#bababa"
   },
+  ["@variable.parameter.jsdoc"] = "@comment",
+  ["@variable.parameter.luadoc"] = "@comment",
   ALEErrorSign = {
     fg = "#ff0f0f"
   },
@@ -584,7 +674,7 @@ local highlights = {
   },
   BufferAlternateCHANGED = {
     bg = "#444444",
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   BufferAlternateDELETED = {
     bg = "#444444",
@@ -632,7 +722,7 @@ local highlights = {
   },
   BufferCurrentCHANGED = {
     bg = "#000000",
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   BufferCurrentDELETED = {
     bg = "#000000",
@@ -680,7 +770,7 @@ local highlights = {
   },
   BufferInactiveCHANGED = {
     bg = "#0b0b0b",
-    fg = "#485f78"
+    fg = "#316297"
   },
   BufferInactiveDELETED = {
     bg = "#0b0b0b",
@@ -719,7 +809,7 @@ local highlights = {
     fg = "#ccaa00"
   },
   BufferLineIndicatorSelected = {
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   BufferOffset = {
     bg = "#0c0c0c",
@@ -743,7 +833,7 @@ local highlights = {
   },
   BufferVisibleCHANGED = {
     bg = "#0c0c0c",
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   BufferVisibleDELETED = {
     bg = "#0c0c0c",
@@ -1116,10 +1206,10 @@ local highlights = {
     fg = "#66b280"
   },
   GitGutterChange = {
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   GitGutterChangeLineNr = {
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   GitGutterDelete = {
     fg = "#e62727"
@@ -1131,7 +1221,7 @@ local highlights = {
     fg = "#66b280"
   },
   GitSignsChange = {
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   GitSignsDelete = {
     fg = "#e62727"
@@ -1170,7 +1260,7 @@ local highlights = {
     fg = "#555555"
   },
   GrugFarResultsChangeIndicator = {
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   GrugFarResultsHeader = {
     fg = "#ff8800"
@@ -1443,7 +1533,7 @@ local highlights = {
     fg = "#66b280"
   },
   MiniDiffSignChange = {
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   MiniDiffSignDelete = {
     fg = "#e62727"
@@ -2016,7 +2106,7 @@ local highlights = {
     fg = "#e62727"
   },
   NvimTreeGitDirty = {
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   NvimTreeGitNew = {
     fg = "#66b280"
@@ -2273,7 +2363,7 @@ local highlights = {
     fg = "#66b280"
   },
   SidekickSignChange = {
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   SidekickSignDelete = {
     fg = "#e62727"
@@ -2591,7 +2681,7 @@ local highlights = {
     fg = "#959595"
   },
   Type = {
-    fg = "#00d4fd"
+    fg = "#ffd500"
   },
   Underlined = {
     underline = true
@@ -2717,7 +2807,7 @@ local highlights = {
   },
   diffChanged = {
     bg = "#00090d",
-    fg = "#5a7796"
+    fg = "#3d7bbd"
   },
   diffFile = {
     fg = "#00aeff"

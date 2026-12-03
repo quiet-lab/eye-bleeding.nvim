@@ -141,7 +141,26 @@ def scale(values: list[float], factor=RATIO) -> list[float]:
     return [v * factor for v in values if v != 0.5]
 
 
+__bar__ = 1
+
+
+class Probe:
+    """Многострочная строка документации.
+
+    Содержит \n управляющую последовательность и `код`.
+    """
+
+    __slots__ = ("a",)
+
+    def __foo__(self) -> None: ...
+
+    def __repr__(self) -> str:
+        return repr(self.__dict__) + str(self.__class__) + self.__repr__()
+
+
 if __name__ == "__main__":
+    Probe().__foo__()
+    print(__file__, __doc__, None)
     q = Queue.of(Job.parse(b"a\n"), Job("b", None))
     names = [j.name for j in q if isinstance(j.payload, str)]
     with open(osp.join("out", "jobs.txt"), "w") as fh:

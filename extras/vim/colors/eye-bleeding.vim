@@ -70,8 +70,8 @@ hi FzfLuaPreviewTitle guibg=#0c0c0c guifg=#00aaca
 hi FzfLuaTitle guibg=#0c0c0c guifg=#ff8800
 hi GitGutterAdd guibg=NONE guifg=#66b280
 hi GitGutterAddLineNr guibg=NONE guifg=#66b280
-hi GitGutterChange guibg=NONE guifg=#5a7796
-hi GitGutterChangeLineNr guibg=NONE guifg=#5a7796
+hi GitGutterChange guibg=NONE guifg=#3d7bbd
+hi GitGutterChangeLineNr guibg=NONE guifg=#3d7bbd
 hi GitGutterDelete guibg=NONE guifg=#e62727
 hi GitGutterDeleteLineNr guibg=NONE guifg=#e62727
 hi GlyphPalette1 guibg=NONE guifg=#ff0f0f
@@ -106,7 +106,7 @@ hi MiniCursorwordCurrent guibg=#444444
 hi MiniDepsTitleError guibg=#e62727 guifg=#000000
 hi MiniDepsTitleUpdate guibg=#66b280 guifg=#000000
 hi MiniDiffSignAdd guibg=NONE guifg=#66b280
-hi MiniDiffSignChange guibg=NONE guifg=#5a7796
+hi MiniDiffSignChange guibg=NONE guifg=#3d7bbd
 hi MiniDiffSignDelete guibg=NONE guifg=#e62727
 hi MiniFilesFile guibg=NONE guifg=#bababa
 hi MiniFilesTitleFocused gui=bold guibg=#0c0c0c guifg=#00aaca
@@ -226,7 +226,7 @@ hi TabLineFill guibg=#000000
 hi TabLineSel guibg=#00aeff guifg=#000000
 hi Title gui=bold guibg=NONE guifg=#00aeff
 hi Todo guibg=#ffd500 guifg=#000000
-hi Type guibg=NONE guifg=#00d4fd
+hi Type guibg=NONE guifg=#ffd500
 hi Underlined gui=underline guibg=NONE
 hi VertSplit guibg=NONE guifg=#444444
 hi VimwikiHR guibg=NONE guifg=#ffd500
@@ -252,7 +252,7 @@ hi WinSeparator gui=bold guibg=NONE guifg=#444444
 hi debugBreakpoint guibg=#001312 guifg=#00bab4
 hi debugPC guibg=#0c0c0c
 hi diffAdded guibg=#002826 guifg=#66b280
-hi diffChanged guibg=#00090d guifg=#5a7796
+hi diffChanged guibg=#00090d guifg=#3d7bbd
 hi diffFile guibg=NONE guifg=#00aeff
 hi diffIndexLine guibg=NONE guifg=#cf69ff
 hi diffLine guibg=NONE guifg=#666666

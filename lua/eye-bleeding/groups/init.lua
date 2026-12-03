@@ -77,6 +77,21 @@ M.plugins = {
 local me = debug.getinfo(1, "S").source:sub(2)
 me = vim.fn.fnamemodify(me, ":h")
 
+--- Modification times of the files that define groups and colors: an edit of any of them
+--- invalidates the cache.
+---@return string
+function M.sources()
+  local root = vim.fn.fnamemodify(me, ":h")
+  local ret = {} ---@type string[]
+  for _, dir in ipairs({ "groups", "colors" }) do
+    for _, file in ipairs(vim.fn.glob(root .. "/" .. dir .. "/*.lua", false, true)) do
+      local stat = vim.uv.fs_stat(file)
+      ret[#ret + 1] = stat and (stat.mtime.sec .. "." .. stat.mtime.nsec) or "-"
+    end
+  end
+  return table.concat(ret, ",")
+end
+
 --- User decisions from `overrides.lua`. Loaded from disk on every call,
 --- so that an edited file is picked up without restarting Neovim.
 ---@return table<string, vim.api.keyset.highlight>
@@ -151,6 +166,7 @@ function M.setup(colors, opts)
     plugins = names,
     version = Config.version,
     overrides = overrides,
+    sources = M.sources(),
     opts = { transparent = opts.transparent, styles = opts.styles, dim_inactive = opts.dim_inactive },
   }
 

@@ -13,6 +13,7 @@ function M.get(c, opts)
     ["@character.printf"]           = "SpecialChar",
     ["@character.special"]          = "SpecialChar",
     ["@comment"]                    = "Comment",
+    ["@comment.documentation"]      = { fg = c.comment, style = opts.styles.comments, nocombine = true },
     ["@comment.error"]              = { fg = c.error },
     ["@comment.hint"]               = { fg = c.hint },
     ["@comment.info"]               = { fg = c.info },
@@ -23,6 +24,11 @@ function M.get(c, opts)
     ["@constant.builtin"]           = "Special",
     ["@constant.macro"]             = "Define",
     ["@constructor"]                = { fg = c.magenta }, -- For constructor calls and definitions: `= { }` in Lua, and Java constructors.
+    -- queries/python/highlights.scm: special methods and attributes
+    ["@function.builtin.dunder"]    = { fg = c.green, bold = true, nocombine = true }, -- declaration
+    ["@function.builtin.dunder.call"] = { fg = c.green, bold = true, italic = true, nocombine = true }, -- call
+    ["@variable.builtin.dunder"]    = { fg = c.fg, bold = true, nocombine = true }, -- other uses, special attributes
+    ["@constructor.lua"]            = { fg = c.magenta }, -- braces of tables, not class calls
     ["@constructor.tsx"]            = { fg = c.blue1 },
     ["@diff.delta"]                 = "DiffChange",
     ["@diff.minus"]                 = "DiffDelete",
@@ -70,7 +76,7 @@ function M.get(c, opts)
     ["@module"]                     = "Include",
     ["@module.builtin"]             = { fg = c.red }, -- Variable names that are defined by the languages, like `this` or `self`.
     ["@namespace.builtin"]          = "@variable.builtin",
-    ["@none"]                       = {},
+    ["@none"]                       = { fg = c.fg, nocombine = true }, -- interpolations inside strings: plain code, not string
     ["@number"]                     = "Number",
     ["@number.float"]               = "Float",
     ["@operator"]                   = { fg = c.blue5 }, -- For any operator: `+`, but also `->` and `*` in C.
@@ -84,7 +90,7 @@ function M.get(c, opts)
     ["@string.escape"]              = { fg = c.magenta }, -- For escape characters within a string.
     ["@string.regexp"]              = { fg = c.blue6 }, -- For regexes.
     ["@tag"]                        = "Label",
-    ["@tag.attribute"]              = "@property",
+    ["@tag.attribute"]              = { fg = c.green1 },
     ["@tag.delimiter"]              = "Delimiter",
     ["@tag.delimiter.tsx"]          = { fg = Util.blend_bg(c.blue, 0.7) },
     ["@tag.tsx"]                    = { fg = c.red },
@@ -99,6 +105,53 @@ function M.get(c, opts)
     ["@variable.parameter"]         = { fg = c.yellow }, -- For parameters of a function.
     ["@variable.parameter.builtin"] = { fg = Util.blend_fg(c.yellow, 0.8) }, -- For builtin parameters of a function, e.g. "..." or Smali's p[1-99]
   }
+
+  -- The text of a comment is comment text: captures of the languages nested in comments (the `comment`
+  -- parser, luadoc, jsdoc; lists come from their highlights queries) look like `@comment`. The tags
+  -- (`@comment.todo` and the like) keep their own colors.
+  local nested = {
+    comment = { "constant", "number", "punctuation.bracket", "punctuation.delimiter", "string.special.url" },
+    luadoc = {
+      "comment",
+      "constant.builtin",
+      "function.macro",
+      "keyword",
+      "keyword.coroutine",
+      "keyword.function",
+      "keyword.import",
+      "keyword.modifier",
+      "keyword.return",
+      "module",
+      "number",
+      "operator",
+      "punctuation.bracket",
+      "punctuation.delimiter",
+      "punctuation.special",
+      "string",
+      "string.special.path",
+      "type",
+      "type.builtin",
+      "variable",
+      "variable.builtin",
+      "variable.member",
+      "variable.parameter",
+    },
+    jsdoc = {
+      "function",
+      "keyword",
+      "property",
+      "punctuation.bracket",
+      "punctuation.delimiter",
+      "type",
+      "variable",
+      "variable.parameter",
+    },
+  }
+  for lang, captures in pairs(nested) do
+    for _, capture in ipairs(captures) do
+      ret["@" .. capture .. "." .. lang] = "@comment"
+    end
+  end
 
   for i, color in ipairs(c.rainbow) do
     ret["@markup.heading." .. i .. ".markdown"] = { fg = color, bold = true, bg = Util.blend_bg(color, 0.1) }
