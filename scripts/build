@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Генерирует темы для других программ в каталог extras/.
+# Без аргументов — все, иначе — перечисленные (например, `scripts/build kitty tmux`).
+cd "$(dirname "$0")/.." || exit 1
+nvim --headless -u NONE --cmd "set rtp^=$PWD" -l lua/eye-bleeding/extra/init.lua "$@"

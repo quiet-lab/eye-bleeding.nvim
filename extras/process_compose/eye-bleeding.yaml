@@ -1,0 +1,36 @@
+style:
+  name: eye_bleeding
+  body:
+    fgColor: '#bababa'
+    bgColor: '#0c0c0c'
+    secondaryTextColor: '#959595'
+    tertiaryTextColor: '${fg_visual}'
+    borderColor: '#444444'
+  stat_table:
+    keyFgColor: '#ffd500'
+    valueFgColor: '#bababa'
+    logoColor: '#ffd500'
+  proc_table:
+    fgColor: '#00aeff'
+    fgWarning: '#ffd500'
+    fgPending: '#555555'
+    fgCompleted: '#4ed457'
+    fgError: '#ff0f0f'
+    headerFgColor: '#bababa'
+  help:
+    fgColor: '#00d4fd'
+    keyColor: '#bababa'
+    hlColor: '#4ed457'
+    categoryFgColor: '#2feaea'
+  dialog:
+    fgColor: '#00d4fd'
+    bgColor: '#000000'
+    contrastBgColor: '#000000'
+    attentionBgColor: '#ff0f0f'
+    buttonFgColor: '#000000'
+    buttonBgColor: '#1c1c1c'
+    buttonFocusFgColor: '#000000'
+    buttonFocusBgColor: '#00aeff'
+    labelFgColor: '#ffd500'
+    fieldFgColor: '#000000'
+    fieldBgColor: '#003d59'

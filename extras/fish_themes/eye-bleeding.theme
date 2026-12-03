@@ -1,0 +1,25 @@
+# eye-bleeding
+
+# Syntax Highlighting Colors
+fish_color_normal bababa
+fish_color_command 00fafa
+fish_color_keyword cf69ff
+fish_color_quote ffd500
+fish_color_redirection bababa
+fish_color_end ff8800
+fish_color_option cf69ff
+fish_color_error ff2b2b
+fish_color_param a654cc
+fish_color_comment 666666
+fish_color_selection --background=003d5a
+fish_color_search_match --background=003d5a
+fish_color_operator 4ed457
+fish_color_escape cf69ff
+fish_color_autosuggestion 666666
+
+# Completion Pager Colors
+fish_pager_color_progress 666666
+fish_pager_color_prefix 00fafa
+fish_pager_color_completion bababa
+fish_pager_color_description 666666
+fish_pager_color_selected_background --background=003d5a

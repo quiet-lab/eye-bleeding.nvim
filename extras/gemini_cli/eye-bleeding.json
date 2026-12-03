@@ -1,0 +1,40 @@
+{
+  "name": "Eye Bleeding",
+  "type": "custom",
+  "text": {
+    "primary": "#bababa",
+    "secondary": "#959595",
+    "response": "#bababa"
+  },
+  "background": {
+    "primary": "#000000",
+    "diff": {
+      "added": "#002826",
+      "removed": "#400404"
+    }
+  },
+  "border": {
+    "default": "#1c1c1c",
+    "focused": "#00aeff"
+  },
+  "ui": {
+    "comment": "#666666",
+    "symbol": "#959595",
+    "gradient": ["#00aeff", "#cf69ff", "#00fafa"]
+  },
+  "Background": "#000000",
+  "Foreground": "#bababa",
+  "LightBlue": "#00d4fd",
+  "AccentBlue": "#cf69ff",
+  "AccentPurple": "#a654cc",
+  "AccentCyan": "#00fafa",
+  "AccentGreen": "#ff8800",
+  "AccentYellow": "#4ed457",
+  "AccentRed": "#ff2b2b",
+  "DiffAdded": "#002826",
+  "DiffRemoved": "#400404",
+  "Comment": "#666666",
+  "Gray": "#959595",
+  "DarkGray": "#0c0c0c",
+  "GradientColors": ["#00aeff", "#cf69ff", "#00fafa"]
+}

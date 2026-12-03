@@ -1,0 +1,31 @@
+# -----------------------------------------------------------------------------
+# eye-bleeding Alacritty Colors
+# Theme: Eye Bleeding
+# -----------------------------------------------------------------------------
+
+# Default colors
+[colors.primary]
+background = '#000000'
+foreground = '#bababa'
+
+# Normal colors
+[colors.normal]
+black = '#000000'
+red = '#ff2b2b'
+green = '#4ed457'
+yellow = '#ffd500'
+blue = '#00aeff'
+magenta = '#cf69ff'
+cyan = '#00fafa'
+white = '#959595'
+
+# Bright colors
+[colors.bright]
+black = '#4d4d4d'
+red = '#ff5555'
+green = '#00e82d'
+yellow = '#ffe49e'
+blue = '#5fbaff'
+magenta = '#d481ff'
+cyan = '#a3ffff'
+white = '#bababa'

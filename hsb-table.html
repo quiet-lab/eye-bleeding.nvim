@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Таблица цветов HSB</title>
+<style>
+  html { background: #000000; scroll-behavior: auto; }
+  body {
+    margin: 0;
+    background: #000000;
+    color: #888;
+    font: 12px/1.4 ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  }
+  #nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #000000;
+    border-bottom: 1px solid #333;
+    padding: 6px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 8px;
+    width: max-content;
+    max-width: 100vw;
+  }
+  #nav a { text-decoration: none; }
+  #nav a:hover { text-decoration: underline; }
+  #nav .note { color: #888; margin-right: 8px; }
+  main { padding: 10px; width: max-content; }
+  section { margin-bottom: 28px; }
+  h2 {
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #888;
+    scroll-margin-top: 80px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 40px repeat(20, 58px);
+    white-space: nowrap;
+  }
+  .grid > * { text-align: center; }
+  .lab { color: #888; }
+  .row-lab { color: #888; text-align: right; padding-right: 6px; }
+  .c { background: #000000; cursor: pointer; transition: background-color 0.35s ease-out; }
+  .c.sel { background-color: #161616; }
+  .c.hit { background-color: #444444; transition-duration: 0s; }
+  .c.hit.fade { transition-duration: 0.35s; }
+  .c.pick { outline: 1px solid #888; outline-offset: -1px; }
+  dialog#nb {
+    background: #000000; color: #888; border: 1px solid #444;
+    padding: 0; max-height: 95vh; max-width: 98vw; overflow: auto;
+    font: inherit;
+  }
+  dialog#nb::backdrop { background: rgba(0, 0, 0, 0.7); }
+  #nb .box { padding: 10px; }
+  #nb .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 8px; font-size: 14px; }
+  #nb button { background: #000000; color: #888; border: 1px solid #444; padding: 2px 10px; font: inherit; cursor: pointer; }
+  #nb button:hover { color: #cccccc; }
+  #nb .blocks { display: flex; flex-wrap: wrap; gap: 0 24px; align-items: flex-start; }
+  #nb .grid { grid-template-columns: 44px repeat(var(--n), 58px); }
+  #nb .hl { text-align: right; padding-right: 6px; }
+  #nb .sel.lab, #nb .sel.hl { background-color: #161616; }
+</style>
+</head>
+<body>
+<nav id="nav"><a href="oklch-table.html" style="color:#ccc">OKLCH</a><span class="note">Щелчок — скопировать код · Shift+щелчок — соседние цвета</span><span class="note">Оттенок H:</span></nav>
+<main id="main"></main>
+<dialog id="nb"><div class="box">
+  <div class="top"><span id="nb-title"></span><button type="button" id="nb-close">Закрыть</button></div>
+  <div class="blocks" id="nb-blocks"></div>
+</div></dialog>
+<script>
+// HSB (HSV) -> sRGB. H в градусах, S и B в долях 0…1. Возвращает "#rrggbb".
+function hsbToHex(Hdeg, S, B) {
+  var h = ((Hdeg % 360) + 360) % 360 / 60;
+  var c = B * S;
+  var x = c * (1 - Math.abs(h % 2 - 1));
+  var m = B - c;
+  var rgb;
+  if (h < 1) rgb = [c, x, 0];
+  else if (h < 2) rgb = [x, c, 0];
+  else if (h < 3) rgb = [0, c, x];
+  else if (h < 4) rgb = [0, x, c];
+  else if (h < 5) rgb = [x, 0, c];
+  else rgb = [c, 0, x];
+  var hex = "#";
+  for (var i = 0; i < 3; i++) {
+    var v = Math.min(255, Math.max(0, Math.round((rgb[i] + m) * 255)));
+    hex += (v < 16 ? "0" : "") + v.toString(16);
+  }
+  return hex;
+}
+
+// Столбцы таблички соседей: пары {B, S} в процентах в порядке вывода (группы по S, внутри — по B).
+// Работа по индексам сетки (B = k*5 %, S = i*5 %, k, i = 1..20), без сравнения дробей.
+function neighborColumns(B, S) {
+  var k0 = Math.round(B / 5), i0 = Math.round(S / 5);
+  var cols = [];
+  for (var i = i0 - 1; i <= i0 + 1; i++) {
+    if (i < 1 || i > 20) continue;
+    for (var k = k0 - 1; k <= k0 + 1; k++) {
+      if (k < 1 || k > 20) continue;
+      cols.push({ B: k * 5, S: i * 5 });
+    }
+  }
+  return cols;
+}
+
+(function () {
+  var N = 20;
+  var navHtml = "", mainHtml = "";
+  var bHead = "";
+  for (var j = 0; j < N; j++) {
+    bHead += '<div class="lab">' + ((j + 1) * 5) + ' %</div>';
+  }
+  for (var H = 0; H < 360; H += 5) {
+    var navHex = hsbToHex(H, 0.6, 1);
+    navHtml += '<a href="#h' + H + '" style="color:' + navHex + '">' + H + '°</a>';
+    var s = '<section><h2 id="h' + H + '">H = ' + H + '°</h2><div class="grid"><div></div>' + bHead;
+    for (var i = 0; i < N; i++) {
+      var S = (i + 1) * 5;
+      s += '<div class="row-lab">' + S + ' %</div>';
+      for (var k = 0; k < N; k++) {
+        var hex = hsbToHex(H, S / 100, (k + 1) * 5 / 100);
+        s += '<div class="c" style="color:' + hex + '" data-hex="' + hex + '" data-k="' + (k + 1) + '" data-i="' + (i + 1) + '" data-h="' + H + '">' + hex + '</div>';
+      }
+    }
+    mainHtml += s + '</div></section>';
+  }
+  document.getElementById("nav").insertAdjacentHTML("beforeend", navHtml);
+  var main = document.getElementById("main");
+  main.innerHTML = mainHtml;
+
+  function flash(el) {
+    navigator.clipboard.writeText(el.dataset.hex);
+    el.classList.remove("fade");
+    el.classList.add("hit");
+    // следующий кадр: включить плавное возвращение; снятие по transitionend
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      el.classList.add("fade");
+      el.classList.remove("hit");
+    }); });
+  }
+  function onEnd(e) { e.target.classList.remove("fade"); }
+
+  var dlg = document.getElementById("nb");
+  function openNeighbors(hex, B, S, H) {
+    var cols = neighborColumns(B, S);
+    var title = document.getElementById("nb-title");
+    title.innerHTML = '<span style="color:' + hex + '">' + hex + '</span> · H ' + H + '°' +
+      ' · S ' + S + ' % · B ' + B + ' %';
+    var head = '<div></div>', head2 = '<div></div>';
+    for (var x = 0; x < cols.length; ) {
+      var y = x;
+      while (y < cols.length && cols[y].S === cols[x].S) y++;
+      head += '<div class="lab" style="grid-column: span ' + (y - x) + '">' + cols[x].S + ' %</div>';
+      x = y;
+    }
+    for (x = 0; x < cols.length; x++) {
+      head2 += '<div class="lab' + (cols[x].B === B && cols[x].S === S ? ' sel' : '') + '">' + cols[x].B + ' %</div>';
+    }
+    var html = "";
+    for (var b = 0; b < 2; b++) {
+      var g = '<div class="grid" style="--n:' + cols.length + '">' + head + head2;
+      for (var h = b * 180; h < b * 180 + 180; h += 5) {
+        var rowSel = h === H;
+        g += '<div class="hl' + (rowSel ? ' sel' : '') + '" style="color:' + hsbToHex(h, 0.6, 1) + '">' + h + '°</div>';
+        for (x = 0; x < cols.length; x++) {
+          var col = cols[x], isCol = col.B === B && col.S === S;
+          var cx = hsbToHex(h, col.S / 100, col.B / 100);
+          var cls = (rowSel || isCol ? ' sel' : '') + (rowSel && isCol ? ' pick' : '');
+          g += '<div class="c' + cls + '" style="color:' + cx + '" data-hex="' + cx + '">' + cx + '</div>';
+        }
+      }
+      html += g + '</div>';
+    }
+    document.getElementById("nb-blocks").innerHTML = html;
+    dlg.showModal();
+  }
+
+  main.addEventListener("click", function (e) {
+    var el = e.target;
+    if (!el.dataset || !el.dataset.hex) return;
+    if (!e.shiftKey) { flash(el); return; }
+    var d = el.dataset;
+    openNeighbors(d.hex, d.k * 5, d.i * 5, +d.h);
+  });
+  main.addEventListener("mousedown", function (e) {
+    if (e.shiftKey && e.target.dataset && e.target.dataset.hex) e.preventDefault();
+  });
+  dlg.addEventListener("click", function (e) {
+    var r = dlg.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) { dlg.close(); return; }
+    var el = e.target;
+    if (el.dataset && el.dataset.hex) flash(el);
+  });
+  document.getElementById("nb-close").addEventListener("click", function () { dlg.close(); });
+  main.addEventListener("transitionend", onEnd);
+  dlg.addEventListener("transitionend", onEnd);
+})();
+</script>
+</body>
+</html>

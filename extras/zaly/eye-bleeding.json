@@ -1,0 +1,161 @@
+{
+  "accent": "#ff8800",
+  "bg": "#000000",
+  "border": "#00aaca",
+  "borderTitle": {
+    "bold": true,
+    "fg": "#00aaca"
+  },
+  "code": {
+    "bg": "#0c0c0c-1"
+  },
+  "comment": {
+    "fg": "#666666",
+    "italic": true
+  },
+  "delim": {
+    "fg": "#2feaea"
+  },
+  "diffAdd": {
+    "bg": "#002826"
+  },
+  "diffContext": {
+    "bg": "#00090d"
+  },
+  "diffDel": {
+    "bg": "#400404"
+  },
+  "divider": "#00aaca",
+  "error": "#ff0f0f",
+  "fg": "#bababa",
+  "gutter": "#444444",
+  "highlight": {
+    "bg": "#1c1c1c",
+    "fg": "#bababa"
+  },
+  "id": "eye-bleeding",
+  "info": "#00bab4",
+  "mdCode": {
+    "bg": "#4d4d4d",
+    "fg": "#00aeff"
+  },
+  "mdCodeBlock": {
+    "bg": "#0c0c0c-1",
+    "fg": "#bababa"
+  },
+  "mdHeading": {
+    "bg": "#00111a",
+    "bold": true,
+    "fg": "#00aeff"
+  },
+  "mdHeading1": {
+    "bg": "#00111a",
+    "bold": true,
+    "fg": "#00aeff"
+  },
+  "mdHeading2": {
+    "bg": "#1a1500",
+    "bold": true,
+    "fg": "#ffd500"
+  },
+  "mdHeading3": {
+    "bg": "#081509",
+    "bold": true,
+    "fg": "#4ed457"
+  },
+  "mdHeading4": {
+    "bg": "#001312",
+    "bold": true,
+    "fg": "#00bab4"
+  },
+  "mdHeading5": {
+    "bg": "#150b1a",
+    "bold": true,
+    "fg": "#cf69ff"
+  },
+  "mdHeading6": {
+    "bg": "#110814",
+    "bold": true,
+    "fg": "#a654cc"
+  },
+  "mdHr": {
+    "bold": true,
+    "fg": "#ff8800"
+  },
+  "mdLink": {
+    "fg": "#00bab4",
+    "underline": true
+  },
+  "mdListBullet": {
+    "fg": "#ff8800"
+  },
+  "mdListChecked": {
+    "fg": "#2fbab6"
+  },
+  "mdListUnchecked": {
+    "fg": "#00aeff"
+  },
+  "mdQuote": {
+    "fg": "#666666",
+    "italic": false
+  },
+  "mdTable": "#ff8800",
+  "mdTag": {
+    "fg": "#ff2b2b"
+  },
+  "mdTagDelimiter": {
+    "fg": "#00d4fd"
+  },
+  "muted": "#555555",
+  "name": "Eye Bleeding",
+  "overlay": {
+    "bg": "#0c0c0c",
+    "fg": "#bababa"
+  },
+  "primary": "#00aeff",
+  "quiet": {
+    "dim": true,
+    "fg": "#555555",
+    "italic": true
+  },
+  "selection": {
+    "bg": "#003d5a"
+  },
+  "success": "#00bab4",
+  "syntaxBoolean": {
+    "fg": "#00d4fd"
+  },
+  "syntaxBracket": {
+    "fg": "#959595"
+  },
+  "syntaxConstant": {
+    "fg": "#a654cc"
+  },
+  "syntaxDelimiter": {
+    "fg": "#2feaea"
+  },
+  "syntaxField": {
+    "fg": "inherit"
+  },
+  "syntaxFunction": {
+    "fg": "#00aeff"
+  },
+  "syntaxNumber": {
+    "fg": "#ff8800"
+  },
+  "syntaxSpecial": {
+    "fg": "#00d4fd"
+  },
+  "syntaxString": {
+    "fg": "#4ed457"
+  },
+  "title": {
+    "bold": true,
+    "fg": "#00aeff"
+  },
+  "ui": {
+    "bg": "#0c0c0c",
+    "fg": "#bababa"
+  },
+  "warn": "#ffd500"
+}

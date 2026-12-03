@@ -1,0 +1,45 @@
+[colors]
+foreground = "#bababa"
+background = "#000000"
+cursor_bg = "#bababa"
+cursor_border = "#bababa"
+cursor_fg = "#000000"
+selection_bg = "#003d5a"
+selection_fg = "#bababa"
+split = "#00aeff"
+compose_cursor = "#ff8800"
+scrollbar_thumb = "#1c1c1c"
+
+ansi = ["#000000", "#ff2b2b", "#4ed457", "#ffd500", "#00aeff", "#cf69ff", "#00fafa", "#959595"]
+brights = ["#4d4d4d", "#ff5555", "#00e82d", "#ffe49e", "#5fbaff", "#d481ff", "#a3ffff", "#bababa"]
+
+[colors.tab_bar]
+inactive_tab_edge = "#0c0c0c"
+background = "#000000"
+
+[colors.tab_bar.active_tab]
+fg_color = "#0c0c0c"
+bg_color = "#00aeff"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#555555"
+bg_color = "#1c1c1c"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#00aeff"
+bg_color = "#1c1c1c"
+# intensity = "Bold"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#00aeff"
+bg_color = "#000000"
+intensity = "Bold"
+
+[colors.tab_bar.new_tab]
+fg_color = "#00aeff"
+bg_color = "#000000"
+
+[metadata]
+aliases = []
+author = "eye-bleeding"
+name = "eye_bleeding"

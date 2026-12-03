@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Eye Bleeding",
+  "colors": {
+    "accent": "#00aeff",
+    "border": "#00aaca",
+    "borderAccent": "#00fafa",
+    "borderMuted": "#444444",
+    "success": "#2fbab6",
+    "error": "#ff0f0f",
+    "warning": "#ffd500",
+    "muted": "#959595",
+    "dim": "#7a7a7a",
+    "text": "",
+    "thinkingText": "#666666",
+
+    "selectedBg": "#003d5a",
+    "userMessageBg": "#0c0c0c",
+    "userMessageText": "",
+    "customMessageBg": "#0c0c0c",
+    "customMessageText": "",
+    "customMessageLabel": "#a654cc",
+    "toolPendingBg": "#1c1c1c",
+    "toolSuccessBg": "#1c1c1c",
+    "toolErrorBg": "#0d0101",
+    "toolTitle": "",
+    "toolOutput": "#959595",
+
+    "mdHeading": "#00aeff",
+    "mdLink": "#00bab4",
+    "mdLinkUrl": "#666666",
+    "mdCode": "#00aeff",
+    "mdCodeBlock": "#0c0c0c",
+    "mdCodeBlockBorder": "#666666",
+    "mdQuote": "#666666",
+    "mdQuoteBorder": "#666666",
+    "mdHr": "#ff8800",
+    "mdListBullet": "#ff8800",
+
+    "toolDiffAdded": "#002826",
+    "toolDiffRemoved": "#400404",
+    "toolDiffContext": "#003d59",
+
+    "syntaxComment": "#666666",
+    "syntaxKeyword": "#a654cc",
+    "syntaxFunction": "#00aeff",
+    "syntaxVariable": "#bababa",
+    "syntaxString": "#4ed457",
+    "syntaxNumber": "#ff8800",
+    "syntaxType": "#00d4fd",
+    "syntaxOperator": "#2feaea",
+    "syntaxPunctuation": "#2feaea",
+
+    "thinkingOff": "#555555",
+    "thinkingMinimal": "#7a7a7a",
+    "thinkingLow": "#003d59",
+    "thinkingMedium": "#00aeff",
+    "thinkingHigh": "#cf69ff",
+    "thinkingXhigh": "#a654cc",
+
+    "bashMode": "#ff8800"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Eye Bleeding",
+  "version": 1,
+  "shared": {
+    "backgroundColor": "#000000",
+    "colorPaletteOverrides": [
+      "#000000",
+      "#ff2b2b",
+      "#4ed457",
+      "#ffd500",
+      "#00aeff",
+      "#cf69ff",
+      "#00fafa",
+      "#959595",
+      "#4d4d4d",
+      "#ff5555",
+      "#00e82d",
+      "#ffe49e",
+      "#5fbaff",
+      "#d481ff",
+      "#a3ffff",
+      "#bababa",
+    ],
+    "cursorColor": "#bababa",
+    "foregroundColor": "#bababa"
+  }
+}
+

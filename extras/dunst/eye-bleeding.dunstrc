@@ -1,0 +1,17 @@
+# eye-bleeding colors for dunst
+# For more configuration options see https://github.com/dunst-project/dunst/blob/master/dunstrc
+
+[urgency_low]
+    background = "#0c0c0c"
+    foreground = "#bababa"
+    frame_color = "#bababa"
+
+[urgency_normal]
+    background = "#000000"
+    foreground = "#bababa"
+    frame_color = "#bababa"
+
+[urgency_critical]
+    background = "#1c1c1c"
+    foreground = "#ff0f0f"
+    frame_color = "#ff0f0f"

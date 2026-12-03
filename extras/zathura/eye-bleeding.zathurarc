@@ -1,0 +1,38 @@
+# eye-bleeding color theme for Zathura
+# Swaps Foreground for Background to get a light version if the user prefers
+#
+# eye-bleeding color theme
+#
+set notification-error-bg "#ff2b2b"
+set notification-error-fg "#bababa"
+set notification-warning-bg "#ffd500"
+set notification-warning-fg "#4d4d4d"
+set notification-bg "#000000"
+set notification-fg "#bababa"
+set completion-bg "#000000"
+set completion-fg "#959595"
+set completion-group-bg "#000000"
+set completion-group-fg "#959595"
+set completion-highlight-bg "#4d4d4d"
+set completion-highlight-fg "#bababa"
+set index-bg "#000000"
+set index-fg "#bababa"
+set index-active-bg "#4d4d4d"
+set index-active-fg "#bababa"
+set inputbar-bg "#000000"
+set inputbar-fg "#bababa"
+set statusbar-bg "#000000"
+set statusbar-fg "#bababa"
+set highlight-color "#ffd500"
+set highlight-active-color "#4ed457"
+set default-bg "#000000"
+set default-fg "#bababa"
+set render-loading true
+set render-loading-fg "#000000"
+set render-loading-bg "#bababa"
+#
+# Recolor mode settings
+# <C-r> to switch modes
+#
+set recolor-lightcolor "#000000"
+set recolor-darkcolor "#bababa"
