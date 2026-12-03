@@ -88,7 +88,10 @@ local highlights = {
   ["@attribute.builtin"] = {
     bold = true
   },
-  ["@boolean"] = "Boolean",
+  ["@boolean"] = {
+    bold = true,
+    fg = "#ff8800"
+  },
   ["@character"] = "Character",
   ["@character.printf"] = "SpecialChar",
   ["@character.special"] = "SpecialChar",
@@ -125,7 +128,6 @@ local highlights = {
     fg = "#e86c00"
   },
   ["@constant"] = {
-    bold = true,
     fg = "#ff8800"
   },
   ["@constant.builtin"] = {
@@ -175,8 +177,13 @@ local highlights = {
   },
   ["@function.jsdoc"] = "@comment",
   ["@function.macro"] = {
+    fg = "#ff0303",
+    nocombine = true
+  },
+  ["@function.macro.builtin"] = {
     bold = true,
-    fg = "#ff0303"
+    fg = "#ff0303",
+    nocombine = true
   },
   ["@function.macro.luadoc"] = "@comment",
   ["@function.method"] = {
@@ -200,9 +207,18 @@ local highlights = {
     fg = "#a1ba23"
   },
   ["@keyword.coroutine.luadoc"] = "@comment",
-  ["@keyword.debug"] = "Debug",
-  ["@keyword.directive"] = "PreProc",
-  ["@keyword.directive.define"] = "Define",
+  ["@keyword.debug"] = {
+    bold = true,
+    fg = "#ff8800"
+  },
+  ["@keyword.directive"] = {
+    bold = true,
+    fg = "#00fafa"
+  },
+  ["@keyword.directive.define"] = {
+    bold = true,
+    fg = "#00fafa"
+  },
   ["@keyword.exception"] = {
     bold = true,
     fg = "#ff0f0f"
@@ -221,6 +237,7 @@ local highlights = {
   ["@keyword.luadoc"] = "@comment",
   ["@keyword.modifier.luadoc"] = "@comment",
   ["@keyword.operator"] = {
+    bold = true,
     fg = "#cf69ff"
   },
   ["@keyword.repeat"] = {
@@ -232,7 +249,10 @@ local highlights = {
     fg = "#ff29c6"
   },
   ["@keyword.return.luadoc"] = "@comment",
-  ["@keyword.storage"] = "StorageClass",
+  ["@keyword.storage"] = {
+    bold = true,
+    fg = "#ffd500"
+  },
   ["@keyword.type"] = {
     bold = true,
     fg = "#ffd500"
@@ -255,6 +275,7 @@ local highlights = {
   ["@lsp.type.interface"] = {},
   ["@lsp.type.keyword"] = "@keyword",
   ["@lsp.type.lifetime"] = "@keyword.storage",
+  ["@lsp.type.macro"] = {},
   ["@lsp.type.method"] = {},
   ["@lsp.type.namespace"] = "@module",
   ["@lsp.type.namespace.python"] = "@module",
@@ -282,7 +303,8 @@ local highlights = {
   ["@lsp.typemod.function.definition"] = {},
   ["@lsp.typemod.keyword.async"] = "@keyword.coroutine",
   ["@lsp.typemod.keyword.injected"] = "@keyword",
-  ["@lsp.typemod.macro.defaultLibrary"] = "@function.builtin",
+  ["@lsp.typemod.macro.defaultLibrary"] = {},
+  ["@lsp.typemod.macro.library"] = {},
   ["@lsp.typemod.method.declaration"] = {},
   ["@lsp.typemod.method.defaultLibrary"] = "@function.builtin",
   ["@lsp.typemod.method.definition"] = {},
@@ -384,6 +406,7 @@ local highlights = {
     nocombine = true
   },
   ["@module.builtin"] = {
+    bold = true,
     fg = "#bababa",
     nocombine = true
   },
@@ -433,7 +456,7 @@ local highlights = {
     italic = true
   },
   ["@string.documentation"] = {
-    fg = "#3d7bbd",
+    fg = "#699852",
     italic = true
   },
   ["@string.escape"] = {
@@ -449,15 +472,21 @@ local highlights = {
   ["@tag.attribute"] = {
     fg = "#2fbab6"
   },
+  ["@tag.builtin"] = {
+    bold = true,
+    fg = "#00d4fd"
+  },
   ["@tag.delimiter"] = "Delimiter",
   ["@tag.delimiter.tsx"] = {
     fg = "#007ab3"
   },
   ["@tag.javascript"] = {
-    fg = "#ff2b2b"
+    fg = "#ff2b2b",
+    nocombine = true
   },
   ["@tag.tsx"] = {
-    fg = "#ff2b2b"
+    fg = "#ff2b2b",
+    nocombine = true
   },
   ["@type"] = {
     fg = "#ffd500",
@@ -476,9 +505,7 @@ local highlights = {
   ["@type.jsdoc"] = "@comment",
   ["@type.luadoc"] = "@comment",
   ["@type.qualifier"] = "@keyword",
-  ["@variable"] = {
-    bold = true
-  },
+  ["@variable"] = {},
   ["@variable.builtin"] = {
     bold = true
   },
@@ -486,6 +513,11 @@ local highlights = {
     bold = true,
     fg = "#bababa",
     nocombine = true
+  },
+  ["@variable.builtin.dunder.invalid"] = {
+    fg = "#ff2b2b",
+    nocombine = true,
+    strikethrough = true
   },
   ["@variable.builtin.luadoc"] = "@comment",
   ["@variable.jsdoc"] = "@comment",
@@ -496,10 +528,13 @@ local highlights = {
   },
   ["@variable.member.luadoc"] = "@comment",
   ["@variable.parameter"] = {
-    fg = "#bababa"
+    fg = "#bababa",
+    nocombine = true
   },
   ["@variable.parameter.builtin"] = {
-    fg = "#bababa"
+    bold = true,
+    fg = "#bababa",
+    nocombine = true
   },
   ["@variable.parameter.jsdoc"] = "@comment",
   ["@variable.parameter.luadoc"] = "@comment",

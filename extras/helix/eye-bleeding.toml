@@ -1,6 +1,6 @@
 attribute = { fg = "#acff26" }
 comment = { fg = "#666666", modifiers = ["italic"] }
-"comment.block.documentation" = { fg = "#3d7bbd", modifiers = ["italic"] }
+"comment.block.documentation" = { fg = "#699852", modifiers = ["italic"] }
 constant = { fg = "#ff8800" }
 "constant.builtin" = { fg = "#4ed457", modifiers = ["bold"] }
 "constant.builtin.boolean" = { fg = "#ff8800" }
@@ -21,7 +21,7 @@ constructor = { fg = "#ffd500" }
 error = { fg = "#ff0f0f" }
 function = { fg = "#00aeff" }
 "function.builtin" = { fg = "#4ed457", modifiers = ["bold"] }
-"function.macro" = { fg = "#ff0303", modifiers = ["bold"] }
+"function.macro" = { fg = "#ff0303" }
 "function.method" = { fg = "#4ed457" }
 "function.special" = { fg = "#00fafa" }
 hint = { fg = "#00bab4" }
@@ -61,7 +61,7 @@ tag = { fg = "#cf69ff" }
 type = { fg = "#ffd500" }
 "type.builtin" = { fg = "#ffd500", modifiers = ["bold"] }
 "type.enum" = 
-"type.enum.variant" = { fg = "#ff8800", modifiers = ["bold"] }
+"type.enum.variant" = { fg = "#ff8800" }
 "ui.background" = { bg = "bg" }
 "ui.bufferline.active" = { bg = "bg_visual", fg = "fg" }
 "ui.cursor" = { bg = "#bababa", fg = "#000000" }
@@ -82,7 +82,7 @@ type = { fg = "#ffd500" }
 "ui.text.info" = { bg = "#0c0c0c", fg = "#bababa" }
 "ui.virtual.inlay-hint" = { bg = "#001312", fg = "#00bab4" }
 "ui.window" = { fg = "#444444", modifiers = ["bold"] }
-variable = { modifiers = ["bold"] }
+variable = 
 "variable.builtin" = { modifiers = ["bold"] }
 "variable.other.member" = { fg = "#bababa" }
 "variable.parameter" = { fg = "#bababa" }

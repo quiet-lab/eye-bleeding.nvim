@@ -3,11 +3,20 @@
 ; Special names of Python (Python 3.14 documentation: Data Model, "Special method names" and
 ; "Customizing class creation", the import system, the standard library protocols of copy, pickle,
 ; dataclasses, abc, os.PathLike and functools.wraps). Only exact names from the lists below are
-; highlighted; there are no patterns.
+; highlighted as real; there are no patterns for them.
 ;
 ; Special methods in a declaration or a call look like builtin functions (green, bold; italic on
 ; a call). Any other use of a special method name and the special attributes look like `self`:
 ; text color, bold. Layers are above the nvim-treesitter ones (priority 100).
+;
+; The only pattern in this file is the last one: it does not define the real names, it marks
+; everything else of the form `__name__` (not in the lists above) as an error: red, struck out
+; (`@variable.builtin.dunder.invalid`). Its priority (104) is above the `@constant.builtin` of
+; nvim-treesitter (that query treats any `__x__` as a builtin constant) and above the layers of a
+; function and a call, but below the layers of the real names (105 and 110), so a real name
+; always overrides it and the lists above need no negation. Three builtins of the language that
+; are not in the lists (`__import__`, `__debug__`, `__build_class__`) are excluded from the error
+; by name and keep the look that nvim-treesitter gives them.
 
 (function_definition
   name: (identifier) @function.builtin.dunder
@@ -81,3 +90,8 @@
     "__self__" "__wrapped__" "__traceback__" "__cause__" "__context__" "__suppress_context__"
     "__notes__")
   (#set! priority 105))
+
+((identifier) @variable.builtin.dunder.invalid
+  (#lua-match? @variable.builtin.dunder.invalid "^__[a-zA-Z0-9_]+__$")
+  (#not-any-of? @variable.builtin.dunder.invalid "__import__" "__debug__" "__build_class__")
+  (#set! priority 104))

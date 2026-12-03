@@ -93,8 +93,8 @@ function M.get(c, opts)
     ["@tag.attribute"]              = { fg = c.green1 },
     ["@tag.delimiter"]              = "Delimiter",
     ["@tag.delimiter.tsx"]          = { fg = Util.blend_bg(c.blue, 0.7) },
-    ["@tag.tsx"]                    = { fg = c.red },
-    ["@tag.javascript"]             = { fg = c.red },
+    ["@tag.tsx"]                    = { fg = c.red, nocombine = true }, -- a component must not take the bold of the @tag.builtin below
+    ["@tag.javascript"]             = { fg = c.red, nocombine = true },
     ["@type"]                       = "Type",
     ["@type.builtin"]               = { fg = Util.blend_bg(c.blue1, 0.8) },
     ["@type.definition"]            = "Typedef",

@@ -55,7 +55,8 @@
 | `@function` | имя в `fn name` | имя в `def name` | имя в `function name` | имя в объявлении | |
 | `@function.call` | `name(…)` | `name(…)` | `name(…)` | `name(…)` | |
 | `@function.builtin` | — | `print`, `len`, `isinstance` | `print`, `require`, `pairs` | `require`, `parseInt` | |
-| `@function.macro` | `println!`, `vec!` | — | — | — | |
+| `@function.macro` | свои макросы: `total!`, `#[derive]` | — | — | — | |
+| `@function.macro.builtin` | `println!`, `vec!`, `macro_rules!` | — | — | — | |
 | `@function.method` | методы в `impl` | методы класса | `function M:name` | методы класса | |
 | `@function.method.call` | `x.name(…)` | `x.name(…)` | `x:name(…)` | `x.name(…)` | |
 | `@constructor` | варианты перечислений, `Point { … }` | вызов класса, `__init__` | фигурные скобки таблицы `{ }` | `new Foo`, `constructor` | |

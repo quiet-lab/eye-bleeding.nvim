@@ -41,7 +41,9 @@ function M.get(c)
     ["@lsp.typemod.function.defaultLibrary"]   = "@function.builtin",
     ["@lsp.typemod.keyword.async"]             = "@keyword.coroutine",
     ["@lsp.typemod.keyword.injected"]          = "@keyword",
-    ["@lsp.typemod.macro.defaultLibrary"]      = "@function.builtin",
+    ["@lsp.type.macro"]                        = {}, -- the look comes from treesitter (queries/rust/highlights.scm): built-in and own macros differ
+    ["@lsp.typemod.macro.defaultLibrary"]      = {},
+    ["@lsp.typemod.macro.library"]             = {},
     ["@lsp.typemod.method.defaultLibrary"]     = "@function.builtin",
     ["@lsp.typemod.operator.injected"]         = "@operator",
     ["@lsp.typemod.string.injected"]           = "@string",
