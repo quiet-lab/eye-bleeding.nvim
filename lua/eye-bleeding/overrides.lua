@@ -11,7 +11,11 @@ return {
   ["@property"] = { fg = "#bababa", nocombine = true },
   ["@module"] = { fg = "#bababa", nocombine = true },
   ["@module.builtin"] = { fg = "#bababa", bold = true, nocombine = true },
-  ["@constant"] = { fg = "#ff8800" },
+  ["@constant"] = { fg = "#b98a5b", bold = true, nocombine = true },
+  -- Языки, встроенные в строки: символы диапазонов и подобное не считаются константами (прежний вид).
+  ["@constant.regex"] = { fg = "#ff8800" },
+  ["@constant.luap"] = { fg = "#ff8800" },
+  ["@constant.vim"] = { fg = "#ff8800" },
   ["@boolean"] = { fg = "#00aeff", bold = true, nocombine = true },
   ["@constant.builtin"] = { fg = "#00aeff", bold = true, nocombine = true },
   ["@string"] = { fg = "#00aeff", italic = true },
