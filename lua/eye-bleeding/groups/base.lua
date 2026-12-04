@@ -79,7 +79,7 @@ function M.get(c, opts)
     Character                   = { fg = c.green }, --  a character constant: 'c', '\n'
     Constant                    = { fg = c.orange }, -- (preferred) any constant
     Debug                       = { fg = c.orange }, --    debugging statements
-    Delimiter                   = { fg = "#dadada", bold = true, nocombine = true }, --  character that needs attention
+    Delimiter                   = { fg = "#bababa", bold = true, nocombine = true }, --  character that needs attention
     Error                       = { fg = c.error }, -- (preferred) any erroneous construct
     Function                    = { fg = c.blue, style = opts.styles.functions }, -- function name (also: methods for classes)
     Identifier                  = { fg = c.magenta, style = opts.styles.variables }, -- (preferred) any variable name
@@ -87,7 +87,7 @@ function M.get(c, opts)
     Keyword                     = { fg = c.cyan, style = opts.styles.keywords }, --  any other keyword
     Number                      = { fg = "#00aeff", bold = true, italic = true }, -- a number constant: 234, 0xff
     Float                       = "Number", -- a floating point constant: 2.3e10
-    Operator                    = { fg = "#dadada", bold = true, nocombine = true }, -- "sizeof", "+", "*", etc.
+    Operator                    = { fg = "#bababa", bold = true, nocombine = true }, -- "sizeof", "+", "*", etc.
     PreProc                     = { fg = c.cyan }, -- (preferred) generic Preprocessor
     Special                     = { fg = c.blue1 }, -- (preferred) any special symbol
     Statement                   = { fg = c.magenta }, -- (preferred) any statement
