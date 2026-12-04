@@ -11,7 +11,7 @@ function M.get(c, opts)
     ["@boolean"]                    = "Boolean",
     ["@character"]                  = "Character",
     ["@character.printf"]           = "SpecialChar",
-    ["@character.special"]          = "SpecialChar",
+    ["@character.special"]          = { fg = c.blue1, nocombine = true }, -- the bold of @operator/@punctuation must not leak in (format specifiers)
     ["@comment"]                    = "Comment",
     ["@comment.documentation"]      = { fg = c.comment, style = opts.styles.comments, nocombine = true },
     ["@comment.error"]              = { fg = c.error },
@@ -92,7 +92,7 @@ function M.get(c, opts)
     ["@string.regexp"]              = { fg = c.blue6 }, -- For regexes.
     ["@tag"]                        = "Label",
     ["@tag.attribute"]              = { fg = c.green1 },
-    ["@tag.delimiter"]              = "Delimiter",
+    ["@tag.delimiter"]              = { fg = c.blue1, nocombine = true }, -- `<`/`>` of JSX: own color, no bold of @operator
     ["@tag.delimiter.tsx"]          = { fg = Util.blend_bg(c.blue, 0.7) },
     ["@tag.tsx"]                    = { fg = c.red, nocombine = true }, -- a component must not take the bold of the @tag.builtin below
     ["@tag.javascript"]             = { fg = c.red, nocombine = true },

@@ -26,7 +26,8 @@ function M.get(c)
     ["@lsp.type.namespace"]                    = "@module",
     ["@lsp.type.namespace.python"]             = "@module",
     ["@lsp.type.number"]                       = "@number",
-    ["@lsp.type.operator"]                     = "@operator",
+    ["@lsp.type.operator"]                     = {}, -- the look comes from treesitter: the tokens of rust-analyzer must not recolor `!` of macros, `#` of attributes, format strings
+    ["@lsp.type.punctuation"]                  = {}, -- the look comes from treesitter, as for operators
     ["@lsp.type.parameter"]                    = "@variable.parameter",
     ["@lsp.type.property"]                     = "@property",
     ["@lsp.type.selfKeyword"]                  = "@variable.builtin",
@@ -45,7 +46,7 @@ function M.get(c)
     ["@lsp.typemod.macro.defaultLibrary"]      = {},
     ["@lsp.typemod.macro.library"]             = {},
     ["@lsp.typemod.method.defaultLibrary"]     = "@function.builtin",
-    ["@lsp.typemod.operator.injected"]         = "@operator",
+    ["@lsp.typemod.operator.injected"]         = {}, -- the look comes from treesitter
     ["@lsp.typemod.string.injected"]           = "@string",
     ["@lsp.typemod.struct.defaultLibrary"]     = {}, -- the type look comes from treesitter (nocombine must not hide call italics)
     ["@lsp.typemod.type.defaultLibrary"]       = {}, -- the type look comes from treesitter (nocombine must not hide call italics)

@@ -9,7 +9,7 @@ function M.get(c)
     MiniMapNormal      = "NormalFloat",
     MiniMapSymbolCount = "Special",
     MiniMapSymbolLine  = "Title",
-    MiniMapSymbolView  = "Delimiter",
+    MiniMapSymbolView  = "Special",
   }
 end
 
