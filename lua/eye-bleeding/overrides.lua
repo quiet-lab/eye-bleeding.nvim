@@ -6,6 +6,7 @@ return {
   ["Normal"] = { fg = "#bababa", bg = "#000000" },
   ["@variable"] = {},
   ["@variable.builtin"] = { bold = true },
+  ["@variable.builtin.python"] = { fg = "#bababa", bold = true, nocombine = true },
   ["@variable.member"] = { fg = "#bababa", nocombine = true },
   ["@property"] = { fg = "#bababa", nocombine = true },
   ["@module"] = { fg = "#bababa", nocombine = true },

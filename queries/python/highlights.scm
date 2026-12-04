@@ -95,3 +95,14 @@
   (#lua-match? @variable.builtin.dunder.invalid "^__[a-zA-Z0-9_]+__$")
   (#not-any-of? @variable.builtin.dunder.invalid "__import__" "__debug__" "__build_class__")
   (#set! priority 104))
+
+; Braces of f-string interpolations (`{` `}` of `{x}` and of nested format fields) look like plain
+; code, not like the string around them: text color, bold, no italic. A separate capture keeps the
+; other `@punctuation.special` of Python (line continuation `\`) unchanged.
+(interpolation
+  "{" @punctuation.special.interpolation
+  "}" @punctuation.special.interpolation)
+
+(format_expression
+  "{" @punctuation.special.interpolation
+  "}" @punctuation.special.interpolation)
