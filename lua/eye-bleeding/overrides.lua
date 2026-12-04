@@ -41,7 +41,7 @@ return {
   ["@keyword.modifier"] = { fg = "#dadada", bold = true, nocombine = true },
   ["@keyword.coroutine"] = { fg = "#a1ba23", bold = true },
   ["@keyword.function"] = { fg = "#4ed457", bold = true },
-  ["@keyword.operator"] = { fg = "#cf69ff", bold = true },
+  ["@keyword.operator"] = { fg = "#a361ff", nocombine = true },
   ["@keyword.debug"] = { fg = "#ff8800", bold = true },
   ["@keyword.directive"] = { fg = "#00fafa", bold = true },
   ["@keyword.directive.define"] = { fg = "#00fafa", bold = true },
