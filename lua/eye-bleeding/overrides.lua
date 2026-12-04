@@ -20,7 +20,7 @@ return {
   ["@type"] = { fg = "#ffd500", nocombine = true },
   ["@type.definition"] = { fg = "#ffd500", nocombine = true },
   ["@type.builtin"] = { fg = "#ffd500", bold = true, nocombine = true },
-  ["@constructor"] = { fg = "#ffd500", italic = true, nocombine = true },
+  ["@constructor"] = { fg = "#4ed457", italic = true, nocombine = true },
   ["@attribute"] = { fg = "#acff26" },
   ["@attribute.builtin"] = { bold = true },
   ["@variable.parameter"] = { fg = "#bababa", nocombine = true },

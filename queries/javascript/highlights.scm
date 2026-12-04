@@ -9,3 +9,10 @@
 (continue_statement
   "continue" @keyword.repeat
   (#set! priority 110))
+
+; The definition `constructor` of a class is marked `@constructor` by nvim-treesitter, as is a
+; `new Foo()` call (the look of a call). The definition keeps the look of a method definition.
+(method_definition
+  name: (property_identifier) @function.method
+  (#eq? @function.method "constructor")
+  (#set! priority 110))

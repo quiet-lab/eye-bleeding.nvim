@@ -59,7 +59,7 @@
 | `@function.macro.builtin` | `println!`, `vec!`, `macro_rules!` | — | — | — | |
 | `@function.method` | методы в `impl` | методы класса | `function M:name` | методы класса | |
 | `@function.method.call` | `x.name(…)` | `x.name(…)` | `x:name(…)` | `x.name(…)` | |
-| `@constructor` | варианты перечислений, `Point { … }` | вызов класса, `__init__` | фигурные скобки таблицы `{ }` | `new Foo`, `constructor` | |
+| `@constructor` | — | вызов класса `Job(…)`, `ValueError(…)` | фигурные скобки таблицы `{ }` | `new Foo` | |
 
 В Lua `@constructor` красит скобки каждой таблицы, поэтому яркий цвет этой группы заливает весь файл конфигурации; обычно для Lua её отдельно приглушают до цвета скобок.
 
