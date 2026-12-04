@@ -21,7 +21,7 @@ function M.get(c)
     ["@lsp.type.formatSpecifier"]              = "@markup.list",
     ["@lsp.type.generic"]                      = "@variable",
     ["@lsp.type.interface"]                    = {}, -- the type look comes from treesitter (nocombine must not hide call italics)
-    ["@lsp.type.keyword"]                      = "@keyword",
+    ["@lsp.type.keyword"]                      = {}, -- the look comes from treesitter: a plain @keyword has its own color
     ["@lsp.type.lifetime"]                     = "@keyword.storage",
     ["@lsp.type.namespace"]                    = "@module",
     ["@lsp.type.namespace.python"]             = "@module",
@@ -40,7 +40,7 @@ function M.get(c)
     ["@lsp.typemod.enumMember.defaultLibrary"] = "@constant.builtin",
     ["@lsp.typemod.function.defaultLibrary"]   = "@function.builtin",
     ["@lsp.typemod.keyword.async"]             = "@keyword.coroutine",
-    ["@lsp.typemod.keyword.injected"]          = "@keyword",
+    ["@lsp.typemod.keyword.injected"]          = {}, -- the look comes from treesitter
     ["@lsp.type.macro"]                        = {}, -- the look comes from treesitter (queries/rust/highlights.scm): built-in and own macros differ
     ["@lsp.typemod.macro.defaultLibrary"]      = {},
     ["@lsp.typemod.macro.library"]             = {},
