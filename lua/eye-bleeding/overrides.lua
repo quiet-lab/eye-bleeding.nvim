@@ -55,4 +55,6 @@ return {
   ["@comment.warning"] = { fg = "#e86c00", bold = true },
   ["@comment.todo"] = { fg = "#00bab4", bold = true },
   ["@comment.note"] = { fg = "#bababa", bold = true },
+  ["@number"] = { fg = "#00aeff", bold = true, italic = true, nocombine = true },
+  ["@number.float"] = { fg = "#00aeff", bold = true, italic = true, nocombine = true },
 }

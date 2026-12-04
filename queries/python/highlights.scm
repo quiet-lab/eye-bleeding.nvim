@@ -96,6 +96,29 @@
   (#not-any-of? @variable.builtin.dunder.invalid "__import__" "__debug__" "__build_class__")
   (#set! priority 104))
 
+; Builtin functions of Python 3.14 (documentation, "Built-in Functions") that the nvim-treesitter
+; list of `@function.builtin` calls lacks. All the other names of that section, including the
+; classes called like functions (`int`, `str`, `list`, `dict`, `type`, `super`, ...), are in the
+; plugin list already and look like `len(x)` in a call; in a type position they stay `@type.builtin`.
+((call
+  function: (identifier) @function.builtin)
+  (#any-of? @function.builtin "aiter" "anext"))
+
+; Builtin classes in a class pattern (`case int():`, `case {"k": str(n)}:`) are written like a call,
+; so they look like a call of a builtin function: the same two captures as `len(x)`. The exact
+; list of the builtin classes of Python 3.14 (documentation, "Built-in Functions"); a class of
+; the project (`case Point(x=0):`) and a dotted name (`builtins.int()`) are not touched.
+(class_pattern
+  .
+  (dotted_name
+    .
+    (identifier) @function.call @function.builtin
+    .)
+  (#any-of? @function.builtin
+    "bool" "bytearray" "bytes" "classmethod" "complex" "dict" "enumerate" "filter" "float"
+    "frozenset" "int" "list" "map" "memoryview" "object" "property" "range" "reversed" "set"
+    "slice" "staticmethod" "str" "super" "tuple" "type" "zip"))
+
 ; Braces of f-string interpolations (`{` `}` of `{x}` and of nested format fields) look like plain
 ; code, not like the string around them: text color, bold, no italic. A separate capture keeps the
 ; other `@punctuation.special` of Python (line continuation `\`) unchanged.

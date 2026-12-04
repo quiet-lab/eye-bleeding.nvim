@@ -85,14 +85,14 @@ function M.get(c, opts)
     Identifier                  = { fg = c.magenta, style = opts.styles.variables }, -- (preferred) any variable name
     Italic                      = { italic = true, fg = c.fg }, -- (preferred) any italic text
     Keyword                     = { fg = c.cyan, style = opts.styles.keywords }, --  any other keyword
-    Number                      = { fg = c.orange, italic = true }, -- a number constant: 234, 0xff
+    Number                      = { fg = "#00aeff", bold = true, italic = true }, -- a number constant: 234, 0xff
     Float                       = "Number", -- a floating point constant: 2.3e10
     Operator                    = { fg = c.blue5 }, -- "sizeof", "+", "*", etc.
     PreProc                     = { fg = c.cyan }, -- (preferred) generic Preprocessor
     Special                     = { fg = c.blue1 }, -- (preferred) any special symbol
     Statement                   = { fg = c.magenta }, -- (preferred) any statement
     String                      = { fg = c.green }, --   a string constant: "this is a string"
-    Todo                        = { bg = c.yellow, fg = c.bg }, -- (preferred) anything that needs extra attention; mostly the keywords TODO FIXME and XXX
+    Todo                        = { fg = "#00bab4", bold = true }, -- (preferred) anything that needs extra attention; mostly the keywords TODO FIXME and XXX
     Type                        = { fg = c.yellow }, -- (preferred) int, long, char, etc.
     Underlined                  = { underline = true }, -- (preferred) text that stands out, HTML links
     debugBreakpoint             = { bg = Util.blend_bg(c.info, 0.1), fg = c.info }, -- used for breakpoint colors in terminal-debug

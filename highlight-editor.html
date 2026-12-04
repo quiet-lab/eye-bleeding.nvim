@@ -287,7 +287,7 @@
             ⟦@keyword.return|return⟧ ⟦@variable,@type,@function.call,@constant.builtin|Err⟧⟦@punctuation.bracket|(⟧⟦@variable,@module,@type|String⟧⟦@punctuation.delimiter|::⟧⟦@variable,@function.call|from⟧⟦@punctuation.bracket|(⟧⟦@string|"слишком длинная"⟧⟦@punctuation.bracket|))⟧⟦@punctuation.delimiter|;⟧
         ⟦@punctuation.bracket|}⟧
         ⟦@comment|// ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment,@punctuation.bracket|(⟧⟦@comment,@constant|автор⟧⟦@comment,@punctuation.bracket|)⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| разобрать вложенные записи, см. ⟧⟦@comment,@number|#123⟧
-        ⟦@comment|// ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| двоеточие обязательно; ⟧⟦@comment,@comment.note|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
+        ⟦@comment|// ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| двоеточие обязательно; ⟧⟦@comment,@comment.warning|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
         ⟦@comment|// ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| временное решение, ⟧⟦@comment,@comment.warning|WARNING⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| не трогать⟧
         ⟦@comment|// ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| учесть ⟧⟦@comment,@string.special.url|https://example.com/spec⟧⟦@comment|, а также ⟧⟦@comment,@comment.error|BUG⟧⟦@comment| и ⟧⟦@comment,@comment.error|ERROR⟧
         ⟦@comment|// Слова ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment|, ⟧⟦@comment,@comment.todo|WIP⟧⟦@comment|, ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment|, ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment|, ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment| без двоеточия⟧
@@ -509,11 +509,11 @@
 
     ⟦@keyword.function|def⟧ ⟦@variable,@function,@function.method|describe⟧⟦@punctuation.bracket|(⟧⟦@variable,@variable.parameter,@variable.builtin,@variable.builtin.python|self⟧⟦@punctuation.delimiter|,⟧ ⟦@variable,@variable.parameter|value⟧⟦@punctuation.delimiter|:⟧ ⟦@variable,@type,@type.builtin|object⟧⟦@punctuation.bracket|)⟧ ⟦@operator|->⟧ ⟦@variable,@type,@type.builtin|str⟧⟦@punctuation.delimiter|:⟧
         ⟦@keyword.conditional|match⟧ ⟦@variable|value⟧⟦@punctuation.delimiter|:⟧
-            ⟦@keyword.conditional|case⟧ ⟦@variable,@type.builtin|int⟧⟦@punctuation.bracket|()⟧ ⟦@operator||⟧ ⟦@variable,@type.builtin|float⟧⟦@punctuation.bracket|()⟧⟦@punctuation.delimiter|:⟧
+            ⟦@keyword.conditional|case⟧ ⟦@variable,@type.builtin,@function.call,@function.builtin|int⟧⟦@punctuation.bracket|()⟧ ⟦@operator||⟧ ⟦@variable,@type.builtin,@function.call,@function.builtin|float⟧⟦@punctuation.bracket|()⟧⟦@punctuation.delimiter|:⟧
                 ⟦@keyword.return|return⟧ ⟦@string|"число"⟧
             ⟦@keyword.conditional|case⟧ ⟦@punctuation.bracket|[⟧⟦@variable|first⟧⟦@punctuation.delimiter|,⟧ ⟦@operator|*⟧⟦@variable|rest⟧⟦@punctuation.bracket|]⟧ ⟦@keyword.conditional|if⟧ ⟦@variable|rest⟧⟦@punctuation.delimiter|:⟧
                 ⟦@keyword.return|return⟧ ⟦@string|f"список из ⟧⟦@string,@none,@punctuation.bracket,@punctuation.special,@punctuation.special.interpolation|{⟧⟦@string,@none,@variable,@function.call,@function.builtin|len⟧⟦@string,@none,@punctuation.bracket|(⟧⟦@string,@none,@variable|rest⟧⟦@string,@none,@punctuation.bracket|)⟧⟦@string,@none| ⟧⟦@string,@none,@operator|+⟧⟦@string,@none| ⟧⟦@string,@none,@number|1⟧⟦@string,@none,@punctuation.bracket,@punctuation.special,@punctuation.special.interpolation|}⟧⟦@string|"⟧
-            ⟦@keyword.conditional|case⟧ ⟦@punctuation.bracket|{⟧⟦@string|"name"⟧⟦@punctuation.delimiter|:⟧ ⟦@variable,@type.builtin|str⟧⟦@punctuation.bracket|(⟧⟦@variable|name⟧⟦@punctuation.bracket|)}⟧⟦@punctuation.delimiter|:⟧
+            ⟦@keyword.conditional|case⟧ ⟦@punctuation.bracket|{⟧⟦@string|"name"⟧⟦@punctuation.delimiter|:⟧ ⟦@variable,@type.builtin,@function.call,@function.builtin|str⟧⟦@punctuation.bracket|(⟧⟦@variable|name⟧⟦@punctuation.bracket|)}⟧⟦@punctuation.delimiter|:⟧
                 ⟦@keyword.return|return⟧ ⟦@variable|name⟧
             ⟦@keyword.conditional|case⟧ ⟦@character.special|_⟧⟦@punctuation.delimiter|:⟧
                 ⟦@keyword.return|return⟧ ⟦@string|"другое"⟧
@@ -536,7 +536,7 @@
     ⟦@variable|done⟧ ⟦@operator|=⟧ ⟦@number|0⟧
     ⟦@keyword.repeat|for⟧ ⟦@variable|job⟧ ⟦@keyword.operator|in⟧ ⟦@variable|queue⟧⟦@punctuation.delimiter|:⟧
         ⟦@comment|# ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment,@punctuation.bracket|(⟧⟦@comment,@constant|автор⟧⟦@comment,@punctuation.bracket|)⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| ограничить число повторов, см. ⟧⟦@comment,@number|#123⟧
-        ⟦@comment|# ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| метки считаются до обработки; ⟧⟦@comment,@comment.note|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
+        ⟦@comment|# ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| метки считаются до обработки; ⟧⟦@comment,@comment.warning|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
         ⟦@comment|# ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| временное решение, ⟧⟦@comment,@comment.warning|WARNING⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| не трогать⟧
         ⟦@comment|# ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| учесть ⟧⟦@comment,@string.special.url|https://example.com/spec⟧⟦@comment|, а также ⟧⟦@comment,@comment.error|BUG⟧⟦@comment| и ⟧⟦@comment,@comment.error|ERROR⟧
         ⟦@comment|# Слова ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment|, ⟧⟦@comment,@comment.todo|WIP⟧⟦@comment|, ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment|, ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment|, ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment| без двоеточия⟧
@@ -605,7 +605,7 @@
 
 ⟦@comment,@comment.documentation|-- @type снова документационный комментарий⟧
 ⟦@comment|-- ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment,@punctuation.bracket|(⟧⟦@comment,@constant|автор⟧⟦@comment,@punctuation.bracket|)⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| вынести пределы в настройки, см. ⟧⟦@comment,@number|#123⟧
-⟦@comment|-- ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| счётчик не потокобезопасен; ⟧⟦@comment,@comment.note|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
+⟦@comment|-- ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| счётчик не потокобезопасен; ⟧⟦@comment,@comment.warning|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
 ⟦@comment|-- ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| временное решение, ⟧⟦@comment,@comment.warning|WARNING⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| не трогать⟧
 ⟦@comment|-- ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| учесть ⟧⟦@comment,@string.special.url|https://example.com/spec⟧⟦@comment|, а также ⟧⟦@comment,@comment.error|BUG⟧⟦@comment| и ⟧⟦@comment,@comment.error|ERROR⟧
 ⟦@comment|-- Слова ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment|, ⟧⟦@comment,@comment.todo|WIP⟧⟦@comment|, ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment|, ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment|, ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment| без двоеточия⟧
@@ -880,7 +880,7 @@
 ⟦@punctuation.bracket|}⟧⟦@punctuation.delimiter|;⟧
 
 ⟦@comment|// ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment,@punctuation.bracket|(⟧⟦@comment,@constant|автор⟧⟦@comment,@punctuation.bracket|)⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| вынести пределы в настройки, см. ⟧⟦@comment,@number|#123⟧
-⟦@comment|// ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| счётчик не потокобезопасен; ⟧⟦@comment,@comment.note|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
+⟦@comment|// ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| счётчик не потокобезопасен; ⟧⟦@comment,@comment.warning|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
 ⟦@comment|// ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| временное решение, ⟧⟦@comment,@comment.warning|WARNING⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| не трогать⟧
 ⟦@comment|// ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| учесть ⟧⟦@comment,@string.special.url|https://example.com/spec⟧⟦@comment|, а также ⟧⟦@comment,@comment.error|BUG⟧⟦@comment| и ⟧⟦@comment,@comment.error|ERROR⟧
 ⟦@comment|// Слова ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment|, ⟧⟦@comment,@comment.todo|WIP⟧⟦@comment|, ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment|, ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment|, ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment| без двоеточия⟧
@@ -990,7 +990,7 @@
 ⟦@punctuation.bracket|}⟧
 
 ⟦@comment|// ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment,@punctuation.bracket|(⟧⟦@comment,@constant|автор⟧⟦@comment,@punctuation.bracket|)⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| вынести пределы в настройки, см. ⟧⟦@comment,@number|#123⟧
-⟦@comment|// ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| хранилище не потокобезопасно; ⟧⟦@comment,@comment.note|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
+⟦@comment|// ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| хранилище не потокобезопасно; ⟧⟦@comment,@comment.warning|XXX⟧⟦@comment| и ⟧⟦@comment,@comment.note|INFO⟧⟦@comment| тоже допустимы⟧
 ⟦@comment|// ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| временное решение, ⟧⟦@comment,@comment.warning|WARNING⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| не трогать⟧
 ⟦@comment|// ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment,@punctuation.delimiter|:⟧⟦@comment| учесть ⟧⟦@comment,@string.special.url|https://example.com/spec⟧⟦@comment|, а также ⟧⟦@comment,@comment.error|BUG⟧⟦@comment| и ⟧⟦@comment,@comment.error|ERROR⟧
 ⟦@comment|// Слова ⟧⟦@comment,@comment.todo|TODO⟧⟦@comment|, ⟧⟦@comment,@comment.todo|WIP⟧⟦@comment|, ⟧⟦@comment,@comment.note|NOTE⟧⟦@comment|, ⟧⟦@comment,@comment.warning|HACK⟧⟦@comment|, ⟧⟦@comment,@comment.error|FIXME⟧⟦@comment| без двоеточия⟧

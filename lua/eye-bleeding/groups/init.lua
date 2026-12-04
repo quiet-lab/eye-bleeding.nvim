@@ -64,6 +64,7 @@ M.plugins = {
   ["snacks.nvim"]                   = "snacks",
   ["supermaven-nvim"]               = "supermaven", 
   ["telescope.nvim"]                = "telescope",
+  ["todo-comments.nvim"]            = "todo_comments",
   ["trouble.nvim"]                  = "trouble",
   ["vim-gitgutter"]                 = "gitgutter",
   ["vim-glyph-palette"]             = "glyph-palette",
