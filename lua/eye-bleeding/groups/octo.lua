@@ -12,11 +12,11 @@ function M.get(c)
     OctoDetailsValue          = "@variable.member",
     OctoDirty                 = { fg = c.orange, bold = true },
     OctoIssueTitle            = { fg = c.purple, bold = true },
-    OctoStateChangesRequested = "DiagnosticVirtualTextWarn",
-    OctoStateClosed           = "DiagnosticVirtualTextError",
+    OctoStateChangesRequested = Util.badge(c.warning),
+    OctoStateClosed           = Util.badge(c.error),
     OctoStateMerged           = { bg = Util.blend_bg(c.magenta, 0.1), fg = c.magenta },
-    OctoStateOpen             = "DiagnosticVirtualTextHint",
-    OctoStatePending          = "DiagnosticVirtualTextWarn",
+    OctoStateOpen             = Util.badge(c.hint),
+    OctoStatePending          = Util.badge(c.warning),
     OctoStatusColumn          = { fg = c.blue1 },
 
   }

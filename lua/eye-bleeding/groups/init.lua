@@ -13,6 +13,7 @@ M.plugins = {
   ["bufferline.nvim"]               = "bufferline",
   ["codeium.nvim"]                  = "codeium",
   ["copilot.lua"]                   = "copilot",
+  ["crates.nvim"]                   = "crates",
   ["dashboard-nvim"]                = "dashboard",
   ["flash.nvim"]                    = "flash",
   ["fzf-lua"]                       = "fzf",

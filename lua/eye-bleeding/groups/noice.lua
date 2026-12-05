@@ -1,3 +1,5 @@
+local Util = require("eye-bleeding.util")
+
 local M = {}
 
 M.url = "https://github.com/folke/noice.nvim"
@@ -12,6 +14,9 @@ function M.get(c)
     NoiceCmdlinePopupBorderLua     = { fg = c.blue1 },
     NoiceCmdlinePopupTitleInput    = { fg = c.yellow },
     NoiceCmdlinePopupTitleLua      = { fg = c.blue1 },
+    NoiceFormatLevelInfo           = Util.badge(c.info),
+    NoiceFormatLevelWarn           = Util.badge(c.warning),
+    NoiceFormatLevelError          = Util.badge(c.error),
     NoiceCompletionItemKindDefault = { fg = c.fg_dark, bg = c.none },
   }
   require("eye-bleeding.groups.kinds").kinds(ret, "NoiceCompletionItemKind%s")

@@ -563,7 +563,10 @@ local highlights = {
   AerialInterfaceIcon = "LspKindInterface",
   AerialKeyIcon = "LspKindKey",
   AerialKeywordIcon = "LspKindKeyword",
-  AerialLine = "LspInlayHint",
+  AerialLine = {
+    bg = "#000608",
+    fg = "#3e3e3e"
+  },
   AerialMethodIcon = "LspKindMethod",
   AerialModuleIcon = "LspKindModule",
   AerialNamespaceIcon = "LspKindNamespace",
@@ -1128,22 +1131,22 @@ local highlights = {
   DiagnosticVirtualTextError = {
     fg = "#b41b1b",
     italic = true,
-    underline = true
+    underdotted = true
   },
   DiagnosticVirtualTextHint = {
     fg = "#00a7a2",
     italic = true,
-    underline = true
+    underdotted = true
   },
   DiagnosticVirtualTextInfo = {
     fg = "#00a7a2",
     italic = true,
-    underline = true
+    underdotted = true
   },
   DiagnosticVirtualTextWarn = {
     fg = "#ccad15",
     italic = true,
-    underline = true
+    underdotted = true
   },
   DiagnosticWarn = {
     fg = "#ccad15"
@@ -1450,7 +1453,7 @@ local highlights = {
   LspInlayHint = {
     fg = "#3e3e3e",
     italic = true,
-    underline = true
+    underdotted = true
   },
   LspKindArray = "@punctuation.bracket",
   LspKindBoolean = "@boolean",
@@ -2043,6 +2046,18 @@ local highlights = {
   NoiceCompletionItemKindUnit = "LspKindUnit",
   NoiceCompletionItemKindValue = "LspKindValue",
   NoiceCompletionItemKindVariable = "LspKindVariable",
+  NoiceFormatLevelError = {
+    bg = "#120303",
+    fg = "#b41b1b"
+  },
+  NoiceFormatLevelInfo = {
+    bg = "#001110",
+    fg = "#00a7a2"
+  },
+  NoiceFormatLevelWarn = {
+    bg = "#141102",
+    fg = "#ccad15"
+  },
   NonText = {
     fg = "#3e3e3e"
   },
@@ -2198,14 +2213,26 @@ local highlights = {
     bold = true,
     fg = "#a654cc"
   },
-  OctoStateChangesRequested = "DiagnosticVirtualTextWarn",
-  OctoStateClosed = "DiagnosticVirtualTextError",
+  OctoStateChangesRequested = {
+    bg = "#141102",
+    fg = "#ccad15"
+  },
+  OctoStateClosed = {
+    bg = "#120303",
+    fg = "#b41b1b"
+  },
   OctoStateMerged = {
     bg = "#150b1a",
     fg = "#ba5fe6"
   },
-  OctoStateOpen = "DiagnosticVirtualTextHint",
-  OctoStatePending = "DiagnosticVirtualTextWarn",
+  OctoStateOpen = {
+    bg = "#001110",
+    fg = "#00a7a2"
+  },
+  OctoStatePending = {
+    bg = "#141102",
+    fg = "#ccad15"
+  },
   OctoStatusColumn = {
     fg = "#00bfe4"
   },
@@ -2437,6 +2464,18 @@ local highlights = {
   },
   SnacksDashboardSpecial = {
     fg = "#a654cc"
+  },
+  SnacksDiffConflict = {
+    bg = "#141102",
+    fg = "#ccad15"
+  },
+  SnacksDiffConflictLineNr = {
+    bg = "#141102",
+    fg = "#ccad15"
+  },
+  SnacksDiffHeader = {
+    bg = "#001110",
+    fg = "#00a7a2"
   },
   SnacksDiffLabel = {
     bold = true,

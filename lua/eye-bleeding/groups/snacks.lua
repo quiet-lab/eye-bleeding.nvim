@@ -59,7 +59,11 @@ function M.get(c, opts)
     SnacksPickerPickWin       = { fg = "#868686", bg = c.bg_search, bold = true },
     SnacksGhLabel             = { fg = c.blue1, bold = true },
     SnacksDiffLabel           = { fg = c.blue1, bold = true },
-    SnacksGhDiffHeader        = { bg = Util.blend_bg(c.blue1, 0.1), fg = c.blue1 }
+    SnacksGhDiffHeader        = { bg = Util.blend_bg(c.blue1, 0.1), fg = c.blue1 },
+    -- snacks links these to DiagnosticVirtualText*, which is virtual text only
+    SnacksDiffHeader          = Util.badge(c.info),
+    SnacksDiffConflict        = Util.badge(c.warning),
+    SnacksDiffConflictLineNr  = Util.badge(c.warning),
   }
   for i, color in ipairs(c.rainbow) do
     ret["SnacksIndent" .. i] = { fg = color, nocombine = true }

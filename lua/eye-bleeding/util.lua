@@ -44,6 +44,13 @@ function M.blend_bg(hex, amount, bg)
 end
 M.darken = M.blend_bg
 
+--- Tinted label: color as text on a 10% blend of the same color as background.
+---@param hex string
+---@return vim.api.keyset.highlight
+function M.badge(hex)
+  return { fg = hex, bg = M.blend_bg(hex, 0.1) }
+end
+
 function M.blend_fg(hex, amount, fg)
   return M.blend(hex, amount, fg or M.fg)
 end
