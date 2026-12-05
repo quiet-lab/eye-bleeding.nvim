@@ -41,10 +41,10 @@ hi DiagnosticUnderlineHint gui=undercurl guibg=NONE guisp=#00a7a2
 hi DiagnosticUnderlineInfo gui=undercurl guibg=NONE guisp=#00a7a2
 hi DiagnosticUnderlineWarn gui=undercurl guibg=NONE guisp=#ccad15
 hi DiagnosticUnnecessary guibg=NONE guifg=#373737
-hi DiagnosticVirtualTextError guibg=#1a0202 guifg=#b41b1b
-hi DiagnosticVirtualTextHint guibg=#001312 guifg=#00a7a2
-hi DiagnosticVirtualTextInfo guibg=#001312 guifg=#00a7a2
-hi DiagnosticVirtualTextWarn guibg=#1a1500 guifg=#ccad15
+hi DiagnosticVirtualTextError guibg=NONE guifg=#b41b1b
+hi DiagnosticVirtualTextHint guibg=NONE guifg=#00a7a2
+hi DiagnosticVirtualTextInfo guibg=NONE guifg=#00a7a2
+hi DiagnosticVirtualTextWarn guibg=NONE guifg=#ccad15
 hi DiagnosticWarn guibg=NONE guifg=#ccad15
 hi DiffAdd guibg=#002826
 hi DiffChange guibg=#00090d
@@ -93,7 +93,7 @@ hi LineNrAbove guibg=NONE guifg=#313131
 hi LineNrBelow guibg=NONE guifg=#313131
 hi LspCodeLens guibg=NONE guifg=#5c5c5c
 hi LspInfoBorder guibg=#0c0c0c guifg=#00aaca
-hi LspInlayHint guibg=#000609 guifg=#3e3e3e
+hi LspInlayHint guibg=NONE guifg=#3e3e3e
 hi LspReferenceRead guibg=#040608
 hi LspReferenceText guibg=#040608
 hi LspReferenceWrite guibg=#040608

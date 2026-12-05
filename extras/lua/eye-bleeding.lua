@@ -1126,19 +1126,15 @@ local highlights = {
     fg = "#373737"
   },
   DiagnosticVirtualTextError = {
-    bg = "#1a0202",
     fg = "#b41b1b"
   },
   DiagnosticVirtualTextHint = {
-    bg = "#001312",
     fg = "#00a7a2"
   },
   DiagnosticVirtualTextInfo = {
-    bg = "#001312",
     fg = "#00a7a2"
   },
   DiagnosticVirtualTextWarn = {
-    bg = "#1a1500",
     fg = "#ccad15"
   },
   DiagnosticWarn = {
@@ -1444,7 +1440,6 @@ local highlights = {
     fg = "#00aaca"
   },
   LspInlayHint = {
-    bg = "#000609",
     fg = "#3e3e3e"
   },
   LspKindArray = "@punctuation.bracket",
