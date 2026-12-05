@@ -6,7 +6,7 @@ M.url = "https://github.com/echasnovski/mini.indentscope"
 function M.get(c)
   -- stylua: ignore
   return {
-    MiniIndentscopeSymbol = { fg = "#5c5c5c", nocombine = true },
+    MiniIndentscopeSymbol = { fg = "#2e2e2e", nocombine = true },
     MiniIndentscopePrefix = { nocombine = true }, -- Make it invisible
   }
 end

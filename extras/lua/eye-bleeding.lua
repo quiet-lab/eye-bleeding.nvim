@@ -1353,11 +1353,11 @@ local highlights = {
     fg = "#3e3e3e"
   },
   IblIndent = {
-    fg = "#0d0d0d",
+    fg = "#070707",
     nocombine = true
   },
   IblScope = {
-    fg = "#5c5c5c",
+    fg = "#2e2e2e",
     nocombine = true
   },
   Identifier = {
@@ -1377,19 +1377,19 @@ local highlights = {
     fg = "#000000"
   },
   IndentBlanklineChar = {
-    fg = "#0d0d0d",
+    fg = "#070707",
     nocombine = true
   },
   IndentBlanklineContextChar = {
-    fg = "#5c5c5c",
+    fg = "#2e2e2e",
     nocombine = true
   },
   IndentLine = {
-    fg = "#0d0d0d",
+    fg = "#070707",
     nocombine = true
   },
   IndentLineCurrent = {
-    fg = "#5c5c5c",
+    fg = "#2e2e2e",
     nocombine = true
   },
   Italic = {
@@ -1638,7 +1638,7 @@ local highlights = {
     nocombine = true
   },
   MiniIndentscopeSymbol = {
-    fg = "#5c5c5c",
+    fg = "#2e2e2e",
     nocombine = true
   },
   MiniJump = {
@@ -2447,7 +2447,7 @@ local highlights = {
     fg = "#00bfe4"
   },
   SnacksIndent = {
-    fg = "#0d0d0d",
+    fg = "#070707",
     nocombine = true
   },
   SnacksIndent1 = {
@@ -2483,7 +2483,7 @@ local highlights = {
     nocombine = true
   },
   SnacksIndentScope = {
-    fg = "#5c5c5c",
+    fg = "#2e2e2e",
     nocombine = true
   },
   SnacksInputBorder = {
