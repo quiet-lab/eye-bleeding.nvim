@@ -87,9 +87,9 @@ lightline (`let g:lightline = { 'colorscheme': 'eye_bleeding' }`) и barbecue
    определение группы (цвета, которых в записи нет, не берутся из вычисленной).
 5. Кеш: `stdpath("cache")/eye-bleeding.json`. Ключ кеша включает палитру, список
    интеграций, параметры, содержимое `overrides.lua` и время изменения файлов
-   `groups/` и `colors/`, поэтому правка любого из них пересчитывает группы.
-   `:colorscheme eye-bleeding` перечитывает изменённые файлы `groups/` и `colors/`
-   с диска без перезапуска Neovim.
+   `groups/`, `colors/` и модулей верхнего уровня, поэтому правка любого из них пересчитывает группы.
+   `:colorscheme eye-bleeding` перечитывает с диска изменённые файлы `groups/`, `colors/`
+   и вспомогательные модули (`util.lua`, `hsluv.lua`) без перезапуска Neovim.
 6. Дополнения запросов Tree-sitter: `queries/<язык>/highlights.scm` с
    `; extends` накладываются поверх запросов `nvim-treesitter`.
    - `queries/python/highlights.scm` выделяет специальные методы и атрибуты

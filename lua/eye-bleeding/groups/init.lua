@@ -1,5 +1,11 @@
 local Config = require("eye-bleeding.config")
-local Util = require("eye-bleeding.util")
+
+--- `eye-bleeding.util` is dropped from `package.loaded` by `M.refresh()`, and this module
+--- stays in memory, so the module is fetched on use instead of being captured once.
+---@return table
+local function util()
+  return require("eye-bleeding.util")
+end
 
 local M = {}
 
@@ -79,13 +85,13 @@ M.plugins = {
 local me = debug.getinfo(1, "S").source:sub(2)
 me = vim.fn.fnamemodify(me, ":h")
 
---- Modification times of the files that define groups and colors: an edit of any of them
---- invalidates the cache.
+--- Modification times of the files that define groups and colors (`groups/`, `colors/` and
+--- the top-level modules): an edit of any of them invalidates the cache.
 ---@return string
 function M.sources()
   local root = vim.fn.fnamemodify(me, ":h")
   local ret = {} ---@type string[]
-  for _, dir in ipairs({ "groups", "colors" }) do
+  for _, dir in ipairs({ "groups", "colors", "." }) do
     for _, file in ipairs(vim.fn.glob(root .. "/" .. dir .. "/*.lua", false, true)) do
       local stat = vim.uv.fs_stat(file)
       ret[#ret + 1] = stat and (stat.mtime.sec .. "." .. stat.mtime.nsec) or "-"
@@ -96,13 +102,19 @@ end
 
 local seen_sources ---@type string?
 
---- Drops the cached group and palette modules when their files changed on disk since
+--- Drops the cached group, palette and library modules when their files changed on disk since
 --- the previous load in this session, so `:colorscheme` re-reads them. Checked only on load.
+--- Kept: `config` (user options from `setup()`), `theme`, the root module and this module.
 function M.refresh()
   local sources = M.sources()
   if seen_sources and seen_sources ~= sources then
     for name in pairs(package.loaded) do
-      if name:find("^eye%-bleeding%.groups%.") or name:find("^eye%-bleeding%.colors") then
+      if
+        name:find("^eye%-bleeding%.groups%.")
+        or name:find("^eye%-bleeding%.colors")
+        or name == "eye-bleeding.util"
+        or name == "eye-bleeding.hsluv"
+      then
         package.loaded[name] = nil
       end
     end
@@ -119,7 +131,7 @@ end
 
 function M.get_group(name)
   ---@type {get: eye_bleeding.HighlightsFn, url: string}
-  return Util.mod("eye-bleeding.groups." .. name)
+  return util().mod("eye-bleeding.groups." .. name)
 end
 
 ---@param colors ColorScheme
@@ -177,7 +189,7 @@ function M.setup(colors, opts)
   table.sort(names)
 
   local overrides = M.overrides()
-  local cache = opts.cache and Util.cache.read()
+  local cache = opts.cache and util().cache.read()
 
   local inputs = {
     colors = colors,
@@ -198,13 +210,13 @@ function M.setup(colors, opts)
         ret[k] = v
       end
     end
-    Util.resolve(ret)
+    util().resolve(ret)
     -- overrides replace the whole definition of a group
     for group, hl in pairs(overrides) do
       ret[group] = hl
     end
     if opts.cache then
-      Util.cache.write({ groups = ret, inputs = inputs })
+      util().cache.write({ groups = ret, inputs = inputs })
     end
   end
   opts.on_highlights(ret, colors)
