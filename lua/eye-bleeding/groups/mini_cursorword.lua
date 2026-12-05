@@ -6,8 +6,8 @@ M.url = "https://github.com/echasnovski/mini.cursorword"
 function M.get(c)
   -- stylua: ignore
   return {
-    MiniCursorword        = { bg = "#030405" },
-    MiniCursorwordCurrent = { bg = "#030405" },
+    MiniCursorword        = { bg = "#040506" },
+    MiniCursorwordCurrent = { bg = "#040506" },
   }
 end
 
