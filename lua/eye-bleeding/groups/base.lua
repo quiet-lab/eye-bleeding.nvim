@@ -15,7 +15,7 @@ function M.get(c, opts)
     lCursor                     = { fg = c.bg, bg = c.fg }, -- the character under the cursor when |language-mapping| is used (see 'guicursor')
     CursorIM                    = { fg = c.bg, bg = c.fg }, -- like Cursor, but used when in IME mode |CursorIM|
     CursorColumn                = { bg = c.bg_highlight }, -- Screen-column at the cursor, when 'cursorcolumn' is set.
-    CursorLine                  = { bg = "#040506" }, -- Screen-line at the cursor, when 'cursorline' is set.  Low-priority if foreground (ctermfg OR guifg) is not set.
+    CursorLine                  = { bg = "#020304" }, -- Screen-line at the cursor, when 'cursorline' is set.  Low-priority if foreground (ctermfg OR guifg) is not set.
     Directory                   = { fg = c.blue }, -- directory names (and other special names in listings)
     DiffAdd                     = { bg = c.diff.add }, -- diff mode: Added line |diff.txt|
     DiffChange                  = { bg = c.diff.change }, -- diff mode: Changed line |diff.txt|
@@ -106,9 +106,9 @@ function M.get(c, opts)
 
     -- These groups are for the native LSP client. Some other LSP clients may
     -- use these groups, or use their own.
-    LspReferenceText            = { bg = "#010203" }, -- used for highlighting "text" references
-    LspReferenceRead            = { bg = "#010203" }, -- used for highlighting "read" references
-    LspReferenceWrite           = { bg = "#010203" }, -- used for highlighting "write" references
+    LspReferenceText            = { bg = "#030405" }, -- used for highlighting "text" references
+    LspReferenceRead            = { bg = "#030405" }, -- used for highlighting "read" references
+    LspReferenceWrite           = { bg = "#030405" }, -- used for highlighting "write" references
     LspSignatureActiveParameter = { bg = Util.blend_bg(c.bg_visual, 0.4), bold = true },
     LspCodeLens                 = { fg = c.comment },
     LspInlayHint                = { bg = Util.blend_bg(c.blue7, 0.1), fg = c.dark3 },
