@@ -25,8 +25,8 @@ function M.get(c, opts)
     ["@constant.macro"]             = "Define",
     ["@constructor"]                = { fg = c.magenta }, -- For constructor calls and definitions: `= { }` in Lua, and Java constructors.
     -- queries/python/highlights.scm: special methods and attributes
-    ["@function.builtin.dunder"]    = { fg = c.green, bold = true, nocombine = true }, -- declaration
-    ["@function.builtin.dunder.call"] = { fg = c.green, bold = true, italic = true, nocombine = true }, -- call
+    ["@function.builtin.dunder"]    = { fg = "#42b44a", bold = true, nocombine = true }, -- declaration
+    ["@function.builtin.dunder.call"] = { fg = "#42b44a", bold = true, italic = true, nocombine = true }, -- call
     ["@variable.builtin.dunder"]    = { fg = c.fg, bold = true, nocombine = true }, -- other uses, special attributes
     ["@constructor.lua"]            = { fg = c.magenta }, -- braces of tables, not class calls
     ["@constructor.tsx"]            = { fg = c.blue1 },
