@@ -1036,7 +1036,7 @@ local highlights = {
     fg = "#000000"
   },
   CursorLine = {
-    bg = "#1c1c1c"
+    bg = "#040506"
   },
   CursorLineNr = {
     bold = true,

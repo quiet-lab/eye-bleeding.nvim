@@ -30,7 +30,7 @@ hi CopilotSuggestion guibg=NONE guifg=#373737
 hi Cursor guibg=#a2a2a2 guifg=#000000
 hi CursorColumn guibg=#1c1c1c
 hi CursorIM guibg=#a2a2a2 guifg=#000000
-hi CursorLine guibg=#1c1c1c
+hi CursorLine guibg=#040506
 hi CursorLineNr gui=bold guibg=NONE guifg=#e67a00
 hi Debug guibg=NONE guifg=#e67a00
 hi DiagnosticError guibg=NONE guifg=#b41b1b
