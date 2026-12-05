@@ -7,12 +7,12 @@ style:
     tertiaryTextColor: '${fg_visual}'
     borderColor: '#444444'
   stat_table:
-    keyFgColor: '#b89c13'
+    keyFgColor: '#e3c017'
     valueFgColor: '#bababa'
-    logoColor: '#b89c13'
+    logoColor: '#e3c017'
   proc_table:
     fgColor: '#00aeff'
-    fgWarning: '#b89c13'
+    fgWarning: '#e3c017'
     fgPending: '#555555'
     fgCompleted: '#42b44a'
     fgError: '#ff0f0f'
@@ -31,6 +31,6 @@ style:
     buttonBgColor: '#1c1c1c'
     buttonFocusFgColor: '#000000'
     buttonFocusBgColor: '#00aeff'
-    labelFgColor: '#b89c13'
+    labelFgColor: '#e3c017'
     fieldFgColor: '#000000'
     fieldBgColor: '#003d59'

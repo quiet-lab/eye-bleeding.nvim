@@ -14,7 +14,9 @@ function M.get(c, opts)
     VimwikiMarkers = { fg = c.blue, bg = c.none },
   }
   for i, color in ipairs(c.rainbow) do
-    ret["VimwikiHeader" .. i] = { fg = color, bg = c.none, bold = true }
+    -- bold level-2 heading keeps the former (darker) yellow
+    local hc = i == 2 and "#b89c13" or color
+    ret["VimwikiHeader" .. i] = { fg = hc, bg = c.none, bold = true }
   end
   return ret
 end

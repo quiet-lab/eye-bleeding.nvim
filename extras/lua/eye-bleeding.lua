@@ -52,7 +52,7 @@ local colors = {
   none = "NONE",
   orange = "#ff8800",
   purple = "#a654cc",
-  rainbow = { "#00aeff", "#b89c13", "#42b44a", "#00bab4", "#cf69ff", "#a654cc", "#ff8800", "#ff2b2b" },
+  rainbow = { "#00aeff", "#e3c017", "#42b44a", "#00bab4", "#cf69ff", "#a654cc", "#ff8800", "#ff2b2b" },
   red = "#ff2b2b",
   red1 = "#ff0f0f",
   teal = "#00bab4",
@@ -71,13 +71,13 @@ local colors = {
     red_bright = "#ff5555",
     white = "#959595",
     white_bright = "#bababa",
-    yellow = "#b89c13",
+    yellow = "#e3c017",
     yellow_bright = "#ffe49e"
   },
   terminal_black = "#4d4d4d",
   todo = "#00aeff",
-  warning = "#b89c13",
-  yellow = "#b89c13"
+  warning = "#e3c017",
+  yellow = "#e3c017"
 }
 
 local highlights = {
@@ -138,7 +138,7 @@ local highlights = {
   ["@constant.comment"] = "@comment",
   ["@constant.macro"] = "Define",
   ["@constructor"] = {
-    fg = "#b89c13",
+    fg = "#e3c017",
     italic = true,
     nocombine = true
   },
@@ -489,7 +489,7 @@ local highlights = {
     nocombine = true
   },
   ["@type"] = {
-    fg = "#b89c13",
+    fg = "#e3c017",
     nocombine = true
   },
   ["@type.builtin"] = {
@@ -499,7 +499,7 @@ local highlights = {
   },
   ["@type.builtin.luadoc"] = "@comment",
   ["@type.definition"] = {
-    fg = "#b89c13",
+    fg = "#e3c017",
     nocombine = true
   },
   ["@type.jsdoc"] = "@comment",
@@ -542,7 +542,7 @@ local highlights = {
     fg = "#ff0f0f"
   },
   ALEWarningSign = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   AerialArrayIcon = "LspKindArray",
   AerialBooleanIcon = "LspKindBoolean",
@@ -733,7 +733,7 @@ local highlights = {
   },
   BufferAlternateMod = {
     bg = "#444444",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   BufferAlternateSign = {
     bg = "#444444",
@@ -745,7 +745,7 @@ local highlights = {
   },
   BufferAlternateWARN = {
     bg = "#444444",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   BufferCurrent = {
     bg = "#000000",
@@ -781,7 +781,7 @@ local highlights = {
   },
   BufferCurrentMod = {
     bg = "#000000",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   BufferCurrentSign = {
     bg = "#000000",
@@ -793,7 +793,7 @@ local highlights = {
   },
   BufferCurrentWARN = {
     bg = "#000000",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   BufferInactive = {
     bg = "#0b0b0b",
@@ -892,7 +892,7 @@ local highlights = {
   },
   BufferVisibleMod = {
     bg = "#0c0c0c",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   BufferVisibleSign = {
     bg = "#0c0c0c",
@@ -904,7 +904,7 @@ local highlights = {
   },
   BufferVisibleWARN = {
     bg = "#0c0c0c",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   Character = {
     fg = "#42b44a"
@@ -1070,7 +1070,7 @@ local highlights = {
     fg = "#00fafa"
   },
   DashboardProjectIcon = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   DashboardProjectTitle = {
     fg = "#00fafa"
@@ -1117,7 +1117,7 @@ local highlights = {
     undercurl = true
   },
   DiagnosticUnderlineWarn = {
-    sp = "#b89c13",
+    sp = "#e3c017",
     undercurl = true
   },
   DiagnosticUnnecessary = {
@@ -1137,10 +1137,10 @@ local highlights = {
   },
   DiagnosticVirtualTextWarn = {
     bg = "#1a1500",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   DiagnosticWarn = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   DiagnosticWarning = "DiagnosticWarn",
   DiffAdd = {
@@ -1268,7 +1268,7 @@ local highlights = {
     fg = "#42b44a"
   },
   GlyphPalette3 = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   GlyphPalette4 = {
     fg = "#00aeff"
@@ -1632,7 +1632,7 @@ local highlights = {
     fg = "#ff2b2b"
   },
   MiniIconsYellow = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   MiniIndentscopePrefix = {
     nocombine = true
@@ -1692,7 +1692,7 @@ local highlights = {
     nocombine = true
   },
   MiniStarterFooter = {
-    fg = "#b89c13",
+    fg = "#e3c017",
     italic = true
   },
   MiniStarterHeader = {
@@ -1710,7 +1710,7 @@ local highlights = {
     fg = "#00aaca"
   },
   MiniStarterItemPrefix = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   MiniStarterQuery = {
     fg = "#00bab4"
@@ -1781,7 +1781,7 @@ local highlights = {
   },
   MiniTablineModifiedCurrent = {
     bg = "#444444",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   MiniTablineModifiedHidden = {
     bg = "#0c0c0c",
@@ -1789,7 +1789,7 @@ local highlights = {
   },
   MiniTablineModifiedVisible = {
     bg = "#0c0c0c",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   MiniTablineTabpagesection = {
     bg = "#444444",
@@ -1951,7 +1951,7 @@ local highlights = {
     fg = "#00bab4"
   },
   NeotestFocused = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   NeotestIndent = {
     fg = "#959595"
@@ -1966,7 +1966,7 @@ local highlights = {
     fg = "#42b44a"
   },
   NeotestRunning = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   NeotestSkipped = {
     fg = "#00aeff"
@@ -1981,19 +1981,19 @@ local highlights = {
     fg = "#00aeff"
   },
   NoiceCmdlineIconInput = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   NoiceCmdlineIconLua = {
     fg = "#00d4fd"
   },
   NoiceCmdlinePopupBorderInput = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   NoiceCmdlinePopupBorderLua = {
     fg = "#00d4fd"
   },
   NoiceCmdlinePopupTitleInput = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   NoiceCmdlinePopupTitleLua = {
     fg = "#00d4fd"
@@ -2124,10 +2124,10 @@ local highlights = {
     fg = "#4d4000"
   },
   NotifyWARNIcon = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   NotifyWARNTitle = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   Number = {
     fg = "#ff8800",
@@ -2255,7 +2255,7 @@ local highlights = {
     fg = "#a654cc"
   },
   RainbowDelimiterYellow = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   ReferencesCount = {
     fg = "#a654cc"
@@ -2381,11 +2381,11 @@ local highlights = {
   },
   ScrollbarWarn = {
     bg = "NONE",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   ScrollbarWarnHandle = {
     bg = "#1c1c1c",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   Search = {
     bg = "#007ab3",
@@ -2455,7 +2455,7 @@ local highlights = {
     nocombine = true
   },
   SnacksIndent2 = {
-    fg = "#b89c13",
+    fg = "#e3c017",
     nocombine = true
   },
   SnacksIndent3 = {
@@ -2487,13 +2487,13 @@ local highlights = {
     nocombine = true
   },
   SnacksInputBorder = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   SnacksInputIcon = {
     fg = "#00d4fd"
   },
   SnacksInputTitle = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   SnacksNotifierBorderDebug = {
     bg = "#000000",
@@ -2536,7 +2536,7 @@ local highlights = {
     fg = "#a654cc"
   },
   SnacksNotifierIconWarn = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   SnacksNotifierInfo = {
     bg = "#000000",
@@ -2555,7 +2555,7 @@ local highlights = {
     fg = "#a654cc"
   },
   SnacksNotifierTitleWarn = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   SnacksNotifierTrace = {
     bg = "#000000",
@@ -2628,7 +2628,7 @@ local highlights = {
     undercurl = true
   },
   SpellCap = {
-    sp = "#b89c13",
+    sp = "#e3c017",
     undercurl = true
   },
   SpellLocal = {
@@ -2698,7 +2698,7 @@ local highlights = {
     fg = "#00aeff"
   },
   Todo = {
-    bg = "#b89c13",
+    bg = "#e3c017",
     fg = "#000000"
   },
   TreesitterContext = {
@@ -2716,7 +2716,7 @@ local highlights = {
     fg = "#959595"
   },
   Type = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   Underlined = {
     underline = true
@@ -2726,7 +2726,7 @@ local highlights = {
   },
   VimwikiHR = {
     bg = "NONE",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   VimwikiHeader1 = {
     bg = "NONE",
@@ -2770,7 +2770,7 @@ local highlights = {
   },
   VimwikiHeaderChar = {
     bg = "NONE",
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   VimwikiLink = {
     bg = "NONE",
@@ -2795,7 +2795,7 @@ local highlights = {
     bg = "#003d5a"
   },
   WarningMsg = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   WhichKey = {
     fg = "#00fafa"
@@ -2873,7 +2873,7 @@ local highlights = {
     fg = "#2fbab6"
   },
   healthWarning = {
-    fg = "#b89c13"
+    fg = "#e3c017"
   },
   helpCommand = {
     bg = "#4d4d4d",

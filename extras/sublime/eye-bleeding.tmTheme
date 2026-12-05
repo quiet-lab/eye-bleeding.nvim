@@ -19,7 +19,7 @@
 				<key>background</key>
 				<string>#000000</string>
 				<key>caret</key>
-				<string>#b89c13</string>
+				<string>#e3c017</string>
 				<key>findHighlight</key>
 				<string>#ff8800</string>
 				<key>findHighlightForeground</key>
@@ -150,7 +150,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b89c13</string>
+				<string>#e3c017</string>
 				<key>background</key>
 				<string>#1a1500</string>
 			</dict>
@@ -365,7 +365,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b89c13</string>
+				<string>#e3c017</string>
 			</dict>
 		</dict>
 		<dict>
@@ -486,7 +486,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b89c13</string>
+				<string>#e3c017</string>
 			</dict>
 		</dict>
 		<dict>
@@ -620,7 +620,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b89c13</string>
+				<string>#e3c017</string>
 			</dict>
 		</dict>
 		<dict>
@@ -642,7 +642,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b89c13</string>
+				<string>#e3c017</string>
 			</dict>
 		</dict>
 		<dict>
@@ -862,7 +862,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b89c13</string>
+				<string>#e3c017</string>
 			</dict>
 		</dict>
 		<dict>
@@ -972,7 +972,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b89c13</string>
+				<string>#e3c017</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1311,7 +1311,7 @@
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b89c13</string>
+				<string>#e3c017</string>
 			</dict>
 		</dict>
 		<dict>

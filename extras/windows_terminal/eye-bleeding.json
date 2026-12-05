@@ -11,7 +11,7 @@
     "brightPurple": "#a654cc",
     "brightRed": "#ff2b2b",
     "brightWhite": "#bababa",
-    "brightYellow": "#b89c13",
+    "brightYellow": "#e3c017",
     "cursorColor": "#bababa",
     "cyan": "#00fafa",
     "foreground": "#bababa",
@@ -21,5 +21,5 @@
     "red": "#ff2b2b",
     "selectionBackground": "#003d5a",
     "white": "#959595",
-    "yellow": "#b89c13"
+    "yellow": "#e3c017"
 }

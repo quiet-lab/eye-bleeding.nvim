@@ -155,7 +155,9 @@ function M.get(c, opts)
   end
 
   for i, color in ipairs(c.rainbow) do
-    ret["@markup.heading." .. i .. ".markdown"] = { fg = color, bold = true, bg = Util.blend_bg(color, 0.1) }
+    -- bold level-2 heading keeps the former (darker) yellow
+    local hc = i == 2 and "#b89c13" or color
+    ret["@markup.heading." .. i .. ".markdown"] = { fg = hc, bold = true, bg = Util.blend_bg(hc, 0.1) }
   end
   return ret
 end
