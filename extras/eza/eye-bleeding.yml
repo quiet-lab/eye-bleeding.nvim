@@ -5,8 +5,8 @@ filekinds:
   directory: { foreground: "#00aeff" }
   symlink: { foreground: "#00d4fd" }
   pipe: { foreground: "#4d4d4d" }
-  block_device: { foreground: "#ffd91a" }
-  char_device: { foreground: "#ffd91a" }
+  block_device: { foreground: "#b89c13" }
+  char_device: { foreground: "#b89c13" }
   socket: { foreground: "#4d4d4d" }
   special: { foreground: "#a654cc" }
   executable: { foreground: "#42b44a" }
@@ -89,7 +89,7 @@ file_type:
   source: { foreground: "#cf69ff" }
 
 punctuation: { foreground: "#1c1c1c" }
-date: { foreground: "#ffd91a" }
+date: { foreground: "#b89c13" }
 inode: { foreground: "#7a7a7a" }
 blocks: { foreground: "#7a7a7a" }
 header: { foreground: "#959595" }
