@@ -1364,13 +1364,13 @@ local highlights = {
     fg = "#ba5fe6"
   },
   IlluminatedWordRead = {
-    bg = "#040506"
+    bg = "#040608"
   },
   IlluminatedWordText = {
-    bg = "#040506"
+    bg = "#040608"
   },
   IlluminatedWordWrite = {
-    bg = "#040506"
+    bg = "#040608"
   },
   IncSearch = {
     bg = "#e67a00",
@@ -1480,13 +1480,13 @@ local highlights = {
   LspKindValue = "@string",
   LspKindVariable = "@variable",
   LspReferenceRead = {
-    bg = "#040506"
+    bg = "#040608"
   },
   LspReferenceText = {
-    bg = "#040506"
+    bg = "#040608"
   },
   LspReferenceWrite = {
-    bg = "#040506"
+    bg = "#040608"
   },
   LspSagaBorderTitle = {
     fg = "#00e1e1"
@@ -1539,10 +1539,10 @@ local highlights = {
     underline = true
   },
   MiniCursorword = {
-    bg = "#040506"
+    bg = "#040608"
   },
   MiniCursorwordCurrent = {
-    bg = "#040506"
+    bg = "#040608"
   },
   MiniDepsChangeAdded = "diffAdded",
   MiniDepsChangeRemoved = "diffRemoved",
@@ -2891,10 +2891,10 @@ local highlights = {
     fg = "#0077af"
   },
   illuminatedCurWord = {
-    bg = "#040506"
+    bg = "#040608"
   },
   illuminatedWord = {
-    bg = "#040506"
+    bg = "#040608"
   },
   lCursor = {
     bg = "#a2a2a2",
