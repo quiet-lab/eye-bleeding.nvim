@@ -2703,7 +2703,11 @@ local highlights = {
     fg = "#000000"
   },
   TreesitterContext = {
-    bg = "#363636"
+    bg = "#030405"
+  },
+  TreesitterContextLineNumber = {
+    bg = "#030405",
+    fg = "#313131"
   },
   TroubleCount = {
     bg = "#313131",

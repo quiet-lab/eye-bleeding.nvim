@@ -1,5 +1,3 @@
-local Util = require("eye-bleeding.util")
-
 local M = {}
 
 M.url = "https://github.com/nvim-treesitter/nvim-treesitter-context"
@@ -8,7 +6,8 @@ M.url = "https://github.com/nvim-treesitter/nvim-treesitter-context"
 function M.get(c)
   -- stylua: ignore
   return {
-    TreesitterContext = { bg = Util.blend_bg(c.fg_gutter, 0.8) },
+    TreesitterContext           = { bg = "#030405" }, -- same background as WinBar
+    TreesitterContextLineNumber = { fg = c.fg_gutter, bg = "#030405" }, -- same background as WinBar
   }
 end
 
