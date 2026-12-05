@@ -93,6 +93,22 @@ function M.sources()
   return table.concat(ret, ",")
 end
 
+local seen_sources ---@type string?
+
+--- Drops the cached group and palette modules when their files changed on disk since
+--- the previous load in this session, so `:colorscheme` re-reads them. Checked only on load.
+function M.refresh()
+  local sources = M.sources()
+  if seen_sources and seen_sources ~= sources then
+    for name in pairs(package.loaded) do
+      if name:find("^eye%-bleeding%.groups%.") or name:find("^eye%-bleeding%.colors") then
+        package.loaded[name] = nil
+      end
+    end
+  end
+  seen_sources = sources
+end
+
 --- User decisions from `overrides.lua`. Loaded from disk on every call,
 --- so that an edited file is picked up without restarting Neovim.
 ---@return table<string, vim.api.keyset.highlight>

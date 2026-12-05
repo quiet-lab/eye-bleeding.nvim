@@ -4,6 +4,7 @@ local M = {}
 function M.setup(opts)
   opts = require("eye-bleeding.config").extend(opts)
 
+  require("eye-bleeding.groups").refresh()
   local colors = require("eye-bleeding.colors").setup(opts)
   local groups = require("eye-bleeding.groups").setup(colors, opts)
 
