@@ -66,7 +66,7 @@ function M.get(c, opts)
     TabLine                     = { bg = c.bg_statusline, fg = c.fg_gutter }, -- tab pages line, not active tab page label
     TabLineFill                 = { bg = opts.transparent and c.none or c.black }, -- tab pages line, where there are no labels
     TabLineSel                  = { fg = c.black, bg = c.blue }, -- tab pages line, active tab page label
-    Title                       = { fg = c.blue, bold = true }, -- titles for output from ":set all", ":autocmd" etc.
+    Title                       = { fg = "#0084c2", bold = true }, -- titles for output from ":set all", ":autocmd" etc.
     Visual                      = { bg = c.bg_visual }, -- Visual mode selection
     VisualNOS                   = { bg = c.bg_visual }, -- Visual mode selection when vim is "Not Owning the Selection".
     WarningMsg                  = { fg = c.warning }, -- warning messages
@@ -85,7 +85,7 @@ function M.get(c, opts)
     Identifier                  = { fg = c.magenta, style = opts.styles.variables }, -- (preferred) any variable name
     Italic                      = { italic = true, fg = c.fg }, -- (preferred) any italic text
     Keyword                     = { fg = c.cyan, style = opts.styles.keywords }, --  any other keyword
-    Number                      = { fg = "#00aeff", bold = true, italic = true }, -- a number constant: 234, 0xff
+    Number                      = { fg = "#0084c2", bold = true, italic = true }, -- a number constant: 234, 0xff
     Float                       = "Number", -- a floating point constant: 2.3e10
     Operator                    = { fg = "#bababa", bold = true, nocombine = true }, -- "sizeof", "+", "*", etc.
     PreProc                     = { fg = c.cyan }, -- (preferred) generic Preprocessor
@@ -100,7 +100,7 @@ function M.get(c, opts)
     dosIniLabel                 = "@property",
     helpCommand                 = { bg = c.terminal_black, fg = c.blue },
     htmlH1                      = { fg = c.magenta, bold = true },
-    htmlH2                      = { fg = c.blue, bold = true },
+    htmlH2                      = { fg = "#0084c2", bold = true },
     qfFileName                  = { fg = c.blue },
     qfLineNr                    = { fg = c.dark5 },
 

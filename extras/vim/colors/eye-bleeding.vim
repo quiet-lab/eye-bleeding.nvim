@@ -146,7 +146,7 @@ hi MiniStatuslineFilename guibg=#1c1c1c guifg=#959595
 hi MiniStatuslineInactive guibg=#0c0c0c guifg=#00aeff
 hi MiniStatuslineModeCommand gui=bold guibg=#b89c13 guifg=#000000
 hi MiniStatuslineModeInsert gui=bold guibg=#42b44a guifg=#000000
-hi MiniStatuslineModeNormal gui=bold guibg=#00aeff guifg=#000000
+hi MiniStatuslineModeNormal gui=bold guibg=#0084c2 guifg=#000000
 hi MiniStatuslineModeOther gui=bold guibg=#00bab4 guifg=#000000
 hi MiniStatuslineModeReplace gui=bold guibg=#ff2b2b guifg=#000000
 hi MiniStatuslineModeVisual gui=bold guibg=#cf69ff guifg=#000000
@@ -224,13 +224,13 @@ hi Substitute guibg=#ff2b2b guifg=#000000
 hi TabLine guibg=#0c0c0c guifg=#444444
 hi TabLineFill guibg=#000000
 hi TabLineSel guibg=#00aeff guifg=#000000
-hi Title gui=bold guibg=NONE guifg=#00aeff
+hi Title gui=bold guibg=NONE guifg=#0084c2
 hi Todo guibg=#e3c017 guifg=#000000
 hi Type guibg=NONE guifg=#e3c017
 hi Underlined gui=underline guibg=NONE
 hi VertSplit guibg=NONE guifg=#444444
 hi VimwikiHR guibg=NONE guifg=#e3c017
-hi VimwikiHeader1 gui=bold guibg=NONE guifg=#00aeff
+hi VimwikiHeader1 gui=bold guibg=NONE guifg=#0084c2
 hi VimwikiHeader2 gui=bold guibg=NONE guifg=#b89c13
 hi VimwikiHeader3 gui=bold guibg=NONE guifg=#42b44a
 hi VimwikiHeader4 gui=bold guibg=NONE guifg=#00bab4
@@ -265,7 +265,7 @@ hi healthWarning guibg=NONE guifg=#e3c017
 hi helpCommand guibg=#4d4d4d guifg=#00aeff
 hi helpExample guibg=NONE guifg=#666666
 hi htmlH1 gui=bold guibg=NONE guifg=#cf69ff
-hi htmlH2 gui=bold guibg=NONE guifg=#00aeff
+hi htmlH2 gui=bold guibg=NONE guifg=#0084c2
 hi illuminatedCurWord guibg=#444444
 hi illuminatedWord guibg=#444444
 hi lCursor guibg=#bababa guifg=#000000

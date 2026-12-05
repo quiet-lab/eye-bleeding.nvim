@@ -37,7 +37,7 @@ keyword = { modifiers = ["bold"] }
 "keyword.operator" = { fg = "#cf69ff" }
 label = { fg = "#00aeff" }
 "markup.bold" = { fg = "#bababa", modifiers = ["bold"] }
-"markup.heading" = { fg = "#00aeff", modifiers = ["bold"] }
+"markup.heading" = { fg = "#0084c2", modifiers = ["bold"] }
 "markup.heading.completion" = { bg = "#0c0c0c", fg = "#bababa" }
 "markup.heading.hover" = { bg = "#363636" }
 "markup.italic" = { fg = "#bababa", modifiers = ["italic"] }

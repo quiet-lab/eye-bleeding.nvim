@@ -46,12 +46,12 @@
   "mdHeading": {
     "bg": "#00111a",
     "bold": true,
-    "fg": "#00aeff"
+    "fg": "#0084c2"
   },
   "mdHeading1": {
     "bg": "#00111a",
     "bold": true,
-    "fg": "#00aeff"
+    "fg": "#0084c2"
   },
   "mdHeading2": {
     "bg": "#1a1500",

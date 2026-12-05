@@ -12,7 +12,7 @@ function M.get(c)
     MiniStatuslineInactive    = { fg = c.blue, bg = c.bg_statusline },
     MiniStatuslineModeCommand = { fg = c.black, bg = "#b89c13", bold = true },
     MiniStatuslineModeInsert  = { fg = c.black, bg = c.green, bold = true },
-    MiniStatuslineModeNormal  = { fg = c.black, bg = c.blue, bold = true },
+    MiniStatuslineModeNormal  = { fg = c.black, bg = "#0084c2", bold = true },
     MiniStatuslineModeOther   = { fg = c.black, bg = c.teal, bold = true },
     MiniStatuslineModeReplace = { fg = c.black, bg = c.red, bold = true },
     MiniStatuslineModeVisual  = { fg = c.black, bg = c.magenta, bold = true },

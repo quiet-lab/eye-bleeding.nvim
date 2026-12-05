@@ -327,7 +327,7 @@ local highlights = {
   ["@markup.heading.1.markdown"] = {
     bg = "#00111a",
     bold = true,
-    fg = "#00aeff"
+    fg = "#0084c2"
   },
   ["@markup.heading.2.markdown"] = {
     bg = "#1a1500",
@@ -1745,7 +1745,7 @@ local highlights = {
     fg = "#000000"
   },
   MiniStatuslineModeNormal = {
-    bg = "#00aeff",
+    bg = "#0084c2",
     bold = true,
     fg = "#000000"
   },
@@ -1891,7 +1891,7 @@ local highlights = {
   NeoTreeTabActive = {
     bg = "#0c0c0c",
     bold = true,
-    fg = "#00aeff"
+    fg = "#0084c2"
   },
   NeoTreeTabInactive = {
     bg = "#0a0a0a",
@@ -2165,7 +2165,7 @@ local highlights = {
   },
   NvimTreeRootFolder = {
     bold = true,
-    fg = "#00aeff"
+    fg = "#0084c2"
   },
   NvimTreeSpecialFile = {
     fg = "#a654cc",
@@ -2278,7 +2278,7 @@ local highlights = {
   },
   RenderMarkdownH1Fg = {
     bold = true,
-    fg = "#00aeff"
+    fg = "#0084c2"
   },
   RenderMarkdownH2Bg = {
     bg = "#1a1500"
@@ -2695,7 +2695,7 @@ local highlights = {
   },
   Title = {
     bold = true,
-    fg = "#00aeff"
+    fg = "#0084c2"
   },
   Todo = {
     bg = "#e3c017",
@@ -2731,7 +2731,7 @@ local highlights = {
   VimwikiHeader1 = {
     bg = "NONE",
     bold = true,
-    fg = "#00aeff"
+    fg = "#0084c2"
   },
   VimwikiHeader2 = {
     bg = "NONE",
@@ -2888,7 +2888,7 @@ local highlights = {
   },
   htmlH2 = {
     bold = true,
-    fg = "#00aeff"
+    fg = "#0084c2"
   },
   illuminatedCurWord = {
     bg = "#444444"

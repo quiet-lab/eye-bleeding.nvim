@@ -15,7 +15,7 @@ function M.get(c, opts)
     NvimTreeNormal       = { fg = c.fg_sidebar, bg = c.bg_sidebar },
     NvimTreeNormalNC     = { fg = c.fg_sidebar, bg = c.bg_sidebar },
     NvimTreeOpenedFile   = { bg = c.bg_highlight },
-    NvimTreeRootFolder   = { fg = c.blue, bold = true },
+    NvimTreeRootFolder   = { fg = "#0084c2", bold = true },
     NvimTreeSpecialFile  = { fg = c.purple, underline = true },
     NvimTreeSymlink      = { fg = c.blue },
     NvimTreeWinSeparator = { fg = opts.styles.sidebars == "transparent" and c.border or c.bg_sidebar, bg = c.bg_sidebar },
