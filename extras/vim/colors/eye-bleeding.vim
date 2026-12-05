@@ -223,7 +223,7 @@ hi String guibg=NONE guifg=#3ba243
 hi Substitute guibg=#b41b1b guifg=#000000
 hi TabLine guibg=#0c0c0c guifg=#313131
 hi TabLineFill guibg=#000000
-hi TabLineSel guibg=#009de6 guifg=#000000
+hi TabLineSel guibg=#030405 guifg=#a2a2a2
 hi Title gui=bold guibg=NONE guifg=#0077af
 hi Todo guibg=#ccad15 guifg=#000000
 hi Type guibg=NONE guifg=#ccad15
@@ -320,5 +320,5 @@ hi! link MiniPickMatchMarked Visual
 hi! link MiniPickNormal NormalFloat
 hi! link MiniPickPreviewLine CursorLine
 hi! link MiniPickPreviewRegion IncSearch
-hi! link WinBar StatusLine
+hi WinBar guibg=#030405 guifg=#828282
 hi! link WinBarNC StatusLineNC

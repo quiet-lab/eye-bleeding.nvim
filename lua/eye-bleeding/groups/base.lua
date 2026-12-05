@@ -65,14 +65,14 @@ function M.get(c, opts)
     StatusLineNC                = { fg = c.fg_gutter, bg = c.bg_statusline }, -- status lines of not-current windows Note: if this is equal to "StatusLine" Vim will use "^^^" in the status line of the current window.
     TabLine                     = { bg = c.bg_statusline, fg = c.fg_gutter }, -- tab pages line, not active tab page label
     TabLineFill                 = { bg = opts.transparent and c.none or c.black }, -- tab pages line, where there are no labels
-    TabLineSel                  = { fg = c.black, bg = c.blue }, -- tab pages line, active tab page label
+    TabLineSel                  = { fg = c.fg, bg = "#030405" }, -- tab pages line, active tab page label
     Title                       = { fg = "#0077af", bold = true }, -- titles for output from ":set all", ":autocmd" etc.
     Visual                      = { bg = c.bg_visual }, -- Visual mode selection
     VisualNOS                   = { bg = c.bg_visual }, -- Visual mode selection when vim is "Not Owning the Selection".
     WarningMsg                  = { fg = c.warning }, -- warning messages
     Whitespace                  = { fg = c.fg_gutter }, -- "nbsp", "space", "tab" and "trail" in 'listchars'
     WildMenu                    = { bg = c.bg_visual }, -- current match in 'wildmenu' completion
-    WinBar                      = "StatusLine" , -- window bar
+    WinBar                      = { fg = c.fg_sidebar, bg = "#030405" }, -- window bar
     WinBarNC                    = "StatusLineNC", -- window bar in inactive windows
 
     Bold                        = { bold = true, fg = "#868686" }, -- (preferred) any bold text

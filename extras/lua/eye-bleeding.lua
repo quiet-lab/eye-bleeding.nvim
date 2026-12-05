@@ -2669,8 +2669,8 @@ local highlights = {
     bg = "#000000"
   },
   TabLineSel = {
-    bg = "#009de6",
-    fg = "#000000"
+    bg = "#030405",
+    fg = "#a2a2a2"
   },
   TargetWord = {
     fg = "#00e1e1"
@@ -2822,7 +2822,10 @@ local highlights = {
   WildMenu = {
     bg = "#003d5a"
   },
-  WinBar = "StatusLine",
+  WinBar = {
+    bg = "#030405",
+    fg = "#828282"
+  },
   WinBarNC = "StatusLineNC",
   WinSeparator = {
     bold = true,
