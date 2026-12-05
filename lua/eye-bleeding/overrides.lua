@@ -49,7 +49,7 @@ return {
   ["@keyword.import"] = { fg = "#66b280", bold = true },
   ["@keyword.type"] = { fg = "#b89c13", bold = true },
   ["@keyword.repeat"] = { fg = "#a361ff", bold = true, nocombine = true },
-  ["@keyword.return"] = { fg = "#ff29c6", bold = true },
+  ["@keyword.return"] = { fg = "#db1fa9", bold = true },
   ["@keyword.exception"] = { fg = "#ff0f0f", bold = true },
   ["@keyword.conditional"] = { fg = "#a361ff", bold = true, nocombine = true },
   ["@keyword.conditional.ternary"] = { fg = "#bababa", bold = true, nocombine = true },

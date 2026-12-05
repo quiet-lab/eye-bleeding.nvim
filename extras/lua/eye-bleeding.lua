@@ -246,7 +246,7 @@ local highlights = {
   },
   ["@keyword.return"] = {
     bold = true,
-    fg = "#ff29c6"
+    fg = "#db1fa9"
   },
   ["@keyword.return.luadoc"] = "@comment",
   ["@keyword.storage"] = {

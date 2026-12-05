@@ -31,7 +31,7 @@ keyword = { modifiers = ["bold"] }
 "keyword.control.conditional" = { fg = "#cf69ff" }
 "keyword.control.exception" = { fg = "#cf69ff" }
 "keyword.control.repeat" = { fg = "#cf69ff" }
-"keyword.control.return" = { fg = "#ff29c6", modifiers = ["bold"] }
+"keyword.control.return" = { fg = "#db1fa9", modifiers = ["bold"] }
 "keyword.directive" = { fg = "#00fafa" }
 "keyword.function" = { fg = "#42b44a", modifiers = ["bold"] }
 "keyword.operator" = { fg = "#cf69ff" }
