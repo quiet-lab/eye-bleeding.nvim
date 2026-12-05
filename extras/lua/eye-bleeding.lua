@@ -1126,16 +1126,24 @@ local highlights = {
     fg = "#373737"
   },
   DiagnosticVirtualTextError = {
-    fg = "#b41b1b"
+    fg = "#b41b1b",
+    italic = true,
+    underline = true
   },
   DiagnosticVirtualTextHint = {
-    fg = "#00a7a2"
+    fg = "#00a7a2",
+    italic = true,
+    underline = true
   },
   DiagnosticVirtualTextInfo = {
-    fg = "#00a7a2"
+    fg = "#00a7a2",
+    italic = true,
+    underline = true
   },
   DiagnosticVirtualTextWarn = {
-    fg = "#ccad15"
+    fg = "#ccad15",
+    italic = true,
+    underline = true
   },
   DiagnosticWarn = {
     fg = "#ccad15"
@@ -1440,7 +1448,9 @@ local highlights = {
     fg = "#00aaca"
   },
   LspInlayHint = {
-    fg = "#3e3e3e"
+    fg = "#3e3e3e",
+    italic = true,
+    underline = true
   },
   LspKindArray = "@punctuation.bracket",
   LspKindBoolean = "@boolean",
