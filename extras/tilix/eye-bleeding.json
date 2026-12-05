@@ -2,7 +2,7 @@
     "name": "Eye Bleeding",
     "comment": "",
     "use-theme-colors": false,
-    "foreground-color": "#868686",
+    "foreground-color": "#939393",
     "background-color": "#000000",
     "palette": [
         "#000000",
@@ -20,7 +20,7 @@
         "#009de6",
         "#ba5fe6",
         "#00e1e1",
-        "#868686"
+        "#939393"
     ]
 }
   

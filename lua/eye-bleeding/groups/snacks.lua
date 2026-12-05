@@ -55,8 +55,8 @@ function M.get(c, opts)
     SnacksPickerBoxTitle      = { fg = c.orange, bg = c.bg_float },
     SnacksPickerSelected      = { fg = c.magenta2},
     SnacksPickerToggle        = "SnacksProfilerBadgeInfo",
-    SnacksPickerPickWinCurrent= { fg = c.fg, bg = c.magenta2, bold = true },
-    SnacksPickerPickWin       = { fg = c.fg, bg = c.bg_search, bold = true },
+    SnacksPickerPickWinCurrent= { fg = "#868686", bg = c.magenta2, bold = true },
+    SnacksPickerPickWin       = { fg = "#868686", bg = c.bg_search, bold = true },
     SnacksGhLabel             = { fg = c.blue1, bold = true },
     SnacksDiffLabel           = { fg = c.blue1, bold = true },
     SnacksGhDiffHeader        = { bg = Util.blend_bg(c.blue1, 0.1), fg = c.blue1 }

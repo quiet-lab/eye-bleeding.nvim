@@ -2,9 +2,9 @@
   "name": "Eye Bleeding",
   "type": "custom",
   "text": {
-    "primary": "#868686",
+    "primary": "#939393",
     "secondary": "#959595",
-    "response": "#868686"
+    "response": "#939393"
   },
   "background": {
     "primary": "#000000",
@@ -23,7 +23,7 @@
     "gradient": ["#009de6", "#ba5fe6", "#00e1e1"]
   },
   "Background": "#000000",
-  "Foreground": "#868686",
+  "Foreground": "#939393",
   "LightBlue": "#00bfe4",
   "AccentBlue": "#ba5fe6",
   "AccentPurple": "#a654cc",

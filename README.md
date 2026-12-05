@@ -123,7 +123,7 @@ lightline (`let g:lightline = { 'colorscheme': 'eye_bleeding' }`) и barbecue
      Семантические токены rust-analyzer не перекрашивают макросы:
      `@lsp.type.macro` и `@lsp.typemod.macro.*` пустые, виден вид Tree-sitter.
      Так же пусты `@lsp.type.keyword` и `@lsp.typemod.keyword.injected`:
-     у `@keyword` (и `@keyword.modifier`) свой цвет `#9d9d9d`, семантические
+     у `@keyword` (и `@keyword.modifier`) свой цвет `#8d8d8d`, семантические
      токены не должны перекрашивать им все ключевые слова.
 7. Начертания: жирными отображаются только конструкции, встроенные в язык
    (ключевые слова, группы `*.builtin`, настоящие специальные имена Python,

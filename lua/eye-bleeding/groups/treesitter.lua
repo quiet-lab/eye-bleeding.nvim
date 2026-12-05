@@ -27,7 +27,7 @@ function M.get(c, opts)
     -- queries/python/highlights.scm: special methods and attributes
     ["@function.builtin.dunder"]    = { fg = "#358f3b", bold = true, nocombine = true }, -- declaration
     ["@function.builtin.dunder.call"] = { fg = "#358f3b", bold = true, italic = true, nocombine = true }, -- call
-    ["@variable.builtin.dunder"]    = { fg = c.fg, bold = true, nocombine = true }, -- other uses, special attributes
+    ["@variable.builtin.dunder"]    = { fg = "#868686", bold = true, nocombine = true }, -- other uses, special attributes
     ["@constructor.lua"]            = { fg = c.magenta }, -- braces of tables, not class calls
     ["@constructor.tsx"]            = { fg = c.blue1 },
     ["@diff.delta"]                 = "DiffChange",
@@ -84,7 +84,7 @@ function M.get(c, opts)
     ["@punctuation.bracket"]        = { fg = c.fg_dark }, -- For brackets and parens.
     ["@punctuation.delimiter"]      = { fg = c.blue5 }, -- For delimiters ie: `.`
     ["@punctuation.special"]        = { fg = c.blue5 }, -- For special symbols (e.g. `{}` in string interpolation)
-    ["@punctuation.special.interpolation"] = { fg = c.fg, bold = true, nocombine = true }, -- `{}` of Python f-string interpolations: plain code look (see queries/python/highlights.scm)
+    ["@punctuation.special.interpolation"] = { fg = "#868686", bold = true, nocombine = true }, -- `{}` of Python f-string interpolations: plain code look (see queries/python/highlights.scm)
     ["@punctuation.special.markdown"] = { fg = c.orange }, -- For special symbols (e.g. `{}` in string interpolation)
     ["@string"]                     = "String",
     ["@string.documentation"]       = { fg = c.yellow },

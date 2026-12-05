@@ -27,11 +27,11 @@
   },
   "divider": "#00aaca",
   "error": "#b41b1b",
-  "fg": "#868686",
+  "fg": "#939393",
   "gutter": "#313131",
   "highlight": {
     "bg": "#1c1c1c",
-    "fg": "#868686"
+    "fg": "#939393"
   },
   "id": "eye-bleeding",
   "info": "#00a7a2",
@@ -41,7 +41,7 @@
   },
   "mdCodeBlock": {
     "bg": "#0c0c0c-1",
-    "fg": "#868686"
+    "fg": "#939393"
   },
   "mdHeading": {
     "bg": "#00111a",
@@ -110,7 +110,7 @@
   "name": "Eye Bleeding",
   "overlay": {
     "bg": "#0c0c0c",
-    "fg": "#868686"
+    "fg": "#939393"
   },
   "primary": "#009de6",
   "quiet": {
@@ -155,7 +155,7 @@
   },
   "ui": {
     "bg": "#0c0c0c",
-    "fg": "#868686"
+    "fg": "#939393"
   },
   "warn": "#ccad15"
 }

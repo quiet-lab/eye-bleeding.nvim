@@ -17,7 +17,7 @@
   commit_author: Some("#3ba243"),
   danger_fg: Some("#b41b1b"),
   push_gauge_bg: Some("#000000"),
-  push_gauge_fg: Some("#868686"),
+  push_gauge_fg: Some("#939393"),
   tag_fg: Some("#bf4373"),
   branch_fg: Some("#ccad15")
 )

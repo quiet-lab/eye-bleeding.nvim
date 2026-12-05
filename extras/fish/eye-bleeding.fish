@@ -1,5 +1,5 @@
 # eye-bleeding Color Palette
-set -l foreground 868686
+set -l foreground 939393
 set -l selection 003d5a
 set -l comment 5c5c5c
 set -l red b41b1b

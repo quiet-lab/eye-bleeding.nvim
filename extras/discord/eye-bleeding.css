@@ -1,8 +1,8 @@
 .theme-light,
 .theme-dark {
-  --header-primary: #868686;
+  --header-primary: #939393;
   --header-secondary: #959595;
-  --text-normal: #868686;
+  --text-normal: #939393;
   --text-muted: #959595;
   --text-link: #009de6;
   --text-link-low-saturation: #2ad3d3;
@@ -32,18 +32,18 @@
   --background-modifier-active: #3e3e3e2B;
   --info-positive-background: #3ba24326;
   --info-positive-foreground: #00a7a2;
-  --info-positive-text: #868686;
+  --info-positive-text: #939393;
   --brand-500: #007ab3;
   --brand-560: #009de6;
   --info-warning-background: #ccad1526;
   --info-warning-foreground: #ccad15;
-  --info-warning-text: #868686;
+  --info-warning-text: #939393;
   --info-danger-background:#b41b1b26;
   --info-danger-foreground: #b41b1b;
-  --info-danger-text: #868686;
+  --info-danger-text: #939393;
   --info-help-background: #2ad3d326;
   --info-help-foreground: #00a7a2;
-  --info-help-text: #868686;
+  --info-help-text: #939393;
   --status-positive-background: #00a7a2;
   --status-positive-text: #000000;
   --status-warning-background: #ccad15;
@@ -71,8 +71,8 @@
   --primary-dark-700: #1c1c1c;
   --primary-800: #1c1c1c;
   --status-green-560: #00a7a2;
-  --white-400: #868686;
-  --white-500: #868686;
+  --white-400: #939393;
+  --white-500: #939393;
   --guild-boosting-pink: #ba5fe6;
   --premium-perk-yellow: #ccad15;
   --premium-perk-purple: #a654cc;
@@ -95,7 +95,7 @@
   --button-secondary-background-hover: #313131;
   --button-secondary-background-active: #313131;
   --button-secondary-background-disabled: #585858;
-  --button-outline-danger-text: #868686;
+  --button-outline-danger-text: #939393;
   --button-outline-danger-border: #b41b1b;
   --button-outline-danger-background: transparent;
   --button-outline-danger-background-hover: #b41b1b;
@@ -104,7 +104,7 @@
   --button-outline-danger-background-active: #b41b1b;
   --button-outline-danger-text-active: #000000;
   --button-outline-danger-border-active: #b41b1b;
-  --button-outline-positive-text: #868686;
+  --button-outline-positive-text: #939393;
   --button-outline-positive-border: #00a7a2;
   --button-outline-positive-background: transparent;
   --button-outline-positive-background-hover: #3ba243;
@@ -113,7 +113,7 @@
   --button-outline-positive-background-active: #2fbab6;
   --button-outline-positive-text-active: #000000;
   --button-outline-positive-border-active: #3ba243;
-  --button-outline-brand-text: #868686;
+  --button-outline-brand-text: #939393;
   --button-outline-brand-border: #009de6;
   --button-outline-brand-background: transparent;
   --button-outline-brand-background-hover: #00bfe4;
@@ -122,7 +122,7 @@
   --button-outline-brand-background-active: #009de6;
   --button-outline-brand-text-active: #000000;
   --button-outline-brand-border-active: #00bfe4;
-  --button-outline-primary-text: #868686;
+  --button-outline-primary-text: #939393;
   --button-outline-primary-border: #3e3e3e;
   --button-outline-primary-background: transparent;
   --button-outline-primary-background-hover: #3e3e3e;
@@ -141,7 +141,7 @@
   --scrollbar-auto-scrollbar-color-track: #1c1c1c;
   --input-background: #1c1c1c;
   --input-placeholder-text: #585858;
-  --logo-primary: #868686;
+  --logo-primary: #939393;
   --control-brand-foreground: #009de6;
   --control-brand-foreground-new: #009de6;
   --mention-foreground: #009de6;
@@ -158,7 +158,7 @@
   --channel-text-area-placeholder: #3e3e3e7F;
   --channeltextarea-background: #0c0c0c;
   --activity-card-background: #1c1c1c;
-  --textbox-markdown-syntax: #868686;
+  --textbox-markdown-syntax: #939393;
   --spoiler-revealed-background: #1c1c1c;
   --spoiler-hidden-background: #5c5c5c;
   --android-navigation-bar-background: #1c1c1c;
@@ -166,10 +166,10 @@
   --bg-mod-faint: #0c0c0c;
   --bg-mod-subtle: #373737;
   --focus-primary: #009de6;
-  --interactive-normal: #868686;
+  --interactive-normal: #939393;
   --interactive-muted: #3e3e3e4C;
-  --interactive-hover: #868686;
-  --interactive-active: #868686;
+  --interactive-hover: #939393;
+  --interactive-active: #939393;
   --search-popout-option-non-text-color: #959595;
   --__spoiler-background-color--hidden: #003d59;
   --__spoiler-warning-background-color: #a654cc;
@@ -216,7 +216,7 @@ rect[mask="url(#svg-mask-status-offline)"] {
   --color-8: #00e1e1;
   --color-9: #009de6;
   --color-10: #ba5fe6;
-  --color-11: #868686;
+  --color-11: #939393;
   /* ---- HLJS Default -- */
   --hljs-attribute: var(--color-7);
   --hljs-nomarkup: var(--color-8);

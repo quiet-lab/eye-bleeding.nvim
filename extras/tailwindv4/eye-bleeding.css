@@ -31,7 +31,7 @@
   --color-eye-bleeding-diff-delete: oklch(from #400404 l c h);
   --color-eye-bleeding-diff-text: var(--color-eye-bleeding-blue7);
   --color-eye-bleeding-error: var(--color-eye-bleeding-red1);
-  --color-eye-bleeding-fg: oklch(from #868686 l c h);
+  --color-eye-bleeding-fg: oklch(from #939393 l c h);
   --color-eye-bleeding-fg-dark: oklch(from #959595 l c h);
   --color-eye-bleeding-fg-float: var(--color-eye-bleeding-fg);
   --color-eye-bleeding-fg-gutter: oklch(from #313131 l c h);

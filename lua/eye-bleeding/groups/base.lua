@@ -75,7 +75,7 @@ function M.get(c, opts)
     WinBar                      = "StatusLine" , -- window bar
     WinBarNC                    = "StatusLineNC", -- window bar in inactive windows
 
-    Bold                        = { bold = true, fg = c.fg }, -- (preferred) any bold text
+    Bold                        = { bold = true, fg = "#868686" }, -- (preferred) any bold text
     Character                   = { fg = c.green }, --  a character constant: 'c', '\n'
     Constant                    = { fg = c.orange }, -- (preferred) any constant
     Debug                       = { fg = c.orange }, --    debugging statements
