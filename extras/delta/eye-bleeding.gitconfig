@@ -9,4 +9,4 @@
   plus-emph-style               = syntax "#004745"
   plus-empty-line-marker-style  = syntax "#002826"
   line-numbers-plus-style       = "#5ca073"
-  line-numbers-zero-style       = "#3d3d3d"
+  line-numbers-zero-style       = "#313131"

@@ -1,8 +1,8 @@
 .theme-light,
 .theme-dark {
-  --header-primary: #a7a7a7;
+  --header-primary: #868686;
   --header-secondary: #959595;
-  --text-normal: #a7a7a7;
+  --text-normal: #868686;
   --text-muted: #959595;
   --text-link: #009de6;
   --text-link-low-saturation: #2ad3d3;
@@ -26,24 +26,24 @@
   --chat-background: #000000;
   --chat-border: #1c1c1c;
   --chat-input-container-background: #000000;
-  --background-modifier-hover: #4d4d4d26;
-  --background-modifier-selected: #4d4d4d32;
-  --background-modifier-accent: #4d4d4d42;
-  --background-modifier-active: #4d4d4d2B;
+  --background-modifier-hover: #3e3e3e26;
+  --background-modifier-selected: #3e3e3e32;
+  --background-modifier-accent: #3e3e3e42;
+  --background-modifier-active: #3e3e3e2B;
   --info-positive-background: #3ba24326;
   --info-positive-foreground: #00a7a2;
-  --info-positive-text: #a7a7a7;
+  --info-positive-text: #868686;
   --brand-500: #007ab3;
   --brand-560: #009de6;
   --info-warning-background: #ccad1526;
   --info-warning-foreground: #ccad15;
-  --info-warning-text: #a7a7a7;
+  --info-warning-text: #868686;
   --info-danger-background:#b41b1b26;
   --info-danger-foreground: #b41b1b;
-  --info-danger-text: #a7a7a7;
+  --info-danger-text: #868686;
   --info-help-background: #2ad3d326;
   --info-help-foreground: #00a7a2;
-  --info-help-text: #a7a7a7;
+  --info-help-text: #868686;
   --status-positive-background: #00a7a2;
   --status-positive-text: #000000;
   --status-warning-background: #ccad15;
@@ -65,14 +65,14 @@
   --yellow-360: #ccad15;
   --yellow-300: #ccad15;
   --red-400: #b41b1b;
-  --primary-100: #6e6e6e;
-  --primary-300: #6e6e6e;
-  --primary-400: #6e6e6e;
+  --primary-100: #585858;
+  --primary-300: #585858;
+  --primary-400: #585858;
   --primary-dark-700: #1c1c1c;
   --primary-800: #1c1c1c;
   --status-green-560: #00a7a2;
-  --white-400: #a7a7a7;
-  --white-500: #a7a7a7;
+  --white-400: #868686;
+  --white-500: #868686;
   --guild-boosting-pink: #ba5fe6;
   --premium-perk-yellow: #ccad15;
   --premium-perk-purple: #a654cc;
@@ -91,11 +91,11 @@
   --button-positive-background-hover: #2fbab6;
   --button-positive-background-active: #009e99;
   --button-positive-background-disabled: #00a7a2;
-  --button-secondary-background: #4d4d4d;
-  --button-secondary-background-hover: #3d3d3d;
-  --button-secondary-background-active: #3d3d3d;
-  --button-secondary-background-disabled: #6e6e6e;
-  --button-outline-danger-text: #a7a7a7;
+  --button-secondary-background: #3e3e3e;
+  --button-secondary-background-hover: #313131;
+  --button-secondary-background-active: #313131;
+  --button-secondary-background-disabled: #585858;
+  --button-outline-danger-text: #868686;
   --button-outline-danger-border: #b41b1b;
   --button-outline-danger-background: transparent;
   --button-outline-danger-background-hover: #b41b1b;
@@ -104,7 +104,7 @@
   --button-outline-danger-background-active: #b41b1b;
   --button-outline-danger-text-active: #000000;
   --button-outline-danger-border-active: #b41b1b;
-  --button-outline-positive-text: #a7a7a7;
+  --button-outline-positive-text: #868686;
   --button-outline-positive-border: #00a7a2;
   --button-outline-positive-background: transparent;
   --button-outline-positive-background-hover: #3ba243;
@@ -113,7 +113,7 @@
   --button-outline-positive-background-active: #2fbab6;
   --button-outline-positive-text-active: #000000;
   --button-outline-positive-border-active: #3ba243;
-  --button-outline-brand-text: #a7a7a7;
+  --button-outline-brand-text: #868686;
   --button-outline-brand-border: #009de6;
   --button-outline-brand-background: transparent;
   --button-outline-brand-background-hover: #00bfe4;
@@ -122,15 +122,15 @@
   --button-outline-brand-background-active: #009de6;
   --button-outline-brand-text-active: #000000;
   --button-outline-brand-border-active: #00bfe4;
-  --button-outline-primary-text: #a7a7a7;
-  --button-outline-primary-border: #4d4d4d;
+  --button-outline-primary-text: #868686;
+  --button-outline-primary-border: #3e3e3e;
   --button-outline-primary-background: transparent;
-  --button-outline-primary-background-hover: #4d4d4d;
+  --button-outline-primary-background-hover: #3e3e3e;
   --button-outline-primary-text-hover: #000000;
-  --button-outline-primary-border-hover: #4d4d4d;
-  --button-outline-primary-background-active: #4d4d4d;
+  --button-outline-primary-border-hover: #3e3e3e;
+  --button-outline-primary-background-active: #3e3e3e;
   --button-outline-primary-text-active: #000000;
-  --button-outline-primary-border-active: #4d4d4d;
+  --button-outline-primary-border-active: #3e3e3e;
   --modal-background: #000000;
   --modal-footer-background: #1c1c1c;
   --scrollbar-thin-thumb: #009de6;
@@ -140,12 +140,12 @@
   --scrollbar-auto-scrollbar-color-thumb: #009de6;
   --scrollbar-auto-scrollbar-color-track: #1c1c1c;
   --input-background: #1c1c1c;
-  --input-placeholder-text: #6e6e6e;
-  --logo-primary: #a7a7a7;
+  --input-placeholder-text: #585858;
+  --logo-primary: #868686;
   --control-brand-foreground: #009de6;
   --control-brand-foreground-new: #009de6;
   --mention-foreground: #009de6;
-  --mention-background: #454545;
+  --mention-background: #373737;
   --background-mentioned: #ccad1519;
   --background-mentioned-hover: #ccad1514;
   --background-message-hover: #0c0c0c3F;
@@ -155,21 +155,21 @@
   --background-message-highlight-hover: #009de60F;
   --channels-default: #959595;
   --channel-icon: #009de699;
-  --channel-text-area-placeholder: #4d4d4d7F;
+  --channel-text-area-placeholder: #3e3e3e7F;
   --channeltextarea-background: #0c0c0c;
   --activity-card-background: #1c1c1c;
-  --textbox-markdown-syntax: #a7a7a7;
+  --textbox-markdown-syntax: #868686;
   --spoiler-revealed-background: #1c1c1c;
   --spoiler-hidden-background: #5c5c5c;
   --android-navigation-bar-background: #1c1c1c;
   --android-ripple: #0000004C;
   --bg-mod-faint: #0c0c0c;
-  --bg-mod-subtle: #454545;
+  --bg-mod-subtle: #373737;
   --focus-primary: #009de6;
-  --interactive-normal: #a7a7a7;
-  --interactive-muted: #4d4d4d4C;
-  --interactive-hover: #a7a7a7;
-  --interactive-active: #a7a7a7;
+  --interactive-normal: #868686;
+  --interactive-muted: #3e3e3e4C;
+  --interactive-hover: #868686;
+  --interactive-active: #868686;
   --search-popout-option-non-text-color: #959595;
   --__spoiler-background-color--hidden: #003d59;
   --__spoiler-warning-background-color: #a654cc;
@@ -197,7 +197,7 @@ rect[mask="url(#svg-mask-status-dnd)"] {
 }
 
 rect[mask="url(#svg-mask-status-offline)"] {
-    fill: #6e6e6e;
+    fill: #585858;
 }
 
 /* hljs */
@@ -216,7 +216,7 @@ rect[mask="url(#svg-mask-status-offline)"] {
   --color-8: #00e1e1;
   --color-9: #009de6;
   --color-10: #ba5fe6;
-  --color-11: #a7a7a7;
+  --color-11: #868686;
   /* ---- HLJS Default -- */
   --hljs-attribute: var(--color-7);
   --hljs-nomarkup: var(--color-8);

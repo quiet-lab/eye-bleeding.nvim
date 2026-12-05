@@ -1,6 +1,6 @@
 module.exports =  {
   plain: {
-    color: "#a7a7a7",
+    color: "#868686",
     backgroundColor: "#000000",
   },
   styles: [
@@ -55,7 +55,7 @@ module.exports =  {
     {
       types: ["variable"],
       style: {
-        color: "#a7a7a7",
+        color: "#868686",
       },
     },
     {

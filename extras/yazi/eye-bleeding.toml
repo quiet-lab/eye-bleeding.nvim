@@ -30,25 +30,25 @@ border_style  = { fg = "#00aaca" }
 # Tab
 [tabs]
 active   = { fg = "#000000", bg = "#009de6" }
-inactive = { fg = "#009de6", bg = "#3d3d3d" }
+inactive = { fg = "#009de6", bg = "#313131" }
 
 [mode]
 normal_main = { fg = "#000000", bg = "#009de6", bold = true }
-normal_alt  = { fg = "#009de6", bg = "#3d3d3d" }
+normal_alt  = { fg = "#009de6", bg = "#313131" }
 
 select_main = { fg = "#000000", bg = "#ba5fe6", bold = true }
-select_alt  = { fg = "#ba5fe6", bg = "#3d3d3d" }
+select_alt  = { fg = "#ba5fe6", bg = "#313131" }
 
 unset_main  = { fg = "#000000", bg = "#a654cc", bold = true }
-unset_alt   = { fg = "#a654cc", bg = "#3d3d3d" }
+unset_alt   = { fg = "#a654cc", bg = "#313131" }
 
 [status]
-overall   = { fg = "#a7a7a7", bg = "#0c0c0c" }
+overall   = { fg = "#868686", bg = "#0c0c0c" }
 sep_left  = { open = "", close = "" }
 sep_right = { open = "", close = "" }
 
 # Progress
-progress_label  = { fg = "#a7a7a7", bold = true }
+progress_label  = { fg = "#868686", bold = true }
 progress_normal = { fg = "#007ab3", bg = "#1c1c1c" }
 progress_error  = { fg = "#b41b1b", bg = "#1c1c1c" }
 
@@ -57,12 +57,12 @@ perm_type  = { fg = "#009de6" }
 perm_read  = { fg = "#ccad15" }
 perm_write = { fg = "#b41b1b" }
 perm_exec  = { fg = "#3ba243" }
-perm_sep   = { fg = "#454545" }
+perm_sep   = { fg = "#373737" }
 
 [pick]
 border   = { fg = "#00aaca" }
-active   = { fg = "#a7a7a7",  bg = "#003d5a" }
-inactive = { fg = "#a7a7a7" }
+active   = { fg = "#868686",  bg = "#003d5a" }
+inactive = { fg = "#868686" }
 
 # Input
 [input]
@@ -74,8 +74,8 @@ selected = { bg = "#003d5a" }
 # Completion
 [cmp]
 border   = { fg = "#00a7a2" }
-active   = { fg = "#a7a7a7", bg = "#363636" }
-inactive = { fg = "#a7a7a7" }
+active   = { fg = "#868686", bg = "#363636" }
+inactive = { fg = "#868686" }
 
 icon_file    = ""
 icon_folder  = ""
@@ -85,7 +85,7 @@ icon_command = ""
 [tasks]
 border  = { fg = "#00aaca" }
 title   = { fg = "#00aaca" }
-hovered = { fg = "#a7a7a7", bg = "#003d5a" }
+hovered = { fg = "#868686", bg = "#003d5a" }
 
 # Which
 [which]
@@ -128,7 +128,7 @@ on      = { fg = "#3ba243" }
 run     = { fg = "#ba5fe6" }
 desc    = { fg = "#00e1e1" }
 hovered = { bg = "#1c1c1c" }
-footer  = { fg = "#a7a7a7", bg = "#000000" }
+footer  = { fg = "#868686", bg = "#000000" }
 
 [filetype]
 
@@ -155,6 +155,6 @@ rules = [
 
 	# Fallback
 	{ name = "*/", fg = "#009de6" },
-	{ name = "*", fg = "#a7a7a7" }
+	{ name = "*", fg = "#868686" }
 ]
     

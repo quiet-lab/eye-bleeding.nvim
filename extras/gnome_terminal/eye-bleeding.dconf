@@ -6,13 +6,13 @@
 
 [:<PROFILE_UUID>]
 background-color='rgb(0, 0, 0)'
-cursor-background-color='rgb(167, 167, 167)'
+cursor-background-color='rgb(134, 134, 134)'
 cursor-colors-set=true
 cursor-foreground-color='rgb(0, 0, 0)'
-foreground-color='rgb(167, 167, 167)'
-highlight-background-color='rgb(167, 167, 167)'
+foreground-color='rgb(134, 134, 134)'
+highlight-background-color='rgb(134, 134, 134)'
 highlight-colors-set=true
 highlight-foreground-color='rgb(0, 0, 0)'
-palette=['rgb(69, 69, 69)', 'rgb(180, 27, 27)', 'rgb(59, 162, 67)', 'rgb(204, 173, 21)', 'rgb(0, 157, 230)', 'rgb(186, 95, 230)', 'rgb(0, 225, 225)', 'rgb(167, 167, 167)', 'rgb(69, 69, 69)', 'rgb(180, 27, 27)', 'rgb(59, 162, 67)', 'rgb(204, 173, 21)', 'rgb(0, 157, 230)', 'rgb(186, 95, 230)', 'rgb(0, 225, 225)', 'rgb(167, 167, 167)']
+palette=['rgb(55, 55, 55)', 'rgb(180, 27, 27)', 'rgb(59, 162, 67)', 'rgb(204, 173, 21)', 'rgb(0, 157, 230)', 'rgb(186, 95, 230)', 'rgb(0, 225, 225)', 'rgb(134, 134, 134)', 'rgb(55, 55, 55)', 'rgb(180, 27, 27)', 'rgb(59, 162, 67)', 'rgb(204, 173, 21)', 'rgb(0, 157, 230)', 'rgb(186, 95, 230)', 'rgb(0, 225, 225)', 'rgb(134, 134, 134)']
 use-theme-colors=false
 visible-name='Eye Bleeding'

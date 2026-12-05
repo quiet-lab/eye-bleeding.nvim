@@ -1,25 +1,25 @@
 style:
   name: eye_bleeding
   body:
-    fgColor: '#a7a7a7'
+    fgColor: '#868686'
     bgColor: '#0c0c0c'
     secondaryTextColor: '#959595'
     tertiaryTextColor: '${fg_visual}'
-    borderColor: '#3d3d3d'
+    borderColor: '#313131'
   stat_table:
     keyFgColor: '#ccad15'
-    valueFgColor: '#a7a7a7'
+    valueFgColor: '#868686'
     logoColor: '#ccad15'
   proc_table:
     fgColor: '#009de6'
     fgWarning: '#ccad15'
-    fgPending: '#4d4d4d'
+    fgPending: '#3e3e3e'
     fgCompleted: '#3ba243'
     fgError: '#b41b1b'
-    headerFgColor: '#a7a7a7'
+    headerFgColor: '#868686'
   help:
     fgColor: '#00bfe4'
-    keyColor: '#a7a7a7'
+    keyColor: '#868686'
     hlColor: '#3ba243'
     categoryFgColor: '#2ad3d3'
   dialog:

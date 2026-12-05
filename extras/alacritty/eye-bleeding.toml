@@ -6,7 +6,7 @@
 # Default colors
 [colors.primary]
 background = '#000000'
-foreground = '#a7a7a7'
+foreground = '#868686'
 
 # Normal colors
 [colors.normal]
@@ -21,11 +21,11 @@ white = '#959595'
 
 # Bright colors
 [colors.bright]
-black = '#454545'
+black = '#373737'
 red = '#ff5555'
 green = '#00e82d'
 yellow = '#ffe49e'
 blue = '#5fbaff'
 magenta = '#d481ff'
 cyan = '#a3ffff'
-white = '#a7a7a7'
+white = '#868686'

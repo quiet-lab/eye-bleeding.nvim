@@ -1,11 +1,11 @@
 # eye-bleeding
 
 # Syntax Highlighting Colors
-fish_color_normal a7a7a7
+fish_color_normal 868686
 fish_color_command 00e1e1
 fish_color_keyword ba5fe6
 fish_color_quote ccad15
-fish_color_redirection a7a7a7
+fish_color_redirection 868686
 fish_color_end e67a00
 fish_color_option ba5fe6
 fish_color_error b41b1b
@@ -20,6 +20,6 @@ fish_color_autosuggestion 5c5c5c
 # Completion Pager Colors
 fish_pager_color_progress 5c5c5c
 fish_pager_color_prefix 00e1e1
-fish_pager_color_completion a7a7a7
+fish_pager_color_completion 868686
 fish_pager_color_description 5c5c5c
 fish_pager_color_selected_background --background=003d5a

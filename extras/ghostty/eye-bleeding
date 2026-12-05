@@ -6,17 +6,17 @@ palette = 4=#009de6
 palette = 5=#ba5fe6
 palette = 6=#00e1e1
 palette = 7=#959595
-palette = 8=#454545
+palette = 8=#373737
 palette = 9=#ff5555
 palette = 10=#00e82d
 palette = 11=#ffe49e
 palette = 12=#5fbaff
 palette = 13=#d481ff
 palette = 14=#a3ffff
-palette = 15=#a7a7a7
+palette = 15=#868686
 
 background = #000000
-foreground = #a7a7a7
-cursor-color = #a7a7a7
+foreground = #868686
+cursor-color = #868686
 selection-background = #003d5a
-selection-foreground = #a7a7a7
+selection-foreground = #868686

@@ -5,17 +5,17 @@ Color=0,0,0
 Color=0,61,90
 
 [Foreground]
-Color=167,167,167
+Color=134,134,134
 
 [ForegroundIntense]
 Bold=true
-Color=167,167,167
+Color=134,134,134
 
 [Color0]
 Color=#000000
 
 [Color0Intense]
-Color=#454545
+Color=#373737
 
 [Color1]
 Color=#b41b1b
@@ -57,7 +57,7 @@ Color=#a3ffff
 Color=#959595
 
 [Color7Intense]
-Color=#a7a7a7
+Color=#868686
 
 [General]
 Description=Eye Bleeding

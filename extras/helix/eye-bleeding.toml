@@ -36,11 +36,11 @@ keyword = { modifiers = ["bold"] }
 "keyword.function" = { fg = "#3ba243", modifiers = ["bold"] }
 "keyword.operator" = { fg = "#ba5fe6" }
 label = { fg = "#009de6" }
-"markup.bold" = { fg = "#a7a7a7", modifiers = ["bold"] }
+"markup.bold" = { fg = "#868686", modifiers = ["bold"] }
 "markup.heading" = { fg = "#0077af", modifiers = ["bold"] }
-"markup.heading.completion" = { bg = "#0c0c0c", fg = "#a7a7a7" }
+"markup.heading.completion" = { bg = "#0c0c0c", fg = "#868686" }
 "markup.heading.hover" = { bg = "#363636" }
-"markup.italic" = { fg = "#a7a7a7", modifiers = ["italic"] }
+"markup.italic" = { fg = "#868686", modifiers = ["italic"] }
 "markup.link" = { fg = "#00a7a2" }
 "markup.link.label" = { fg = "#00bfe4" }
 "markup.link.text" = { fg = "#00a7a2" }
@@ -49,9 +49,9 @@ label = { fg = "#009de6" }
 "markup.normal.completion" = { fg = "#5c5c5c" }
 "markup.normal.hover" = { fg = "#959595" }
 "markup.raw" = { fg = "#3ba243" }
-"markup.raw.inline" = { bg = "#454545", fg = "#009de6" }
+"markup.raw.inline" = { bg = "#373737", fg = "#009de6" }
 "markup.strikethrough" = { modifiers = ["crossed_out"] }
-namespace = { fg = "#a7a7a7" }
+namespace = { fg = "#868686" }
 operator = { fg = "#2ad3d3" }
 special = { fg = "#00bfe4" }
 string = { fg = "#3ba243" }
@@ -64,28 +64,28 @@ type = { fg = "#ccad15" }
 "type.enum.variant" = { fg = "#e67a00" }
 "ui.background" = { bg = "bg" }
 "ui.bufferline.active" = { bg = "bg_visual", fg = "fg" }
-"ui.cursor" = { bg = "#a7a7a7", fg = "#000000" }
+"ui.cursor" = { bg = "#868686", fg = "#000000" }
 "ui.cursor.match" = { fg = "#e67a00", modifiers = ["bold"] }
-"ui.linenr" = { fg = "#3d3d3d" }
+"ui.linenr" = { fg = "#313131" }
 "ui.linenr.select" = { fg = "#e67a00", modifiers = ["bold"] }
-"ui.menu" = { bg = "#0c0c0c", fg = "#a7a7a7" }
+"ui.menu" = { bg = "#0c0c0c", fg = "#868686" }
 "ui.menu.scroll" = { bg = 1381653, fg = 4473924 }
 "ui.menu.selected" = { bg = "#363636" }
 "ui.popup" = { bg = "#0c0c0c", fg = "#00aaca" }
 "ui.selection" = { bg = "bg_highlight" }
 "ui.statusline" = { bg = "#0c0c0c", fg = "#959595" }
-"ui.statusline.inactive" = { bg = "#0c0c0c", fg = "#3d3d3d" }
+"ui.statusline.inactive" = { bg = "#0c0c0c", fg = "#313131" }
 "ui.statusline.normal" = { bg = "blue", fg = "black" }
-"ui.text" = { bg = "#000000", fg = "#a7a7a7" }
+"ui.text" = { bg = "#000000", fg = "#868686" }
 "ui.text.focus" = { bg = "#003d5a" }
 "ui.text.inactive" = { fg = "#5c5c5c", modifiers = ["italic"] }
-"ui.text.info" = { bg = "#0c0c0c", fg = "#a7a7a7" }
+"ui.text.info" = { bg = "#0c0c0c", fg = "#868686" }
 "ui.virtual.inlay-hint" = { bg = "#001312", fg = "#00a7a2" }
-"ui.window" = { fg = "#3d3d3d", modifiers = ["bold"] }
+"ui.window" = { fg = "#313131", modifiers = ["bold"] }
 variable = 
 "variable.builtin" = { modifiers = ["bold"] }
-"variable.other.member" = { fg = "#a7a7a7" }
-"variable.parameter" = { fg = "#a7a7a7" }
+"variable.other.member" = { fg = "#868686" }
+"variable.parameter" = { fg = "#868686" }
 warning = { fg = "#ccad15" }
 
 [palette]
@@ -107,26 +107,26 @@ blue2 = "#00a7a2"
 blue5 = "#2ad3d3"
 blue6 = "#79d0d0"
 blue7 = "#003d59"
-border = "#3d3d3d"
+border = "#313131"
 border_highlight = "#00aaca"
 comment = "#5c5c5c"
 cyan = "#00e1e1"
-dark3 = "#4d4d4d"
-dark5 = "#6e6e6e"
+dark3 = "#3e3e3e"
+dark5 = "#585858"
 "diff.add" = "#002826"
 "diff.change" = "#00090d"
 "diff.delete" = "#400404"
 "diff.text" = "#003d59"
 error = "#b41b1b"
-fg = "#a7a7a7"
+fg = "#868686"
 fg_dark = "#959595"
-fg_float = "#a7a7a7"
-fg_gutter = "#3d3d3d"
+fg_float = "#868686"
+fg_gutter = "#313131"
 fg_sidebar = "#959595"
 "git.add" = "#5ca073"
 "git.change" = "#376faa"
 "git.delete" = "#e62727"
-"git.ignore" = "#4d4d4d"
+"git.ignore" = "#3e3e3e"
 green = "#3ba243"
 green1 = "#2fbab6"
 green2 = "#009e99"
@@ -148,7 +148,7 @@ red = "#b41b1b"
 red1 = "#b41b1b"
 teal = "#00a7a2"
 "terminal.black" = "#000000"
-"terminal.black_bright" = "#454545"
+"terminal.black_bright" = "#373737"
 "terminal.blue" = "#009de6"
 "terminal.blue_bright" = "#5fbaff"
 "terminal.cyan" = "#00e1e1"
@@ -160,10 +160,10 @@ teal = "#00a7a2"
 "terminal.red" = "#b41b1b"
 "terminal.red_bright" = "#ff5555"
 "terminal.white" = "#959595"
-"terminal.white_bright" = "#a7a7a7"
+"terminal.white_bright" = "#868686"
 "terminal.yellow" = "#ccad15"
 "terminal.yellow_bright" = "#ffe49e"
-terminal_black = "#454545"
+terminal_black = "#373737"
 todo = "#009de6"
 warning = "#ccad15"
 yellow = "#ccad15"

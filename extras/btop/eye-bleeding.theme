@@ -1,10 +1,10 @@
 # Theme: eye_bleeding
 
 theme[main_bg]="#000000"
-theme[main_fg]="#a7a7a7"
+theme[main_fg]="#868686"
 
 # Title color for boxes
-theme[title]="#a7a7a7"
+theme[title]="#868686"
 
 # Highlight color for keyboard shortcuts
 theme[hi_fg]="#e67a00"

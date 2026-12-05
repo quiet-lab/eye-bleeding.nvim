@@ -1,13 +1,13 @@
 colourful: true
 
 filekinds:
-  normal: { foreground: "#a7a7a7" }
+  normal: { foreground: "#868686" }
   directory: { foreground: "#009de6" }
   symlink: { foreground: "#00bfe4" }
-  pipe: { foreground: "#454545" }
+  pipe: { foreground: "#373737" }
   block_device: { foreground: "#ccad15" }
   char_device: { foreground: "#ccad15" }
-  socket: { foreground: "#454545" }
+  socket: { foreground: "#373737" }
   special: { foreground: "#a654cc" }
   executable: { foreground: "#3ba243" }
   mount_point: { foreground: "#79d0d0" }
@@ -25,7 +25,7 @@ perms:
   other_execute: { foreground: "#3ba243" }
   special_user_file: { foreground: "#bf4373" }
   special_other: { foreground: "#b41b1b" }
-  attribute: { foreground: "#6e6e6e" }
+  attribute: { foreground: "#585858" }
 
 size:
   major: { foreground: "#00bfe4" }
@@ -47,7 +47,7 @@ users:
   user_other: { foreground: "#00bfe4" }
   group_yours: { foreground: "#2ad3d3" }
   group_root: { foreground: "#ba5fe6" }
-  group_other: { foreground: "#a7a7a7" }
+  group_other: { foreground: "#868686" }
 
 links:
   normal: { foreground: "#2ad3d3" }
@@ -59,18 +59,18 @@ git:
   deleted: { foreground: "#b41b1b" }
   renamed: { foreground: "#00bfe4" }
   typechange: { foreground: "#00bfe4" }
-  ignored: { foreground: "#4d4d4d" }
+  ignored: { foreground: "#3e3e3e" }
   conflicted: { foreground: "#e67a00" }
 
 git_repo:
-  branch_main: { foreground: "#6e6e6e" }
+  branch_main: { foreground: "#585858" }
   branch_other: { foreground: "#79d0d0" }
   git_clean: { foreground: "#1c1c1c" }
   git_dirty: { foreground: "#ba5fe6" }
 
 security_context:
-  colon: { foreground: "#4d4d4d" }
-  user: { foreground: "#6e6e6e" }
+  colon: { foreground: "#3e3e3e" }
+  user: { foreground: "#585858" }
   role: { foreground: "#00bfe4" }
   typ: { foreground: "#007ab3" }
   range: { foreground: "#a654cc" }
@@ -83,15 +83,15 @@ file_type:
   crypto: { foreground: "#b41b1b" }
   document: { foreground: "#959595" }
   compressed: { foreground: "#e67a00" }
-  temp: { foreground: "#6e6e6e" }
-  compiled: { foreground: "#6e6e6e" }
+  temp: { foreground: "#585858" }
+  compiled: { foreground: "#585858" }
   build: { foreground: "#00a7a2" }
   source: { foreground: "#ba5fe6" }
 
 punctuation: { foreground: "#1c1c1c" }
 date: { foreground: "#ccad15" }
-inode: { foreground: "#6e6e6e" }
-blocks: { foreground: "#6e6e6e" }
+inode: { foreground: "#585858" }
+blocks: { foreground: "#585858" }
 header: { foreground: "#959595" }
 octal: { foreground: "#e67a00" }
 flags: { foreground: "#a654cc" }

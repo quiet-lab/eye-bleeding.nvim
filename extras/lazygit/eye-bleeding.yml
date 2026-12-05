@@ -24,4 +24,4 @@ gui:
     unstagedChangesColor:
       - "#b41b1b"
     defaultFgColor:
-      - "#a7a7a7"
+      - "#868686"
