@@ -9,7 +9,7 @@ constant = { fg = "#ff8800" }
 "constant.numeric" = { fg = "#ff8800", modifiers = ["italic"] }
 "constant.numeric.float" = { fg = "#ff8800", modifiers = ["italic"] }
 "constant.numeric.integer" = { fg = "#ff8800", modifiers = ["italic"] }
-constructor = { fg = "#ffd500" }
+constructor = { fg = "#d9b500" }
 "diagnostic.error" = { underline = { style = "curl" } }
 "diagnostic.hint" = { underline = { style = "curl" } }
 "diagnostic.info" = { underline = { style = "curl" } }
@@ -58,8 +58,8 @@ string = { fg = "#4ed457" }
 "string.regexp" = { fg = "#ff5999" }
 "string.special" = { fg = "#00d4fd" }
 tag = { fg = "#cf69ff" }
-type = { fg = "#ffd500" }
-"type.builtin" = { fg = "#ffd500", modifiers = ["bold"] }
+type = { fg = "#d9b500" }
+"type.builtin" = { fg = "#d9b500", modifiers = ["bold"] }
 "type.enum" = 
 "type.enum.variant" = { fg = "#ff8800" }
 "ui.background" = { bg = "bg" }
@@ -86,7 +86,7 @@ variable =
 "variable.builtin" = { modifiers = ["bold"] }
 "variable.other.member" = { fg = "#bababa" }
 "variable.parameter" = { fg = "#bababa" }
-warning = { fg = "#ffd500" }
+warning = { fg = "#d9b500" }
 
 [palette]
 bg = "#000000"
@@ -137,7 +137,7 @@ magenta2 = "#bf4373"
 orange = "#ff8800"
 purple = "#a654cc"
 rainbow = "#00aeff"
-"rainbow.2" = "#ffd500"
+"rainbow.2" = "#d9b500"
 "rainbow.3" = "#4ed457"
 "rainbow.4" = "#00bab4"
 "rainbow.5" = "#cf69ff"
@@ -161,9 +161,9 @@ teal = "#00bab4"
 "terminal.red_bright" = "#ff5555"
 "terminal.white" = "#959595"
 "terminal.white_bright" = "#bababa"
-"terminal.yellow" = "#ffd500"
+"terminal.yellow" = "#d9b500"
 "terminal.yellow_bright" = "#ffe49e"
 terminal_black = "#4d4d4d"
 todo = "#00aeff"
-warning = "#ffd500"
-yellow = "#ffd500"
+warning = "#d9b500"
+yellow = "#d9b500"

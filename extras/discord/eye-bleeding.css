@@ -7,7 +7,7 @@
   --text-link: #00aeff;
   --text-link-low-saturation: #2feaea;
   --text-positive: #00bab4;
-  --text-warning: #ffd500;
+  --text-warning: #d9b500;
   --text-danger: #ff2b2b;
   --text-brand: #00aeff;
   --background-primary: #000000;
@@ -35,8 +35,8 @@
   --info-positive-text: #bababa;
   --brand-500: #007ab3;
   --brand-560: #00aeff;
-  --info-warning-background: #ffd50026;
-  --info-warning-foreground: #ffd500;
+  --info-warning-background: #d9b50026;
+  --info-warning-foreground: #d9b500;
   --info-warning-text: #bababa;
   --info-danger-background:#ff2b2b26;
   --info-danger-foreground: #ff2b2b;
@@ -46,24 +46,24 @@
   --info-help-text: #bababa;
   --status-positive-background: #00bab4;
   --status-positive-text: #000000;
-  --status-warning-background: #ffd500;
+  --status-warning-background: #d9b500;
   --status-warning-text: #000000;
   --status-danger-background: #ff2b2b;
   --status-danger-text: #000000;
   --status-danger: #ff2b2b;
   --status-positive: #00bab4;
-  --status-warning: #ffd500;
-  --status-yellow-400: #ffd500;
+  --status-warning: #d9b500;
+  --status-yellow-400: #d9b500;
   --status-green-600: #00bab4;
   --primary-dark-600: #000000;
-  --status-yellow-560: #ffd500;
+  --status-yellow-560: #d9b500;
   --status-red-500: #ff2b2b;
   --status-red-530: #ff2b2b;
-  --status-yellow-500: #ffd500;
+  --status-yellow-500: #d9b500;
   --black-500: #1c1c1c;
   --green-360: #00bab4;
-  --yellow-360: #ffd500;
-  --yellow-300: #ffd500;
+  --yellow-360: #d9b500;
+  --yellow-300: #d9b500;
   --red-400: #ff2b2b;
   --primary-100: #7a7a7a;
   --primary-300: #7a7a7a;
@@ -74,7 +74,7 @@
   --white-400: #bababa;
   --white-500: #bababa;
   --guild-boosting-pink: #cf69ff;
-  --premium-perk-yellow: #ffd500;
+  --premium-perk-yellow: #d9b500;
   --premium-perk-purple: #a654cc;
   --premium-perk-dark-blue: #00aeff;
   --premium-perk-light-blue: #00d4fd;
@@ -146,8 +146,8 @@
   --control-brand-foreground-new: #00aeff;
   --mention-foreground: #00aeff;
   --mention-background: #4d4d4d;
-  --background-mentioned: #ffd50019;
-  --background-mentioned-hover: #ffd50014;
+  --background-mentioned: #d9b50019;
+  --background-mentioned-hover: #d9b50014;
   --background-message-hover: #0c0c0c3F;
   --background-message-automod: #cf69ff0C;
   --background-message-automod-hover: #cf69ff19;
@@ -189,7 +189,7 @@ rect[mask="url(#svg-mask-status-online)"] {
 }
 
 rect[mask="url(#svg-mask-status-idle)"] {
-    fill: #ffd500;
+    fill: #d9b500;
 }
 
 rect[mask="url(#svg-mask-status-dnd)"] {
@@ -208,7 +208,7 @@ rect[mask="url(#svg-mask-status-offline)"] {
   --text-default: #959595;
   --color-1: #ff2b2b;
   --color-2: #ff8800;
-  --color-3: #ffd500;
+  --color-3: #d9b500;
   --color-4: #4ed457;
   --color-5: #2fbab6;
   --color-6: #79d0d0;

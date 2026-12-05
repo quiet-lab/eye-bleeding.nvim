@@ -33,40 +33,40 @@ theme[div_line]="#00aaca"
 
 # Temperature graph colors
 theme[temp_start]="#4ed457"
-theme[temp_mid]="#ffd500"
+theme[temp_mid]="#d9b500"
 theme[temp_end]="#ff2b2b"
 
 # CPU graph colors
 theme[cpu_start]="#4ed457"
-theme[cpu_mid]="#ffd500"
+theme[cpu_mid]="#d9b500"
 theme[cpu_end]="#ff2b2b"
 
 # Mem/Disk free meter
 theme[free_start]="#4ed457"
-theme[free_mid]="#ffd500"
+theme[free_mid]="#d9b500"
 theme[free_end]="#ff2b2b"
 
 # Mem/Disk cached meter
 theme[cached_start]="#4ed457"
-theme[cached_mid]="#ffd500"
+theme[cached_mid]="#d9b500"
 theme[cached_end]="#ff2b2b"
 
 # Mem/Disk available meter
 theme[available_start]="#4ed457"
-theme[available_mid]="#ffd500"
+theme[available_mid]="#d9b500"
 theme[available_end]="#ff2b2b"
 
 # Mem/Disk used meter
 theme[used_start]="#4ed457"
-theme[used_mid]="#ffd500"
+theme[used_mid]="#d9b500"
 theme[used_end]="#ff2b2b"
 
 # Download graph colors
 theme[download_start]="#4ed457"
-theme[download_mid]="#ffd500"
+theme[download_mid]="#d9b500"
 theme[download_end]="#ff2b2b"
 
 # Upload graph colors
 theme[upload_start]="#4ed457"
-theme[upload_mid]="#ffd500"
+theme[upload_mid]="#d9b500"
 theme[upload_end]="#ff2b2b"
