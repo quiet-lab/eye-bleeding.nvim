@@ -120,7 +120,7 @@ function M.get(c, opts)
     DiagnosticWarn              = { fg = c.warning }, -- Used as the base highlight group. Other Diagnostic highlights link to this by default
     DiagnosticInfo              = { fg = c.info }, -- Used as the base highlight group. Other Diagnostic highlights link to this by default
     DiagnosticHint              = { fg = c.hint }, -- Used as the base highlight group. Other Diagnostic highlights link to this by default
-    DiagnosticUnnecessary       = { fg = c.terminal_black }, -- Used as the base highlight group. Other Diagnostic highlights link to this by default
+    DiagnosticUnnecessary       = {}, -- Used as the base highlight group. Other Diagnostic highlights link to this by default. Intentionally empty: unreachable/unused code keeps its syntax colors
     DiagnosticVirtualTextError  = { fg = c.error, underdotted = true, italic = true }, -- Used for "Error" diagnostic virtual text
     DiagnosticVirtualTextWarn   = { fg = c.warning, underdotted = true, italic = true }, -- Used for "Warning" diagnostic virtual text
     DiagnosticVirtualTextInfo   = { fg = c.info, underdotted = true, italic = true }, -- Used for "Information" diagnostic virtual text

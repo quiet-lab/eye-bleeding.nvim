@@ -40,7 +40,7 @@ hi DiagnosticUnderlineError gui=undercurl guibg=NONE guisp=#b41b1b
 hi DiagnosticUnderlineHint gui=undercurl guibg=NONE guisp=#00a7a2
 hi DiagnosticUnderlineInfo gui=undercurl guibg=NONE guisp=#00a7a2
 hi DiagnosticUnderlineWarn gui=undercurl guibg=NONE guisp=#ccad15
-hi DiagnosticUnnecessary guibg=NONE guifg=#373737
+hi DiagnosticUnnecessary guibg=NONE guifg=NONE
 hi DiagnosticVirtualTextError gui=italic,underdotted guibg=NONE guifg=#b41b1b
 hi DiagnosticVirtualTextHint gui=italic,underdotted guibg=NONE guifg=#00a7a2
 hi DiagnosticVirtualTextInfo gui=italic,underdotted guibg=NONE guifg=#00a7a2

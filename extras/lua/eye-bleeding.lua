@@ -1125,9 +1125,7 @@ local highlights = {
     sp = "#ccad15",
     undercurl = true
   },
-  DiagnosticUnnecessary = {
-    fg = "#373737"
-  },
+  DiagnosticUnnecessary = {},
   DiagnosticVirtualTextError = {
     fg = "#b41b1b",
     italic = true,
