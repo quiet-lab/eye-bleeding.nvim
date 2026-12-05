@@ -1512,7 +1512,7 @@ local highlights = {
     fg = "#3ba243"
   },
   LspSagaFinderSelection = {
-    fg = "#003d5a"
+    fg = "#0f0000"
   },
   LspSagaHoverBorder = {
     fg = "#009de6"
@@ -1524,7 +1524,7 @@ local highlights = {
     fg = "#b41b1b"
   },
   LspSignatureActiveParameter = {
-    bg = "#001824",
+    bg = "#060000",
     bold = true
   },
   MatchParen = {
@@ -2265,7 +2265,7 @@ local highlights = {
     fg = "#009de6"
   },
   QuickFixLine = {
-    bg = "#003d5a",
+    bg = "#0f0000",
     bold = true
   },
   RainbowDelimiterBlue = {
@@ -2658,7 +2658,7 @@ local highlights = {
     fg = "#1c1c1c"
   },
   SneakScope = {
-    bg = "#003d5a"
+    bg = "#0f0000"
   },
   Special = {
     fg = "#00bfe4"
@@ -2836,10 +2836,10 @@ local highlights = {
     fg = "#3ba243"
   },
   Visual = {
-    bg = "#003d5a"
+    bg = "#0f0000"
   },
   VisualNOS = {
-    bg = "#003d5a"
+    bg = "#0f0000"
   },
   WarningMsg = {
     fg = "#ccad15"
@@ -2866,7 +2866,7 @@ local highlights = {
     fg = "#313131"
   },
   WildMenu = {
-    bg = "#003d5a"
+    bg = "#0f0000"
   },
   WinBar = {
     bg = "#030405",

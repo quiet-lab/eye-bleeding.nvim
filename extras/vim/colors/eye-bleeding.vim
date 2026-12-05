@@ -97,7 +97,7 @@ hi LspInlayHint gui=italic,underdotted guibg=NONE guifg=#3e3e3e
 hi LspReferenceRead guibg=#040608
 hi LspReferenceText guibg=#040608
 hi LspReferenceWrite guibg=#040608
-hi LspSignatureActiveParameter gui=bold guibg=#001824
+hi LspSignatureActiveParameter gui=bold guibg=#060000
 hi MatchParen gui=bold guibg=NONE guifg=#e67a00
 hi MiniAnimateCursor gui=nocombine guibg=NONE
 hi MiniCompletionActiveParameter gui=underline guibg=NONE
@@ -204,12 +204,12 @@ hi PmenuSel guibg=#363636
 hi PmenuThumb guibg=#313131
 hi PreProc guibg=NONE guifg=#00e1e1
 hi Question guibg=NONE guifg=#009de6
-hi QuickFixLine gui=bold guibg=#003d5a
+hi QuickFixLine gui=bold guibg=#0f0000
 hi Search guibg=#04081b
 hi SignColumn guibg=#000000 guifg=#313131
 hi SignColumnSB guibg=#0c0c0c guifg=#313131
 hi Sneak guibg=#ba5fe6 guifg=#1c1c1c
-hi SneakScope guibg=#003d5a
+hi SneakScope guibg=#0f0000
 hi Special guibg=NONE guifg=#00bfe4
 hi SpecialKey guibg=NONE guifg=#3e3e3e
 hi SpellBad gui=undercurl guibg=NONE guisp=#b41b1b
@@ -243,11 +243,11 @@ hi VimwikiLink guibg=NONE guifg=#009de6
 hi VimwikiList guibg=NONE guifg=#e67a00
 hi VimwikiMarkers guibg=NONE guifg=#009de6
 hi VimwikiTag guibg=NONE guifg=#3ba243
-hi Visual guibg=#003d5a
-hi VisualNOS guibg=#003d5a
+hi Visual guibg=#0f0000
+hi VisualNOS guibg=#0f0000
 hi WarningMsg guibg=NONE guifg=#ccad15
 hi Whitespace guibg=NONE guifg=#313131
-hi WildMenu guibg=#003d5a
+hi WildMenu guibg=#0f0000
 hi WinSeparator gui=bold guibg=NONE guifg=#313131
 hi debugBreakpoint guibg=#001312 guifg=#00a7a2
 hi debugPC guibg=#0c0c0c

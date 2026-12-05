@@ -43,7 +43,7 @@ function M.setup(opts)
     or opts.styles.floats == "dark" and colors.bg_dark
     or colors.bg
 
-  colors.bg_visual = Util.blend_bg(colors.blue0, 0.5)
+  colors.bg_visual = "#0f0000"
   colors.bg_search = colors.blue0
   colors.fg_sidebar = colors.fg_dark
   colors.fg_float = colors.fg
