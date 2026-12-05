@@ -5,24 +5,24 @@
     "backgroundColor": "#000000",
     "colorPaletteOverrides": [
       "#000000",
-      "#c81e1e",
-      "#42b44a",
-      "#e3c017",
-      "#00aeff",
-      "#cf69ff",
-      "#00fafa",
+      "#b41b1b",
+      "#3ba243",
+      "#ccad15",
+      "#009de6",
+      "#ba5fe6",
+      "#00e1e1",
       "#959595",
-      "#4d4d4d",
+      "#454545",
       "#ff5555",
       "#00e82d",
       "#ffe49e",
       "#5fbaff",
       "#d481ff",
       "#a3ffff",
-      "#bababa",
+      "#a7a7a7",
     ],
-    "cursorColor": "#bababa",
-    "foregroundColor": "#bababa"
+    "cursorColor": "#a7a7a7",
+    "foregroundColor": "#a7a7a7"
   }
 }
 

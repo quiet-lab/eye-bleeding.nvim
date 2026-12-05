@@ -4,19 +4,19 @@
 
 themes {
     eye_bleeding {
-        fg "#bababa"
+        fg "#a7a7a7"
         bg "#1c1c1c"
         // Black should match the terminal background color
         // This ensures the top and bottom bars are transparent
         black "#000000"
-        red "#c81e1e"
-        green "#42b44a"
-        yellow "#e3c017"
-        blue "#00aeff"
-        magenta "#cf69ff"
-        cyan "#00fafa"
+        red "#b41b1b"
+        green "#3ba243"
+        yellow "#ccad15"
+        blue "#009de6"
+        magenta "#ba5fe6"
+        cyan "#00e1e1"
         white "#959595"
-        orange "#ff8800"
+        orange "#e67a00"
     }
 }
 

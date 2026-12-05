@@ -8,5 +8,5 @@
   plus-non-emph-style           = syntax "#002826"
   plus-emph-style               = syntax "#004745"
   plus-empty-line-marker-style  = syntax "#002826"
-  line-numbers-plus-style       = "#66b280"
-  line-numbers-zero-style       = "#444444"
+  line-numbers-plus-style       = "#5ca073"
+  line-numbers-zero-style       = "#3d3d3d"

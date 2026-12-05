@@ -1,23 +1,23 @@
 ! eye-bleeding colors for Xresources
 
 *background: #000000
-*foreground: #bababa
+*foreground: #a7a7a7
 
 *color0: #000000
-*color1: #c81e1e
-*color2: #42b44a
-*color3: #e3c017
-*color4: #00aeff
-*color5: #cf69ff
-*color6: #00fafa
+*color1: #b41b1b
+*color2: #3ba243
+*color3: #ccad15
+*color4: #009de6
+*color5: #ba5fe6
+*color6: #00e1e1
 *color7: #959595
 
-*color8: #4d4d4d
-*color9: #c81e1e
-*color10: #42b44a
-*color11: #e3c017
-*color12: #00aeff
-*color13: #cf69ff
-*color14: #00fafa
-*color15: #bababa
+*color8: #454545
+*color9: #b41b1b
+*color10: #3ba243
+*color11: #ccad15
+*color12: #009de6
+*color13: #ba5fe6
+*color14: #00e1e1
+*color15: #a7a7a7
  

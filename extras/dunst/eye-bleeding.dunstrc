@@ -3,15 +3,15 @@
 
 [urgency_low]
     background = "#0c0c0c"
-    foreground = "#bababa"
-    frame_color = "#bababa"
+    foreground = "#a7a7a7"
+    frame_color = "#a7a7a7"
 
 [urgency_normal]
     background = "#000000"
-    foreground = "#bababa"
-    frame_color = "#bababa"
+    foreground = "#a7a7a7"
+    frame_color = "#a7a7a7"
 
 [urgency_critical]
     background = "#1c1c1c"
-    foreground = "#c81e1e"
-    frame_color = "#c81e1e"
+    foreground = "#b41b1b"
+    frame_color = "#b41b1b"

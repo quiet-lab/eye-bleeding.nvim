@@ -1,37 +1,37 @@
 module.exports =  {
   plain: {
-    color: "#bababa",
+    color: "#a7a7a7",
     backgroundColor: "#000000",
   },
   styles: [
     {
       types: ["prolog", "builtin"],
       style: {
-        color: "#c81e1e",
+        color: "#b41b1b",
       },
     },
     {
       types: ["function"],
       style: {
-        color: "#00aeff",
+        color: "#009de6",
       },
     },
     {
       types: ["symbol"],
       style: {
-        color: "#00d4fd",
+        color: "#00bfe4",
       },
     },
     {
       types: ["punctuation"],
       style: {
-        color: "#cf69ff",
+        color: "#ba5fe6",
       },
     },
     {
       types: ["string", "char", "tag", "selector"],
       style: {
-        color: "#42b44a",
+        color: "#3ba243",
       },
     },
     {
@@ -43,25 +43,25 @@ module.exports =  {
     {
       types: ["operator"],
       style: {
-        color: "#2feaea",
+        color: "#2ad3d3",
       },
     },
     {
       types: ["constant", "boolean"],
       style: {
-        color: "#ff8800",
+        color: "#e67a00",
       },
     },
     {
       types: ["variable"],
       style: {
-        color: "#bababa",
+        color: "#a7a7a7",
       },
     },
     {
       types: ["comment"],
       style: {
-        color: "#666666",
+        color: "#5c5c5c",
         fontStyle: "italic",
       },
     },

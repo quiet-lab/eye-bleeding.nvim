@@ -1,11 +1,11 @@
 /* Copy the content into the `CSS for Vimium UI` textarea field on the vimium options page  */
 
 :root {
-  --vimium-blue: #00aeff;
-  --vimium-green: #42b44a;
-  --vimium-fg: #bababa;
+  --vimium-blue: #009de6;
+  --vimium-green: #3ba243;
+  --vimium-fg: #a7a7a7;
   --vimium-fg-dark: #959595;
-  --vimium-border: #444444;
+  --vimium-border: #3d3d3d;
   --vimium-border-highlight: #00aaca;
   --vimium-bg: #000000;
   --vimium-bg-highlight: #1c1c1c;

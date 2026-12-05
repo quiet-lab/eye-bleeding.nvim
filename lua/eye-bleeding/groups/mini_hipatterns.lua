@@ -6,10 +6,10 @@ M.url = "https://github.com/echasnovski/mini.hipatterns"
 function M.get(c)
   -- stylua: ignore
   return {
-    MiniHipatternsFixme = { fg = "#c81e1e", bold = true },
-    MiniHipatternsHack  = { fg = "#e86c00", bold = true },
-    MiniHipatternsNote  = { fg = "#bababa", bold = true },
-    MiniHipatternsTodo  = { fg = "#00bab4", bold = true },
+    MiniHipatternsFixme = { fg = "#b41b1b", bold = true },
+    MiniHipatternsHack  = { fg = "#d16100", bold = true },
+    MiniHipatternsNote  = { fg = "#a7a7a7", bold = true },
+    MiniHipatternsTodo  = { fg = "#00a7a2", bold = true },
   }
 end
 

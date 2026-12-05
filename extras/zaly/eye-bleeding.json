@@ -1,5 +1,5 @@
 {
-  "accent": "#ff8800",
+  "accent": "#e67a00",
   "bg": "#000000",
   "border": "#00aaca",
   "borderTitle": {
@@ -10,11 +10,11 @@
     "bg": "#0c0c0c-1"
   },
   "comment": {
-    "fg": "#666666",
+    "fg": "#5c5c5c",
     "italic": true
   },
   "delim": {
-    "fg": "#2feaea"
+    "fg": "#2ad3d3"
   },
   "diffAdd": {
     "bg": "#002826"
@@ -26,52 +26,52 @@
     "bg": "#400404"
   },
   "divider": "#00aaca",
-  "error": "#c81e1e",
-  "fg": "#bababa",
-  "gutter": "#444444",
+  "error": "#b41b1b",
+  "fg": "#a7a7a7",
+  "gutter": "#3d3d3d",
   "highlight": {
     "bg": "#1c1c1c",
-    "fg": "#bababa"
+    "fg": "#a7a7a7"
   },
   "id": "eye-bleeding",
-  "info": "#00bab4",
+  "info": "#00a7a2",
   "mdCode": {
-    "bg": "#4d4d4d",
-    "fg": "#00aeff"
+    "bg": "#454545",
+    "fg": "#009de6"
   },
   "mdCodeBlock": {
     "bg": "#0c0c0c-1",
-    "fg": "#bababa"
+    "fg": "#a7a7a7"
   },
   "mdHeading": {
     "bg": "#00111a",
     "bold": true,
-    "fg": "#0084c2"
+    "fg": "#0077af"
   },
   "mdHeading1": {
     "bg": "#00111a",
     "bold": true,
-    "fg": "#0084c2"
+    "fg": "#0077af"
   },
   "mdHeading2": {
     "bg": "#1a1500",
     "bold": true,
-    "fg": "#b89c13"
+    "fg": "#a68c11"
   },
   "mdHeading3": {
     "bg": "#081509",
     "bold": true,
-    "fg": "#42b44a"
+    "fg": "#3ba243"
   },
   "mdHeading4": {
     "bg": "#001312",
     "bold": true,
-    "fg": "#00bab4"
+    "fg": "#00a7a2"
   },
   "mdHeading5": {
     "bg": "#150b1a",
     "bold": true,
-    "fg": "#cf69ff"
+    "fg": "#ba5fe6"
   },
   "mdHeading6": {
     "bg": "#110814",
@@ -80,50 +80,50 @@
   },
   "mdHr": {
     "bold": true,
-    "fg": "#ff8800"
+    "fg": "#e67a00"
   },
   "mdLink": {
-    "fg": "#00bab4",
+    "fg": "#00a7a2",
     "underline": true
   },
   "mdListBullet": {
-    "fg": "#ff8800"
+    "fg": "#e67a00"
   },
   "mdListChecked": {
     "fg": "#2fbab6"
   },
   "mdListUnchecked": {
-    "fg": "#00aeff"
+    "fg": "#009de6"
   },
   "mdQuote": {
-    "fg": "#666666",
+    "fg": "#5c5c5c",
     "italic": false
   },
-  "mdTable": "#ff8800",
+  "mdTable": "#e67a00",
   "mdTag": {
-    "fg": "#c81e1e"
+    "fg": "#b41b1b"
   },
   "mdTagDelimiter": {
-    "fg": "#00d4fd"
+    "fg": "#00bfe4"
   },
-  "muted": "#555555",
+  "muted": "#4d4d4d",
   "name": "Eye Bleeding",
   "overlay": {
     "bg": "#0c0c0c",
-    "fg": "#bababa"
+    "fg": "#a7a7a7"
   },
-  "primary": "#00aeff",
+  "primary": "#009de6",
   "quiet": {
     "dim": true,
-    "fg": "#555555",
+    "fg": "#4d4d4d",
     "italic": true
   },
   "selection": {
     "bg": "#003d5a"
   },
-  "success": "#00bab4",
+  "success": "#00a7a2",
   "syntaxBoolean": {
-    "fg": "#00d4fd"
+    "fg": "#00bfe4"
   },
   "syntaxBracket": {
     "fg": "#959595"
@@ -132,30 +132,30 @@
     "fg": "#a654cc"
   },
   "syntaxDelimiter": {
-    "fg": "#2feaea"
+    "fg": "#2ad3d3"
   },
   "syntaxField": {
     "fg": "inherit"
   },
   "syntaxFunction": {
-    "fg": "#00aeff"
+    "fg": "#009de6"
   },
   "syntaxNumber": {
-    "fg": "#ff8800"
+    "fg": "#e67a00"
   },
   "syntaxSpecial": {
-    "fg": "#00d4fd"
+    "fg": "#00bfe4"
   },
   "syntaxString": {
-    "fg": "#42b44a"
+    "fg": "#3ba243"
   },
   "title": {
     "bold": true,
-    "fg": "#00aeff"
+    "fg": "#009de6"
   },
   "ui": {
     "bg": "#0c0c0c",
-    "fg": "#bababa"
+    "fg": "#a7a7a7"
   },
-  "warn": "#e3c017"
+  "warn": "#ccad15"
 }

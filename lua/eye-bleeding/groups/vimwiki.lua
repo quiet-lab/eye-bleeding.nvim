@@ -15,7 +15,7 @@ function M.get(c, opts)
   }
   for i, color in ipairs(c.rainbow) do
     -- bold level-2 heading keeps the former (darker) yellow
-    local hc = i == 2 and "#b89c13" or i == 1 and "#0084c2" or color
+    local hc = i == 2 and "#a68c11" or i == 1 and "#0077af" or color
     ret["VimwikiHeader" .. i] = { fg = hc, bg = c.none, bold = true }
   end
   return ret

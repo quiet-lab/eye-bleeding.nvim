@@ -25,8 +25,8 @@ function M.get(c, opts)
     ["@constant.macro"]             = "Define",
     ["@constructor"]                = { fg = c.magenta }, -- For constructor calls and definitions: `= { }` in Lua, and Java constructors.
     -- queries/python/highlights.scm: special methods and attributes
-    ["@function.builtin.dunder"]    = { fg = "#3b9f41", bold = true, nocombine = true }, -- declaration
-    ["@function.builtin.dunder.call"] = { fg = "#3b9f41", bold = true, italic = true, nocombine = true }, -- call
+    ["@function.builtin.dunder"]    = { fg = "#358f3b", bold = true, nocombine = true }, -- declaration
+    ["@function.builtin.dunder.call"] = { fg = "#358f3b", bold = true, italic = true, nocombine = true }, -- call
     ["@variable.builtin.dunder"]    = { fg = c.fg, bold = true, nocombine = true }, -- other uses, special attributes
     ["@constructor.lua"]            = { fg = c.magenta }, -- braces of tables, not class calls
     ["@constructor.tsx"]            = { fg = c.blue1 },
@@ -156,7 +156,7 @@ function M.get(c, opts)
 
   for i, color in ipairs(c.rainbow) do
     -- bold level-2 heading keeps the former (darker) yellow
-    local hc = i == 2 and "#b89c13" or i == 1 and "#0084c2" or color
+    local hc = i == 2 and "#a68c11" or i == 1 and "#0077af" or color
     ret["@markup.heading." .. i .. ".markdown"] = { fg = hc, bold = true, bg = Util.blend_bg(hc, 0.1) }
   end
   return ret

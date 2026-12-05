@@ -66,7 +66,7 @@ function M.get(c, opts)
     TabLine                     = { bg = c.bg_statusline, fg = c.fg_gutter }, -- tab pages line, not active tab page label
     TabLineFill                 = { bg = opts.transparent and c.none or c.black }, -- tab pages line, where there are no labels
     TabLineSel                  = { fg = c.black, bg = c.blue }, -- tab pages line, active tab page label
-    Title                       = { fg = "#0084c2", bold = true }, -- titles for output from ":set all", ":autocmd" etc.
+    Title                       = { fg = "#0077af", bold = true }, -- titles for output from ":set all", ":autocmd" etc.
     Visual                      = { bg = c.bg_visual }, -- Visual mode selection
     VisualNOS                   = { bg = c.bg_visual }, -- Visual mode selection when vim is "Not Owning the Selection".
     WarningMsg                  = { fg = c.warning }, -- warning messages
@@ -79,20 +79,20 @@ function M.get(c, opts)
     Character                   = { fg = c.green }, --  a character constant: 'c', '\n'
     Constant                    = { fg = c.orange }, -- (preferred) any constant
     Debug                       = { fg = c.orange }, --    debugging statements
-    Delimiter                   = { fg = "#bababa", bold = true, nocombine = true }, --  character that needs attention
+    Delimiter                   = { fg = "#a7a7a7", bold = true, nocombine = true }, --  character that needs attention
     Error                       = { fg = c.error }, -- (preferred) any erroneous construct
     Function                    = { fg = c.blue, style = opts.styles.functions }, -- function name (also: methods for classes)
     Identifier                  = { fg = c.magenta, style = opts.styles.variables }, -- (preferred) any variable name
     Italic                      = { italic = true, fg = c.fg }, -- (preferred) any italic text
     Keyword                     = { fg = c.cyan, style = opts.styles.keywords }, --  any other keyword
-    Number                      = { fg = "#0084c2", bold = true, italic = true }, -- a number constant: 234, 0xff
+    Number                      = { fg = "#0077af", bold = true, italic = true }, -- a number constant: 234, 0xff
     Float                       = "Number", -- a floating point constant: 2.3e10
-    Operator                    = { fg = "#bababa", bold = true, nocombine = true }, -- "sizeof", "+", "*", etc.
+    Operator                    = { fg = "#a7a7a7", bold = true, nocombine = true }, -- "sizeof", "+", "*", etc.
     PreProc                     = { fg = c.cyan }, -- (preferred) generic Preprocessor
     Special                     = { fg = c.blue1 }, -- (preferred) any special symbol
     Statement                   = { fg = c.magenta }, -- (preferred) any statement
     String                      = { fg = c.green }, --   a string constant: "this is a string"
-    Todo                        = { fg = "#00bab4", bold = true }, -- (preferred) anything that needs extra attention; mostly the keywords TODO FIXME and XXX
+    Todo                        = { fg = "#00a7a2", bold = true }, -- (preferred) anything that needs extra attention; mostly the keywords TODO FIXME and XXX
     Type                        = { fg = c.yellow }, -- (preferred) int, long, char, etc.
     Underlined                  = { underline = true }, -- (preferred) text that stands out, HTML links
     debugBreakpoint             = { bg = Util.blend_bg(c.info, 0.1), fg = c.info }, -- used for breakpoint colors in terminal-debug
@@ -100,7 +100,7 @@ function M.get(c, opts)
     dosIniLabel                 = "@property",
     helpCommand                 = { bg = c.terminal_black, fg = c.blue },
     htmlH1                      = { fg = c.magenta, bold = true },
-    htmlH2                      = { fg = "#0084c2", bold = true },
+    htmlH2                      = { fg = "#0077af", bold = true },
     qfFileName                  = { fg = c.blue },
     qfLineNr                    = { fg = c.dark5 },
 

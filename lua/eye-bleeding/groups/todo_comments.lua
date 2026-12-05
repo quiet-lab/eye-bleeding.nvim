@@ -8,7 +8,7 @@ M.url = "https://github.com/folke/todo-comments.nvim"
 -- parser or the plugin colors it. The plugin defines its groups with `hi def`: groups defined here
 -- are not overwritten by it. Groups are named by the primary keyword of the plugin; the alternative
 -- names (FIXME, BUG, WARNING, XXX, INFO, ...) share the group of their primary keyword.
-local error, warning, todo, note = "#c81e1e", "#e86c00", "#00bab4", "#bababa"
+local error, warning, todo, note = "#b41b1b", "#d16100", "#00a7a2", "#a7a7a7"
 
 ---@type eye_bleeding.HighlightsFn
 function M.get()

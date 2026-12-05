@@ -1,9 +1,9 @@
 [Scheme]
 Name="eye_bleeding"
 ColorBackground=#000000
-ColorForeground=#bababa
+ColorForeground=#a7a7a7
 
 ColorSelectionBackground=#003d5a
-ColorSelection=#bababa
+ColorSelection=#a7a7a7
 
-ColorPalette=#000000;#c81e1e;#42b44a;#e3c017;#00aeff;#cf69ff;#00fafa;#959595;#4d4d4d;#c81e1e;#42b44a;#e3c017;#00aeff;#cf69ff;#00fafa;#bababa
+ColorPalette=#000000;#b41b1b;#3ba243;#ccad15;#009de6;#ba5fe6;#00e1e1;#959595;#454545;#b41b1b;#3ba243;#ccad15;#009de6;#ba5fe6;#00e1e1;#a7a7a7

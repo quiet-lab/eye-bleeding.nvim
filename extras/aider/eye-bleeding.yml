@@ -1,15 +1,15 @@
-assistant-output-color: "#bababa"
+assistant-output-color: "#a7a7a7"
 
 # see the aider extra README for more information about setting the `code-theme`
 # code-theme: eye-bleeding
 
-completion-menu-color: "#bababa"
+completion-menu-color: "#a7a7a7"
 completion-menu-bg-color: "#0c0c0c"
-completion-menu-current-color: "#bababa"
+completion-menu-current-color: "#a7a7a7"
 completion-menu-current-bg-color: "#1c1c1c"
 
-tool-error-color: "#c81e1e"
-tool-output-color: "#00aeff"
-tool-warning-color: "#e3c017"
+tool-error-color: "#b41b1b"
+tool-output-color: "#009de6"
+tool-warning-color: "#ccad15"
 
-user-input-color: "#42b44a"
+user-input-color: "#3ba243"

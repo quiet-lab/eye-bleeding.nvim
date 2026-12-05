@@ -2,9 +2,9 @@
   "name": "Eye Bleeding",
   "type": "custom",
   "text": {
-    "primary": "#bababa",
+    "primary": "#a7a7a7",
     "secondary": "#959595",
-    "response": "#bababa"
+    "response": "#a7a7a7"
   },
   "background": {
     "primary": "#000000",
@@ -15,26 +15,26 @@
   },
   "border": {
     "default": "#1c1c1c",
-    "focused": "#00aeff"
+    "focused": "#009de6"
   },
   "ui": {
-    "comment": "#666666",
+    "comment": "#5c5c5c",
     "symbol": "#959595",
-    "gradient": ["#00aeff", "#cf69ff", "#00fafa"]
+    "gradient": ["#009de6", "#ba5fe6", "#00e1e1"]
   },
   "Background": "#000000",
-  "Foreground": "#bababa",
-  "LightBlue": "#00d4fd",
-  "AccentBlue": "#cf69ff",
+  "Foreground": "#a7a7a7",
+  "LightBlue": "#00bfe4",
+  "AccentBlue": "#ba5fe6",
   "AccentPurple": "#a654cc",
-  "AccentCyan": "#00fafa",
-  "AccentGreen": "#ff8800",
-  "AccentYellow": "#42b44a",
-  "AccentRed": "#c81e1e",
+  "AccentCyan": "#00e1e1",
+  "AccentGreen": "#e67a00",
+  "AccentYellow": "#3ba243",
+  "AccentRed": "#b41b1b",
   "DiffAdded": "#002826",
   "DiffRemoved": "#400404",
-  "Comment": "#666666",
+  "Comment": "#5c5c5c",
   "Gray": "#959595",
   "DarkGray": "#0c0c0c",
-  "GradientColors": ["#00aeff", "#cf69ff", "#00fafa"]
+  "GradientColors": ["#009de6", "#ba5fe6", "#00e1e1"]
 }

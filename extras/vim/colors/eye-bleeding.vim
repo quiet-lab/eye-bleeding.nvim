@@ -1,276 +1,276 @@
 hi clear
 let g:colors_name = "eye-bleeding"
   
-hi ALEErrorSign guibg=NONE guifg=#c81e1e
-hi ALEWarningSign guibg=NONE guifg=#e3c017
-hi BlinkCmpDoc guibg=#0c0c0c guifg=#bababa
+hi ALEErrorSign guibg=NONE guifg=#b41b1b
+hi ALEWarningSign guibg=NONE guifg=#ccad15
+hi BlinkCmpDoc guibg=#0c0c0c guifg=#a7a7a7
 hi BlinkCmpDocBorder guibg=#0c0c0c guifg=#00aaca
-hi BlinkCmpGhostText guibg=NONE guifg=#4d4d4d
-hi BlinkCmpKindCodeium guibg=NONE guifg=#00bab4
-hi BlinkCmpKindCopilot guibg=NONE guifg=#00bab4
+hi BlinkCmpGhostText guibg=NONE guifg=#454545
+hi BlinkCmpKindCodeium guibg=NONE guifg=#00a7a2
+hi BlinkCmpKindCopilot guibg=NONE guifg=#00a7a2
 hi BlinkCmpKindDefault guibg=NONE guifg=#959595
-hi BlinkCmpKindSupermaven guibg=NONE guifg=#00bab4
-hi BlinkCmpKindTabNine guibg=NONE guifg=#00bab4
-hi BlinkCmpLabel guibg=NONE guifg=#bababa
-hi BlinkCmpLabelDeprecated gui=strikethrough guibg=NONE guifg=#444444
-hi BlinkCmpLabelMatch guibg=NONE guifg=#00d4fd
-hi BlinkCmpMenu guibg=#0c0c0c guifg=#bababa
+hi BlinkCmpKindSupermaven guibg=NONE guifg=#00a7a2
+hi BlinkCmpKindTabNine guibg=NONE guifg=#00a7a2
+hi BlinkCmpLabel guibg=NONE guifg=#a7a7a7
+hi BlinkCmpLabelDeprecated gui=strikethrough guibg=NONE guifg=#3d3d3d
+hi BlinkCmpLabelMatch guibg=NONE guifg=#00bfe4
+hi BlinkCmpMenu guibg=#0c0c0c guifg=#a7a7a7
 hi BlinkCmpMenuBorder guibg=#0c0c0c guifg=#00aaca
-hi BlinkCmpSignatureHelp guibg=#0c0c0c guifg=#bababa
+hi BlinkCmpSignatureHelp guibg=#0c0c0c guifg=#a7a7a7
 hi BlinkCmpSignatureHelpBorder guibg=#0c0c0c guifg=#00aaca
-hi Bold gui=bold guibg=NONE guifg=#bababa
-hi Character guibg=NONE guifg=#42b44a
+hi Bold gui=bold guibg=NONE guifg=#a7a7a7
+hi Character guibg=NONE guifg=#3ba243
 hi ColorColumn guibg=#1c1c1c
-hi Comment gui=italic guibg=NONE guifg=#666666
-hi ComplHint guibg=NONE guifg=#4d4d4d
-hi Conceal guibg=NONE guifg=#7a7a7a
-hi Constant guibg=NONE guifg=#ff8800
-hi CopilotAnnotation guibg=NONE guifg=#4d4d4d
-hi CopilotSuggestion guibg=NONE guifg=#4d4d4d
-hi Cursor guibg=#bababa guifg=#000000
+hi Comment gui=italic guibg=NONE guifg=#5c5c5c
+hi ComplHint guibg=NONE guifg=#454545
+hi Conceal guibg=NONE guifg=#6e6e6e
+hi Constant guibg=NONE guifg=#e67a00
+hi CopilotAnnotation guibg=NONE guifg=#454545
+hi CopilotSuggestion guibg=NONE guifg=#454545
+hi Cursor guibg=#a7a7a7 guifg=#000000
 hi CursorColumn guibg=#1c1c1c
-hi CursorIM guibg=#bababa guifg=#000000
+hi CursorIM guibg=#a7a7a7 guifg=#000000
 hi CursorLine guibg=#1c1c1c
-hi CursorLineNr gui=bold guibg=NONE guifg=#ff8800
-hi Debug guibg=NONE guifg=#ff8800
-hi DiagnosticError guibg=NONE guifg=#c81e1e
-hi DiagnosticHint guibg=NONE guifg=#00bab4
-hi DiagnosticInfo guibg=NONE guifg=#00bab4
-hi DiagnosticUnderlineError gui=undercurl guibg=NONE guisp=#c81e1e
-hi DiagnosticUnderlineHint gui=undercurl guibg=NONE guisp=#00bab4
-hi DiagnosticUnderlineInfo gui=undercurl guibg=NONE guisp=#00bab4
-hi DiagnosticUnderlineWarn gui=undercurl guibg=NONE guisp=#e3c017
-hi DiagnosticUnnecessary guibg=NONE guifg=#4d4d4d
-hi DiagnosticVirtualTextError guibg=#1a0202 guifg=#c81e1e
-hi DiagnosticVirtualTextHint guibg=#001312 guifg=#00bab4
-hi DiagnosticVirtualTextInfo guibg=#001312 guifg=#00bab4
-hi DiagnosticVirtualTextWarn guibg=#1a1500 guifg=#e3c017
-hi DiagnosticWarn guibg=NONE guifg=#e3c017
+hi CursorLineNr gui=bold guibg=NONE guifg=#e67a00
+hi Debug guibg=NONE guifg=#e67a00
+hi DiagnosticError guibg=NONE guifg=#b41b1b
+hi DiagnosticHint guibg=NONE guifg=#00a7a2
+hi DiagnosticInfo guibg=NONE guifg=#00a7a2
+hi DiagnosticUnderlineError gui=undercurl guibg=NONE guisp=#b41b1b
+hi DiagnosticUnderlineHint gui=undercurl guibg=NONE guisp=#00a7a2
+hi DiagnosticUnderlineInfo gui=undercurl guibg=NONE guisp=#00a7a2
+hi DiagnosticUnderlineWarn gui=undercurl guibg=NONE guisp=#ccad15
+hi DiagnosticUnnecessary guibg=NONE guifg=#454545
+hi DiagnosticVirtualTextError guibg=#1a0202 guifg=#b41b1b
+hi DiagnosticVirtualTextHint guibg=#001312 guifg=#00a7a2
+hi DiagnosticVirtualTextInfo guibg=#001312 guifg=#00a7a2
+hi DiagnosticVirtualTextWarn guibg=#1a1500 guifg=#ccad15
+hi DiagnosticWarn guibg=NONE guifg=#ccad15
 hi DiffAdd guibg=#002826
 hi DiffChange guibg=#00090d
 hi DiffDelete guibg=#400404
 hi DiffText guibg=#003d59
-hi Directory guibg=NONE guifg=#00aeff
+hi Directory guibg=NONE guifg=#009de6
 hi EndOfBuffer guibg=NONE guifg=#000000
-hi Error guibg=NONE guifg=#c81e1e
-hi ErrorMsg guibg=NONE guifg=#c81e1e
+hi Error guibg=NONE guifg=#b41b1b
+hi ErrorMsg guibg=NONE guifg=#b41b1b
 hi FloatBorder guibg=#0c0c0c guifg=#00aaca
 hi FloatTitle guibg=#0c0c0c guifg=#00aaca
-hi FoldColumn guibg=#000000 guifg=#666666
-hi Folded guibg=#444444 guifg=#00aeff
-hi Foo guibg=#bf4373 guifg=#bababa
-hi Function guibg=NONE guifg=#00aeff
+hi FoldColumn guibg=#000000 guifg=#5c5c5c
+hi Folded guibg=#3d3d3d guifg=#009de6
+hi Foo guibg=#bf4373 guifg=#a7a7a7
+hi Function guibg=NONE guifg=#009de6
 hi FzfLuaBorder guibg=#0c0c0c guifg=#00aaca
 hi FzfLuaDirPart guibg=NONE guifg=#959595
-hi FzfLuaFzfNormal guibg=NONE guifg=#bababa
+hi FzfLuaFzfNormal guibg=NONE guifg=#a7a7a7
 hi FzfLuaFzfPointer guibg=NONE guifg=#bf4373
-hi FzfLuaFzfSeparator guibg=#0c0c0c guifg=#ff8800
-hi FzfLuaNormal guibg=#0c0c0c guifg=#bababa
+hi FzfLuaFzfSeparator guibg=#0c0c0c guifg=#e67a00
+hi FzfLuaNormal guibg=#0c0c0c guifg=#a7a7a7
 hi FzfLuaPreviewTitle guibg=#0c0c0c guifg=#00aaca
-hi FzfLuaTitle guibg=#0c0c0c guifg=#ff8800
-hi GitGutterAdd guibg=NONE guifg=#66b280
-hi GitGutterAddLineNr guibg=NONE guifg=#66b280
-hi GitGutterChange guibg=NONE guifg=#3d7bbd
-hi GitGutterChangeLineNr guibg=NONE guifg=#3d7bbd
+hi FzfLuaTitle guibg=#0c0c0c guifg=#e67a00
+hi GitGutterAdd guibg=NONE guifg=#5ca073
+hi GitGutterAddLineNr guibg=NONE guifg=#5ca073
+hi GitGutterChange guibg=NONE guifg=#376faa
+hi GitGutterChangeLineNr guibg=NONE guifg=#376faa
 hi GitGutterDelete guibg=NONE guifg=#e62727
 hi GitGutterDeleteLineNr guibg=NONE guifg=#e62727
-hi GlyphPalette1 guibg=NONE guifg=#c81e1e
-hi GlyphPalette2 guibg=NONE guifg=#42b44a
-hi GlyphPalette3 guibg=NONE guifg=#e3c017
-hi GlyphPalette4 guibg=NONE guifg=#00aeff
+hi GlyphPalette1 guibg=NONE guifg=#b41b1b
+hi GlyphPalette2 guibg=NONE guifg=#3ba243
+hi GlyphPalette3 guibg=NONE guifg=#ccad15
+hi GlyphPalette4 guibg=NONE guifg=#009de6
 hi GlyphPalette6 guibg=NONE guifg=#2fbab6
-hi GlyphPalette7 guibg=NONE guifg=#bababa
-hi GlyphPalette9 guibg=NONE guifg=#c81e1e
-hi Identifier guibg=NONE guifg=#cf69ff
-hi IlluminatedWordRead guibg=#444444
-hi IlluminatedWordText guibg=#444444
-hi IlluminatedWordWrite guibg=#444444
-hi IncSearch guibg=#ff8800 guifg=#000000
-hi Italic gui=italic guibg=NONE guifg=#bababa
-hi Keyword guibg=NONE guifg=#00fafa
-hi LineNr guibg=NONE guifg=#444444
-hi LineNrAbove guibg=NONE guifg=#444444
-hi LineNrBelow guibg=NONE guifg=#444444
-hi LspCodeLens guibg=NONE guifg=#666666
+hi GlyphPalette7 guibg=NONE guifg=#a7a7a7
+hi GlyphPalette9 guibg=NONE guifg=#b41b1b
+hi Identifier guibg=NONE guifg=#ba5fe6
+hi IlluminatedWordRead guibg=#3d3d3d
+hi IlluminatedWordText guibg=#3d3d3d
+hi IlluminatedWordWrite guibg=#3d3d3d
+hi IncSearch guibg=#e67a00 guifg=#000000
+hi Italic gui=italic guibg=NONE guifg=#a7a7a7
+hi Keyword guibg=NONE guifg=#00e1e1
+hi LineNr guibg=NONE guifg=#3d3d3d
+hi LineNrAbove guibg=NONE guifg=#3d3d3d
+hi LineNrBelow guibg=NONE guifg=#3d3d3d
+hi LspCodeLens guibg=NONE guifg=#5c5c5c
 hi LspInfoBorder guibg=#0c0c0c guifg=#00aaca
-hi LspInlayHint guibg=#000609 guifg=#555555
-hi LspReferenceRead guibg=#444444
-hi LspReferenceText guibg=#444444
-hi LspReferenceWrite guibg=#444444
+hi LspInlayHint guibg=#000609 guifg=#4d4d4d
+hi LspReferenceRead guibg=#3d3d3d
+hi LspReferenceText guibg=#3d3d3d
+hi LspReferenceWrite guibg=#3d3d3d
 hi LspSignatureActiveParameter gui=bold guibg=#001824
-hi MatchParen gui=bold guibg=NONE guifg=#ff8800
+hi MatchParen gui=bold guibg=NONE guifg=#e67a00
 hi MiniAnimateCursor gui=nocombine guibg=NONE
 hi MiniCompletionActiveParameter gui=underline guibg=NONE
-hi MiniCursorword guibg=#444444
-hi MiniCursorwordCurrent guibg=#444444
+hi MiniCursorword guibg=#3d3d3d
+hi MiniCursorwordCurrent guibg=#3d3d3d
 hi MiniDepsTitleError guibg=#e62727 guifg=#000000
-hi MiniDepsTitleUpdate guibg=#66b280 guifg=#000000
-hi MiniDiffSignAdd guibg=NONE guifg=#66b280
-hi MiniDiffSignChange guibg=NONE guifg=#3d7bbd
+hi MiniDepsTitleUpdate guibg=#5ca073 guifg=#000000
+hi MiniDiffSignAdd guibg=NONE guifg=#5ca073
+hi MiniDiffSignChange guibg=NONE guifg=#376faa
 hi MiniDiffSignDelete guibg=NONE guifg=#e62727
-hi MiniFilesFile guibg=NONE guifg=#bababa
+hi MiniFilesFile guibg=NONE guifg=#a7a7a7
 hi MiniFilesTitleFocused gui=bold guibg=#0c0c0c guifg=#00aaca
-hi MiniHipatternsFixme gui=bold guibg=#c81e1e guifg=#000000
-hi MiniHipatternsHack gui=bold guibg=#b89c13 guifg=#000000
-hi MiniHipatternsNote gui=bold guibg=#00bab4 guifg=#000000
-hi MiniHipatternsTodo gui=bold guibg=#00bab4 guifg=#000000
-hi MiniIconsAzure guibg=NONE guifg=#00bab4
-hi MiniIconsBlue guibg=NONE guifg=#00aeff
-hi MiniIconsCyan guibg=NONE guifg=#00bab4
-hi MiniIconsGreen guibg=NONE guifg=#42b44a
-hi MiniIconsGrey guibg=NONE guifg=#bababa
-hi MiniIconsOrange guibg=NONE guifg=#ff8800
+hi MiniHipatternsFixme gui=bold guibg=#b41b1b guifg=#000000
+hi MiniHipatternsHack gui=bold guibg=#a68c11 guifg=#000000
+hi MiniHipatternsNote gui=bold guibg=#00a7a2 guifg=#000000
+hi MiniHipatternsTodo gui=bold guibg=#00a7a2 guifg=#000000
+hi MiniIconsAzure guibg=NONE guifg=#00a7a2
+hi MiniIconsBlue guibg=NONE guifg=#009de6
+hi MiniIconsCyan guibg=NONE guifg=#00a7a2
+hi MiniIconsGreen guibg=NONE guifg=#3ba243
+hi MiniIconsGrey guibg=NONE guifg=#a7a7a7
+hi MiniIconsOrange guibg=NONE guifg=#e67a00
 hi MiniIconsPurple guibg=NONE guifg=#a654cc
-hi MiniIconsRed guibg=NONE guifg=#c81e1e
-hi MiniIconsYellow guibg=NONE guifg=#e3c017
+hi MiniIconsRed guibg=NONE guifg=#b41b1b
+hi MiniIconsYellow guibg=NONE guifg=#ccad15
 hi MiniIndentscopePrefix gui=nocombine guibg=NONE
-hi MiniIndentscopeSymbol gui=nocombine guibg=NONE guifg=#00d4fd
+hi MiniIndentscopeSymbol gui=nocombine guibg=NONE guifg=#00bfe4
 hi MiniJump guibg=#bf4373 guifg=#ffffff
 hi MiniJump2dSpot gui=bold,nocombine guibg=NONE guifg=#bf4373
-hi MiniJump2dSpotAhead gui=nocombine guibg=#0c0c0c guifg=#00bab4
-hi MiniJump2dSpotUnique gui=bold,nocombine guibg=NONE guifg=#ff8800
-hi MiniPickBorderText guibg=#0c0c0c guifg=#00bab4
-hi MiniPickPrompt guibg=#0c0c0c guifg=#00bab4
+hi MiniJump2dSpotAhead gui=nocombine guibg=#0c0c0c guifg=#00a7a2
+hi MiniJump2dSpotUnique gui=bold,nocombine guibg=NONE guifg=#e67a00
+hi MiniPickBorderText guibg=#0c0c0c guifg=#00a7a2
+hi MiniPickPrompt guibg=#0c0c0c guifg=#00a7a2
 hi MiniStarterCurrent gui=nocombine guibg=NONE
-hi MiniStarterFooter gui=italic guibg=NONE guifg=#e3c017
-hi MiniStarterHeader guibg=NONE guifg=#00aeff
-hi MiniStarterInactive gui=italic guibg=NONE guifg=#666666
-hi MiniStarterItem guibg=#000000 guifg=#bababa
+hi MiniStarterFooter gui=italic guibg=NONE guifg=#ccad15
+hi MiniStarterHeader guibg=NONE guifg=#009de6
+hi MiniStarterInactive gui=italic guibg=NONE guifg=#5c5c5c
+hi MiniStarterItem guibg=#000000 guifg=#a7a7a7
 hi MiniStarterItemBullet guibg=NONE guifg=#00aaca
-hi MiniStarterItemPrefix guibg=NONE guifg=#e3c017
-hi MiniStarterQuery guibg=NONE guifg=#00bab4
-hi MiniStarterSection guibg=NONE guifg=#00d4fd
-hi MiniStatuslineDevinfo guibg=#444444 guifg=#959595
-hi MiniStatuslineFileinfo guibg=#444444 guifg=#959595
+hi MiniStarterItemPrefix guibg=NONE guifg=#ccad15
+hi MiniStarterQuery guibg=NONE guifg=#00a7a2
+hi MiniStarterSection guibg=NONE guifg=#00bfe4
+hi MiniStatuslineDevinfo guibg=#3d3d3d guifg=#959595
+hi MiniStatuslineFileinfo guibg=#3d3d3d guifg=#959595
 hi MiniStatuslineFilename guibg=#1c1c1c guifg=#959595
-hi MiniStatuslineInactive guibg=#0c0c0c guifg=#00aeff
-hi MiniStatuslineModeCommand gui=bold guibg=#b89c13 guifg=#000000
-hi MiniStatuslineModeInsert gui=bold guibg=#42b44a guifg=#000000
-hi MiniStatuslineModeNormal gui=bold guibg=#0084c2 guifg=#000000
-hi MiniStatuslineModeOther gui=bold guibg=#00bab4 guifg=#000000
-hi MiniStatuslineModeReplace gui=bold guibg=#c81e1e guifg=#000000
-hi MiniStatuslineModeVisual gui=bold guibg=#cf69ff guifg=#000000
-hi MiniSurround guibg=#ff8800 guifg=#000000
-hi MiniTablineCurrent guibg=#444444 guifg=#bababa
+hi MiniStatuslineInactive guibg=#0c0c0c guifg=#009de6
+hi MiniStatuslineModeCommand gui=bold guibg=#a68c11 guifg=#000000
+hi MiniStatuslineModeInsert gui=bold guibg=#3ba243 guifg=#000000
+hi MiniStatuslineModeNormal gui=bold guibg=#0077af guifg=#000000
+hi MiniStatuslineModeOther gui=bold guibg=#00a7a2 guifg=#000000
+hi MiniStatuslineModeReplace gui=bold guibg=#b41b1b guifg=#000000
+hi MiniStatuslineModeVisual gui=bold guibg=#ba5fe6 guifg=#000000
+hi MiniSurround guibg=#e67a00 guifg=#000000
+hi MiniTablineCurrent guibg=#3d3d3d guifg=#a7a7a7
 hi MiniTablineFill guibg=#000000
-hi MiniTablineHidden guibg=#0c0c0c guifg=#7a7a7a
-hi MiniTablineModifiedCurrent guibg=#444444 guifg=#e3c017
+hi MiniTablineHidden guibg=#0c0c0c guifg=#6e6e6e
+hi MiniTablineModifiedCurrent guibg=#3d3d3d guifg=#ccad15
 hi MiniTablineModifiedHidden guibg=#0c0c0c guifg=#b39500
-hi MiniTablineModifiedVisible guibg=#0c0c0c guifg=#e3c017
-hi MiniTablineTabpagesection guibg=#444444 guifg=NONE
-hi MiniTablineVisible guibg=#0c0c0c guifg=#bababa
+hi MiniTablineModifiedVisible guibg=#0c0c0c guifg=#ccad15
+hi MiniTablineTabpagesection guibg=#3d3d3d guifg=NONE
+hi MiniTablineVisible guibg=#0c0c0c guifg=#a7a7a7
 hi MiniTestEmphasis gui=bold guibg=NONE
-hi MiniTestFail gui=bold guibg=NONE guifg=#c81e1e
-hi MiniTestPass gui=bold guibg=NONE guifg=#42b44a
-hi MiniTrailspace guibg=#c81e1e
+hi MiniTestFail gui=bold guibg=NONE guifg=#b41b1b
+hi MiniTestPass gui=bold guibg=NONE guifg=#3ba243
+hi MiniTrailspace guibg=#b41b1b
 hi ModeMsg gui=bold guibg=NONE guifg=#959595
-hi MoreMsg guibg=NONE guifg=#00aeff
+hi MoreMsg guibg=NONE guifg=#009de6
 hi MsgArea guibg=NONE guifg=#959595
-hi NeogitBranch guibg=NONE guifg=#cf69ff
-hi NeogitDiffAddHighlight guibg=#002826 guifg=#66b280
+hi NeogitBranch guibg=NONE guifg=#ba5fe6
+hi NeogitDiffAddHighlight guibg=#002826 guifg=#5ca073
 hi NeogitDiffContextHighlight guibg=#222222 guifg=#959595
 hi NeogitDiffDeleteHighlight guibg=#400404 guifg=#e62727
-hi NeogitHunkHeader guibg=#1c1c1c guifg=#bababa
-hi NeogitHunkHeaderHighlight guibg=#444444 guifg=#00aeff
+hi NeogitHunkHeader guibg=#1c1c1c guifg=#a7a7a7
+hi NeogitHunkHeaderHighlight guibg=#3d3d3d guifg=#009de6
 hi NeogitRemote guibg=NONE guifg=#a654cc
 hi NeotestAdapterName gui=bold guibg=NONE guifg=#a654cc
-hi NeotestBorder guibg=NONE guifg=#00aeff
-hi NeotestDir guibg=NONE guifg=#00aeff
+hi NeotestBorder guibg=NONE guifg=#009de6
+hi NeotestDir guibg=NONE guifg=#009de6
 hi NeotestExpandMarker guibg=NONE guifg=#959595
-hi NeotestFailed guibg=NONE guifg=#c81e1e
-hi NeotestFile guibg=NONE guifg=#00bab4
-hi NeotestFocused guibg=NONE guifg=#e3c017
+hi NeotestFailed guibg=NONE guifg=#b41b1b
+hi NeotestFile guibg=NONE guifg=#00a7a2
+hi NeotestFocused guibg=NONE guifg=#ccad15
 hi NeotestIndent guibg=NONE guifg=#959595
-hi NeotestMarked guibg=NONE guifg=#00aeff
+hi NeotestMarked guibg=NONE guifg=#009de6
 hi NeotestNamespace guibg=NONE guifg=#009e99
-hi NeotestPassed guibg=NONE guifg=#42b44a
-hi NeotestRunning guibg=NONE guifg=#e3c017
-hi NeotestSkipped guibg=NONE guifg=#00aeff
-hi NeotestTarget guibg=NONE guifg=#00aeff
+hi NeotestPassed guibg=NONE guifg=#3ba243
+hi NeotestRunning guibg=NONE guifg=#ccad15
+hi NeotestSkipped guibg=NONE guifg=#009de6
+hi NeotestTarget guibg=NONE guifg=#009de6
 hi NeotestTest guibg=NONE guifg=#959595
-hi NeotestWinSelect guibg=NONE guifg=#00aeff
-hi NonText guibg=NONE guifg=#555555
-hi Normal guibg=#000000 guifg=#bababa
-hi NormalFloat guibg=#0c0c0c guifg=#bababa
-hi NormalNC guibg=#000000 guifg=#bababa
+hi NeotestWinSelect guibg=NONE guifg=#009de6
+hi NonText guibg=NONE guifg=#4d4d4d
+hi Normal guibg=#000000 guifg=#a7a7a7
+hi NormalFloat guibg=#0c0c0c guifg=#a7a7a7
+hi NormalNC guibg=#000000 guifg=#a7a7a7
 hi NormalSB guibg=#0c0c0c guifg=#959595
-hi Number gui=italic guibg=NONE guifg=#ff8800
-hi Operator guibg=NONE guifg=#2feaea
-hi Pmenu guibg=#0c0c0c guifg=#bababa
-hi PmenuMatch guibg=#0c0c0c guifg=#00d4fd
-hi PmenuMatchSel guibg=#363636 guifg=#00d4fd
+hi Number gui=italic guibg=NONE guifg=#e67a00
+hi Operator guibg=NONE guifg=#2ad3d3
+hi Pmenu guibg=#0c0c0c guifg=#a7a7a7
+hi PmenuMatch guibg=#0c0c0c guifg=#00bfe4
+hi PmenuMatchSel guibg=#363636 guifg=#00bfe4
 hi PmenuSbar guibg=#151515
 hi PmenuSel guibg=#363636
-hi PmenuThumb guibg=#444444
-hi PreProc guibg=NONE guifg=#00fafa
-hi Question guibg=NONE guifg=#00aeff
+hi PmenuThumb guibg=#3d3d3d
+hi PreProc guibg=NONE guifg=#00e1e1
+hi Question guibg=NONE guifg=#009de6
 hi QuickFixLine gui=bold guibg=#003d5a
-hi Search guibg=#007ab3 guifg=#bababa
-hi SignColumn guibg=#000000 guifg=#444444
-hi SignColumnSB guibg=#0c0c0c guifg=#444444
-hi Sneak guibg=#cf69ff guifg=#1c1c1c
+hi Search guibg=#007ab3 guifg=#a7a7a7
+hi SignColumn guibg=#000000 guifg=#3d3d3d
+hi SignColumnSB guibg=#0c0c0c guifg=#3d3d3d
+hi Sneak guibg=#ba5fe6 guifg=#1c1c1c
 hi SneakScope guibg=#003d5a
-hi Special guibg=NONE guifg=#00d4fd
-hi SpecialKey guibg=NONE guifg=#555555
-hi SpellBad gui=undercurl guibg=NONE guisp=#c81e1e
-hi SpellCap gui=undercurl guibg=NONE guisp=#e3c017
-hi SpellLocal gui=undercurl guibg=NONE guisp=#00bab4
-hi SpellRare gui=undercurl guibg=NONE guisp=#00bab4
-hi Statement guibg=NONE guifg=#cf69ff
+hi Special guibg=NONE guifg=#00bfe4
+hi SpecialKey guibg=NONE guifg=#4d4d4d
+hi SpellBad gui=undercurl guibg=NONE guisp=#b41b1b
+hi SpellCap gui=undercurl guibg=NONE guisp=#ccad15
+hi SpellLocal gui=undercurl guibg=NONE guisp=#00a7a2
+hi SpellRare gui=undercurl guibg=NONE guisp=#00a7a2
+hi Statement guibg=NONE guifg=#ba5fe6
 hi StatusLine guibg=#0c0c0c guifg=#959595
-hi StatusLineNC guibg=#0c0c0c guifg=#444444
-hi String guibg=NONE guifg=#42b44a
-hi Substitute guibg=#c81e1e guifg=#000000
-hi TabLine guibg=#0c0c0c guifg=#444444
+hi StatusLineNC guibg=#0c0c0c guifg=#3d3d3d
+hi String guibg=NONE guifg=#3ba243
+hi Substitute guibg=#b41b1b guifg=#000000
+hi TabLine guibg=#0c0c0c guifg=#3d3d3d
 hi TabLineFill guibg=#000000
-hi TabLineSel guibg=#00aeff guifg=#000000
-hi Title gui=bold guibg=NONE guifg=#0084c2
-hi Todo guibg=#e3c017 guifg=#000000
-hi Type guibg=NONE guifg=#e3c017
+hi TabLineSel guibg=#009de6 guifg=#000000
+hi Title gui=bold guibg=NONE guifg=#0077af
+hi Todo guibg=#ccad15 guifg=#000000
+hi Type guibg=NONE guifg=#ccad15
 hi Underlined gui=underline guibg=NONE
-hi VertSplit guibg=NONE guifg=#444444
-hi VimwikiHR guibg=NONE guifg=#e3c017
-hi VimwikiHeader1 gui=bold guibg=NONE guifg=#0084c2
-hi VimwikiHeader2 gui=bold guibg=NONE guifg=#b89c13
-hi VimwikiHeader3 gui=bold guibg=NONE guifg=#42b44a
-hi VimwikiHeader4 gui=bold guibg=NONE guifg=#00bab4
-hi VimwikiHeader5 gui=bold guibg=NONE guifg=#cf69ff
+hi VertSplit guibg=NONE guifg=#3d3d3d
+hi VimwikiHR guibg=NONE guifg=#ccad15
+hi VimwikiHeader1 gui=bold guibg=NONE guifg=#0077af
+hi VimwikiHeader2 gui=bold guibg=NONE guifg=#a68c11
+hi VimwikiHeader3 gui=bold guibg=NONE guifg=#3ba243
+hi VimwikiHeader4 gui=bold guibg=NONE guifg=#00a7a2
+hi VimwikiHeader5 gui=bold guibg=NONE guifg=#ba5fe6
 hi VimwikiHeader6 gui=bold guibg=NONE guifg=#a654cc
-hi VimwikiHeader7 gui=bold guibg=NONE guifg=#ff8800
-hi VimwikiHeader8 gui=bold guibg=NONE guifg=#c81e1e
-hi VimwikiHeaderChar guibg=NONE guifg=#e3c017
-hi VimwikiLink guibg=NONE guifg=#00aeff
-hi VimwikiList guibg=NONE guifg=#ff8800
-hi VimwikiMarkers guibg=NONE guifg=#00aeff
-hi VimwikiTag guibg=NONE guifg=#42b44a
+hi VimwikiHeader7 gui=bold guibg=NONE guifg=#e67a00
+hi VimwikiHeader8 gui=bold guibg=NONE guifg=#b41b1b
+hi VimwikiHeaderChar guibg=NONE guifg=#ccad15
+hi VimwikiLink guibg=NONE guifg=#009de6
+hi VimwikiList guibg=NONE guifg=#e67a00
+hi VimwikiMarkers guibg=NONE guifg=#009de6
+hi VimwikiTag guibg=NONE guifg=#3ba243
 hi Visual guibg=#003d5a
 hi VisualNOS guibg=#003d5a
-hi WarningMsg guibg=NONE guifg=#e3c017
-hi Whitespace guibg=NONE guifg=#444444
+hi WarningMsg guibg=NONE guifg=#ccad15
+hi Whitespace guibg=NONE guifg=#3d3d3d
 hi WildMenu guibg=#003d5a
-hi WinSeparator gui=bold guibg=NONE guifg=#444444
-hi debugBreakpoint guibg=#001312 guifg=#00bab4
+hi WinSeparator gui=bold guibg=NONE guifg=#3d3d3d
+hi debugBreakpoint guibg=#001312 guifg=#00a7a2
 hi debugPC guibg=#0c0c0c
-hi diffAdded guibg=#002826 guifg=#66b280
-hi diffChanged guibg=#00090d guifg=#3d7bbd
-hi diffFile guibg=NONE guifg=#00aeff
-hi diffIndexLine guibg=NONE guifg=#cf69ff
-hi diffLine guibg=NONE guifg=#666666
-hi diffNewFile guibg=#002826 guifg=#00d4fd
-hi diffOldFile guibg=#400404 guifg=#00d4fd
+hi diffAdded guibg=#002826 guifg=#5ca073
+hi diffChanged guibg=#00090d guifg=#376faa
+hi diffFile guibg=NONE guifg=#009de6
+hi diffIndexLine guibg=NONE guifg=#ba5fe6
+hi diffLine guibg=NONE guifg=#5c5c5c
+hi diffNewFile guibg=#002826 guifg=#00bfe4
+hi diffOldFile guibg=#400404 guifg=#00bfe4
 hi diffRemoved guibg=#400404 guifg=#e62727
-hi healthError guibg=NONE guifg=#c81e1e
+hi healthError guibg=NONE guifg=#b41b1b
 hi healthSuccess guibg=NONE guifg=#2fbab6
-hi healthWarning guibg=NONE guifg=#e3c017
-hi helpCommand guibg=#4d4d4d guifg=#00aeff
-hi helpExample guibg=NONE guifg=#666666
-hi htmlH1 gui=bold guibg=NONE guifg=#cf69ff
-hi htmlH2 gui=bold guibg=NONE guifg=#0084c2
-hi illuminatedCurWord guibg=#444444
-hi illuminatedWord guibg=#444444
-hi lCursor guibg=#bababa guifg=#000000
-hi qfFileName guibg=NONE guifg=#00aeff
-hi qfLineNr guibg=NONE guifg=#7a7a7a
+hi healthWarning guibg=NONE guifg=#ccad15
+hi helpCommand guibg=#454545 guifg=#009de6
+hi helpExample guibg=NONE guifg=#5c5c5c
+hi htmlH1 gui=bold guibg=NONE guifg=#ba5fe6
+hi htmlH2 gui=bold guibg=NONE guifg=#0077af
+hi illuminatedCurWord guibg=#3d3d3d
+hi illuminatedWord guibg=#3d3d3d
+hi lCursor guibg=#a7a7a7 guifg=#000000
+hi qfFileName guibg=NONE guifg=#009de6
+hi qfLineNr guibg=NONE guifg=#6e6e6e
 hi! link CurSearch IncSearch
 hi! link Delimiter Special
 hi! link Float Number
