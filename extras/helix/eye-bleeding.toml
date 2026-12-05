@@ -18,10 +18,10 @@ constructor = { fg = "#e3c017" }
 "diff.delta.moved" = { fg = "#00aeff" }
 "diff.minus" = { bg = "#400404", fg = "#e62727" }
 "diff.plus" = { bg = "#002826", fg = "#66b280" }
-error = { fg = "#ff0f0f" }
+error = { fg = "#c81e1e" }
 function = { fg = "#00aeff" }
 "function.builtin" = { fg = "#42b44a", modifiers = ["bold"] }
-"function.macro" = { fg = "#ff0303" }
+"function.macro" = { fg = "#c81e1e" }
 "function.method" = { fg = "#42b44a" }
 "function.special" = { fg = "#00fafa" }
 hint = { fg = "#00bab4" }
@@ -117,7 +117,7 @@ dark5 = "#7a7a7a"
 "diff.change" = "#00090d"
 "diff.delete" = "#400404"
 "diff.text" = "#003d59"
-error = "#ff0f0f"
+error = "#c81e1e"
 fg = "#bababa"
 fg_dark = "#959595"
 fg_float = "#bababa"
@@ -143,9 +143,9 @@ rainbow = "#00aeff"
 "rainbow.5" = "#cf69ff"
 "rainbow.6" = "#a654cc"
 "rainbow.7" = "#ff8800"
-"rainbow.8" = "#ff2b2b"
-red = "#ff2b2b"
-red1 = "#ff0f0f"
+"rainbow.8" = "#c81e1e"
+red = "#c81e1e"
+red1 = "#c81e1e"
 teal = "#00bab4"
 "terminal.black" = "#000000"
 "terminal.black_bright" = "#4d4d4d"
@@ -157,7 +157,7 @@ teal = "#00bab4"
 "terminal.green_bright" = "#00e82d"
 "terminal.magenta" = "#cf69ff"
 "terminal.magenta_bright" = "#d481ff"
-"terminal.red" = "#ff2b2b"
+"terminal.red" = "#c81e1e"
 "terminal.red_bright" = "#ff5555"
 "terminal.white" = "#959595"
 "terminal.white_bright" = "#bababa"

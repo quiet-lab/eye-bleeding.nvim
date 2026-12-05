@@ -8,7 +8,7 @@
   --text-link-low-saturation: #2feaea;
   --text-positive: #00bab4;
   --text-warning: #e3c017;
-  --text-danger: #ff2b2b;
+  --text-danger: #c81e1e;
   --text-brand: #00aeff;
   --background-primary: #000000;
   --bg-base-primary: #000000;
@@ -38,8 +38,8 @@
   --info-warning-background: #e3c01726;
   --info-warning-foreground: #e3c017;
   --info-warning-text: #bababa;
-  --info-danger-background:#ff2b2b26;
-  --info-danger-foreground: #ff2b2b;
+  --info-danger-background:#c81e1e26;
+  --info-danger-foreground: #c81e1e;
   --info-danger-text: #bababa;
   --info-help-background: #2feaea26;
   --info-help-foreground: #00bab4;
@@ -48,23 +48,23 @@
   --status-positive-text: #000000;
   --status-warning-background: #e3c017;
   --status-warning-text: #000000;
-  --status-danger-background: #ff2b2b;
+  --status-danger-background: #c81e1e;
   --status-danger-text: #000000;
-  --status-danger: #ff2b2b;
+  --status-danger: #c81e1e;
   --status-positive: #00bab4;
   --status-warning: #e3c017;
   --status-yellow-400: #e3c017;
   --status-green-600: #00bab4;
   --primary-dark-600: #000000;
   --status-yellow-560: #e3c017;
-  --status-red-500: #ff2b2b;
-  --status-red-530: #ff2b2b;
+  --status-red-500: #c81e1e;
+  --status-red-530: #c81e1e;
   --status-yellow-500: #e3c017;
   --black-500: #1c1c1c;
   --green-360: #00bab4;
   --yellow-360: #e3c017;
   --yellow-300: #e3c017;
-  --red-400: #ff2b2b;
+  --red-400: #c81e1e;
   --primary-100: #7a7a7a;
   --primary-300: #7a7a7a;
   --primary-400: #7a7a7a;
@@ -83,10 +83,10 @@
   --premium-perk-pink: ${pink};
   --premium-perk-orange: #ff8800;
   --status-green-400: #00bab4;
-  --button-danger-background: #ff0f0f;
-  --button-danger-background-hover: #ff2b2b;
+  --button-danger-background: #c81e1e;
+  --button-danger-background-hover: #c81e1e;
   --button-danger-background-active: #2feaea;
-  --button-danger-background-disabled: #ff2b2b;
+  --button-danger-background-disabled: #c81e1e;
   --button-positive-background: #00bab4;
   --button-positive-background-hover: #2fbab6;
   --button-positive-background-active: #009e99;
@@ -96,14 +96,14 @@
   --button-secondary-background-active: #444444;
   --button-secondary-background-disabled: #7a7a7a;
   --button-outline-danger-text: #bababa;
-  --button-outline-danger-border: #ff0f0f;
+  --button-outline-danger-border: #c81e1e;
   --button-outline-danger-background: transparent;
-  --button-outline-danger-background-hover: #ff2b2b;
+  --button-outline-danger-background-hover: #c81e1e;
   --button-outline-danger-text-hover: #000000;
-  --button-outline-danger-border-hover: #ff2b2b;
-  --button-outline-danger-background-active: #ff0f0f;
+  --button-outline-danger-border-hover: #c81e1e;
+  --button-outline-danger-background-active: #c81e1e;
   --button-outline-danger-text-active: #000000;
-  --button-outline-danger-border-active: #ff0f0f;
+  --button-outline-danger-border-active: #c81e1e;
   --button-outline-positive-text: #bababa;
   --button-outline-positive-border: #00bab4;
   --button-outline-positive-background: transparent;
@@ -193,7 +193,7 @@ rect[mask="url(#svg-mask-status-idle)"] {
 }
 
 rect[mask="url(#svg-mask-status-dnd)"] {
-    fill: #ff0f0f;
+    fill: #c81e1e;
 }
 
 rect[mask="url(#svg-mask-status-offline)"] {
@@ -206,7 +206,7 @@ rect[mask="url(#svg-mask-status-offline)"] {
   /* ---- Default Colors -- */
   --background: var(--background-secondary);
   --text-default: #959595;
-  --color-1: #ff2b2b;
+  --color-1: #c81e1e;
   --color-2: #ff8800;
   --color-3: #e3c017;
   --color-4: #42b44a;

@@ -26,7 +26,7 @@
     "bg": "#400404"
   },
   "divider": "#00aaca",
-  "error": "#ff0f0f",
+  "error": "#c81e1e",
   "fg": "#bababa",
   "gutter": "#444444",
   "highlight": {
@@ -101,7 +101,7 @@
   },
   "mdTable": "#ff8800",
   "mdTag": {
-    "fg": "#ff2b2b"
+    "fg": "#c81e1e"
   },
   "mdTagDelimiter": {
     "fg": "#00d4fd"

@@ -15,7 +15,7 @@ style:
     fgWarning: '#e3c017'
     fgPending: '#555555'
     fgCompleted: '#42b44a'
-    fgError: '#ff0f0f'
+    fgError: '#c81e1e'
     headerFgColor: '#bababa'
   help:
     fgColor: '#00d4fd'
@@ -26,7 +26,7 @@ style:
     fgColor: '#00d4fd'
     bgColor: '#000000'
     contrastBgColor: '#000000'
-    attentionBgColor: '#ff0f0f'
+    attentionBgColor: '#c81e1e'
     buttonFgColor: '#000000'
     buttonBgColor: '#1c1c1c'
     buttonFocusFgColor: '#000000'

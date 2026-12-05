@@ -11,7 +11,7 @@ foreground = '#bababa'
 # Normal colors
 [colors.normal]
 black = '#000000'
-red = '#ff2b2b'
+red = '#c81e1e'
 green = '#42b44a'
 yellow = '#e3c017'
 blue = '#00aeff'

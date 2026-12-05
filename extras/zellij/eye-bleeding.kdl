@@ -9,7 +9,7 @@ themes {
         // Black should match the terminal background color
         // This ensures the top and bottom bars are transparent
         black "#000000"
-        red "#ff2b2b"
+        red "#c81e1e"
         green "#42b44a"
         yellow "#e3c017"
         blue "#00aeff"

@@ -9,7 +9,7 @@
     "brightCyan": "#00fafa",
     "brightGreen": "#42b44a",
     "brightPurple": "#a654cc",
-    "brightRed": "#ff2b2b",
+    "brightRed": "#c81e1e",
     "brightWhite": "#bababa",
     "brightYellow": "#e3c017",
     "cursorColor": "#bababa",
@@ -18,7 +18,7 @@
     "green": "#42b44a",
     "name": "Eye Bleeding",
     "purple": "#cf69ff",
-    "red": "#ff2b2b",
+    "red": "#c81e1e",
     "selectionBackground": "#003d5a",
     "white": "#959595",
     "yellow": "#e3c017"

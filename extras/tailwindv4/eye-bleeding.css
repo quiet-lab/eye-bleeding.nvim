@@ -59,9 +59,9 @@
   --color-eye-bleeding-rainbow6: var(--color-eye-bleeding-purple);
   --color-eye-bleeding-rainbow7: var(--color-eye-bleeding-orange);
   --color-eye-bleeding-rainbow8: var(--color-eye-bleeding-red);
-  --color-eye-bleeding-red: oklch(from #ff2b2b l c h);
+  --color-eye-bleeding-red: oklch(from #c81e1e l c h);
   --color-eye-bleeding-red-bright: oklch(from #ff5555 l c h);
-  --color-eye-bleeding-red1: oklch(from #ff0f0f l c h);
+  --color-eye-bleeding-red1: oklch(from #c81e1e l c h);
   --color-eye-bleeding-teal: oklch(from #00bab4 l c h);
   --color-eye-bleeding-todo: var(--color-eye-bleeding-blue);
   --color-eye-bleeding-warning: var(--color-eye-bleeding-yellow);

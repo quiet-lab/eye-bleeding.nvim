@@ -3,7 +3,7 @@
 #
 # eye-bleeding color theme
 #
-set notification-error-bg "#ff2b2b"
+set notification-error-bg "#c81e1e"
 set notification-error-fg "#bababa"
 set notification-warning-bg "#e3c017"
 set notification-warning-fg "#4d4d4d"

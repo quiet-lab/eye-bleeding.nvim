@@ -14,13 +14,13 @@ find_position = { fg = "#00bab4", bg = "#001312", bold = true }
 
 # Marker
 marker_copied   = { fg = "#42b44a", bg = "#42b44a" }
-marker_cut      = { fg = "#ff2b2b", bg = "#ff2b2b" }
+marker_cut      = { fg = "#c81e1e", bg = "#c81e1e" }
 marker_marked   = { fg = "#cf69ff", bg = "#cf69ff" }
 marker_selected = { fg = "#00aeff", bg = "#00aeff" }
 
 # Count
 count_copied   = { fg = "#0c0c0c", bg = "#42b44a" }
-count_cut      = { fg = "#0c0c0c", bg = "#ff2b2b" }
+count_cut      = { fg = "#0c0c0c", bg = "#c81e1e" }
 count_selected = { fg = "#0c0c0c", bg = "#00aeff" }
 
 # Border
@@ -50,12 +50,12 @@ sep_right = { open = "", close = "" }
 # Progress
 progress_label  = { fg = "#bababa", bold = true }
 progress_normal = { fg = "#007ab3", bg = "#1c1c1c" }
-progress_error  = { fg = "#ff0f0f", bg = "#1c1c1c" }
+progress_error  = { fg = "#c81e1e", bg = "#1c1c1c" }
 
 # Permissions
 perm_type  = { fg = "#00aeff" }
 perm_read  = { fg = "#e3c017" }
-perm_write = { fg = "#ff2b2b" }
+perm_write = { fg = "#c81e1e" }
 perm_exec  = { fg = "#42b44a" }
 perm_sep   = { fg = "#4d4d4d" }
 
@@ -116,7 +116,7 @@ title   = { fg = "#00aaca" }
 [notify]
 title_info  = { fg = "#00bab4" }
 title_warn  = { fg = "#e3c017" }
-title_error = { fg = "#ff0f0f" }
+title_error = { fg = "#c81e1e" }
 
 icon_error = ""
 icon_warn = ""
@@ -140,17 +140,17 @@ rules = [
 	{ mime = "{audio,video}/*", fg = "#cf69ff" },
 
 	# Archives
-	{ mime = "application/*zip", fg = "#ff2b2b" },
-	{ mime = "application/x-{tar,bzip*,7z-compressed,xz,rar}", fg = "#ff2b2b" },
+	{ mime = "application/*zip", fg = "#c81e1e" },
+	{ mime = "application/x-{tar,bzip*,7z-compressed,xz,rar}", fg = "#c81e1e" },
 
 	# Documents
 	{ mime = "application/{pdf,doc,rtf,vnd.*}", fg = "#00fafa" },
 
 	# Empty files
-	# { mime = "inode/x-empty", fg = "#ff2b2b" },
+	# { mime = "inode/x-empty", fg = "#c81e1e" },
 
 	# Special files
-	{ name = "*", is = "orphan", bg = "#ff2b2b" },
+	{ name = "*", is = "orphan", bg = "#c81e1e" },
 	{ name = "*", is = "exec"  , fg = "#42b44a" },
 
 	# Fallback

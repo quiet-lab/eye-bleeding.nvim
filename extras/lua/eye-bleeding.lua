@@ -30,7 +30,7 @@ local colors = {
     delete = "#400404",
     text = "#003d59"
   },
-  error = "#ff0f0f",
+  error = "#c81e1e",
   fg = "#bababa",
   fg_dark = "#959595",
   fg_float = "#bababa",
@@ -52,9 +52,9 @@ local colors = {
   none = "NONE",
   orange = "#ff8800",
   purple = "#a654cc",
-  rainbow = { "#00aeff", "#e3c017", "#42b44a", "#00bab4", "#cf69ff", "#a654cc", "#ff8800", "#ff2b2b" },
-  red = "#ff2b2b",
-  red1 = "#ff0f0f",
+  rainbow = { "#00aeff", "#e3c017", "#42b44a", "#00bab4", "#cf69ff", "#a654cc", "#ff8800", "#c81e1e" },
+  red = "#c81e1e",
+  red1 = "#c81e1e",
   teal = "#00bab4",
   terminal = {
     black = "#000000",
@@ -67,7 +67,7 @@ local colors = {
     green_bright = "#00e82d",
     magenta = "#cf69ff",
     magenta_bright = "#d481ff",
-    red = "#ff2b2b",
+    red = "#c81e1e",
     red_bright = "#ff5555",
     white = "#959595",
     white_bright = "#bababa",
@@ -106,7 +106,7 @@ local highlights = {
   },
   ["@comment.error"] = {
     bold = true,
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   ["@comment.hint"] = {
     fg = "#00bab4"
@@ -177,12 +177,12 @@ local highlights = {
   },
   ["@function.jsdoc"] = "@comment",
   ["@function.macro"] = {
-    fg = "#ff0303",
+    fg = "#c81e1e",
     nocombine = true
   },
   ["@function.macro.builtin"] = {
     bold = true,
-    fg = "#ff0303",
+    fg = "#c81e1e",
     nocombine = true
   },
   ["@function.macro.luadoc"] = "@comment",
@@ -221,7 +221,7 @@ local highlights = {
   },
   ["@keyword.exception"] = {
     bold = true,
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   ["@keyword.function"] = {
     bold = true,
@@ -291,7 +291,7 @@ local highlights = {
   ["@lsp.type.typeAlias"] = {},
   ["@lsp.type.typeParameter"] = {},
   ["@lsp.type.unresolvedReference"] = {
-    sp = "#ff0f0f",
+    sp = "#c81e1e",
     undercurl = true
   },
   ["@lsp.type.variable"] = {},
@@ -362,7 +362,7 @@ local highlights = {
   ["@markup.heading.8.markdown"] = {
     bg = "#1a0404",
     bold = true,
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   ["@markup.italic"] = {
     italic = true
@@ -481,11 +481,11 @@ local highlights = {
     fg = "#007ab3"
   },
   ["@tag.javascript"] = {
-    fg = "#ff2b2b",
+    fg = "#c81e1e",
     nocombine = true
   },
   ["@tag.tsx"] = {
-    fg = "#ff2b2b",
+    fg = "#c81e1e",
     nocombine = true
   },
   ["@type"] = {
@@ -515,7 +515,7 @@ local highlights = {
     nocombine = true
   },
   ["@variable.builtin.dunder.invalid"] = {
-    fg = "#ff2b2b",
+    fg = "#c81e1e",
     nocombine = true,
     strikethrough = true
   },
@@ -539,7 +539,7 @@ local highlights = {
   ["@variable.parameter.jsdoc"] = "@comment",
   ["@variable.parameter.luadoc"] = "@comment",
   ALEErrorSign = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   ALEWarningSign = {
     fg = "#e3c017"
@@ -717,7 +717,7 @@ local highlights = {
   },
   BufferAlternateERROR = {
     bg = "#444444",
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   BufferAlternateHINT = {
     bg = "#444444",
@@ -741,7 +741,7 @@ local highlights = {
   },
   BufferAlternateTarget = {
     bg = "#444444",
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   BufferAlternateWARN = {
     bg = "#444444",
@@ -765,7 +765,7 @@ local highlights = {
   },
   BufferCurrentERROR = {
     bg = "#000000",
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   BufferCurrentHINT = {
     bg = "#000000",
@@ -789,7 +789,7 @@ local highlights = {
   },
   BufferCurrentTarget = {
     bg = "#000000",
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   BufferCurrentWARN = {
     bg = "#000000",
@@ -837,7 +837,7 @@ local highlights = {
   },
   BufferInactiveTarget = {
     bg = "#0b0b0b",
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   BufferInactiveWARN = {
     bg = "#0b0b0b",
@@ -876,7 +876,7 @@ local highlights = {
   },
   BufferVisibleERROR = {
     bg = "#0c0c0c",
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   BufferVisibleHINT = {
     bg = "#0c0c0c",
@@ -900,7 +900,7 @@ local highlights = {
   },
   BufferVisibleTarget = {
     bg = "#0c0c0c",
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   BufferVisibleWARN = {
     bg = "#0c0c0c",
@@ -1095,7 +1095,7 @@ local highlights = {
   },
   Delimiter = "Special",
   DiagnosticError = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   DiagnosticHint = {
     fg = "#00bab4"
@@ -1105,7 +1105,7 @@ local highlights = {
   },
   DiagnosticInformation = "DiagnosticInfo",
   DiagnosticUnderlineError = {
-    sp = "#ff0f0f",
+    sp = "#c81e1e",
     undercurl = true
   },
   DiagnosticUnderlineHint = {
@@ -1125,7 +1125,7 @@ local highlights = {
   },
   DiagnosticVirtualTextError = {
     bg = "#1a0202",
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   DiagnosticVirtualTextHint = {
     bg = "#001312",
@@ -1162,10 +1162,10 @@ local highlights = {
     fg = "#000000"
   },
   Error = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   ErrorMsg = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   FlashBackdrop = {
     fg = "#555555"
@@ -1262,7 +1262,7 @@ local highlights = {
     fg = "#e62727"
   },
   GlyphPalette1 = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   GlyphPalette2 = {
     fg = "#42b44a"
@@ -1280,7 +1280,7 @@ local highlights = {
     fg = "#bababa"
   },
   GlyphPalette9 = {
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   GrugFarHelpHeader = {
     fg = "#666666"
@@ -1307,7 +1307,7 @@ local highlights = {
     fg = "#555555"
   },
   GrugFarResultsMatch = {
-    bg = "#ff2b2b",
+    bg = "#c81e1e",
     fg = "#000000"
   },
   GrugFarResultsStats = {
@@ -1513,7 +1513,7 @@ local highlights = {
     fg = "#42b44a"
   },
   LspSagaSignatureHelpBorder = {
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   LspSignatureActiveParameter = {
     bg = "#001824",
@@ -1588,7 +1588,7 @@ local highlights = {
     fg = "#00aaca"
   },
   MiniHipatternsFixme = {
-    bg = "#ff0f0f",
+    bg = "#c81e1e",
     bold = true,
     fg = "#000000"
   },
@@ -1629,7 +1629,7 @@ local highlights = {
     fg = "#a654cc"
   },
   MiniIconsRed = {
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   MiniIconsYellow = {
     fg = "#e3c017"
@@ -1755,7 +1755,7 @@ local highlights = {
     fg = "#000000"
   },
   MiniStatuslineModeReplace = {
-    bg = "#ff2b2b",
+    bg = "#c81e1e",
     bold = true,
     fg = "#000000"
   },
@@ -1804,14 +1804,14 @@ local highlights = {
   },
   MiniTestFail = {
     bold = true,
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   MiniTestPass = {
     bold = true,
     fg = "#42b44a"
   },
   MiniTrailspace = {
-    bg = "#ff2b2b"
+    bg = "#c81e1e"
   },
   ModeMsg = {
     bold = true,
@@ -1945,7 +1945,7 @@ local highlights = {
     fg = "#959595"
   },
   NeotestFailed = {
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   NeotestFile = {
     fg = "#00bab4"
@@ -2082,10 +2082,10 @@ local highlights = {
     fg = "#4d0505"
   },
   NotifyERRORIcon = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   NotifyERRORTitle = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   NotifyINFOBody = {
     bg = "#000000",
@@ -2249,7 +2249,7 @@ local highlights = {
     fg = "#ff8800"
   },
   RainbowDelimiterRed = {
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   RainbowDelimiterViolet = {
     fg = "#a654cc"
@@ -2327,21 +2327,21 @@ local highlights = {
   },
   RenderMarkdownH8Fg = {
     bold = true,
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   RenderMarkdownTableHead = {
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   RenderMarkdownTableRow = {
     fg = "#ff8800"
   },
   ScrollbarError = {
     bg = "NONE",
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   ScrollbarErrorHandle = {
     bg = "#1c1c1c",
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   ScrollbarHandle = {
     bg = "#1c1c1c",
@@ -2479,7 +2479,7 @@ local highlights = {
     nocombine = true
   },
   SnacksIndent8 = {
-    fg = "#ff2b2b",
+    fg = "#c81e1e",
     nocombine = true
   },
   SnacksIndentScope = {
@@ -2527,7 +2527,7 @@ local highlights = {
     fg = "#666666"
   },
   SnacksNotifierIconError = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   SnacksNotifierIconInfo = {
     fg = "#00bab4"
@@ -2546,7 +2546,7 @@ local highlights = {
     fg = "#666666"
   },
   SnacksNotifierTitleError = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   SnacksNotifierTitleInfo = {
     fg = "#00bab4"
@@ -2624,7 +2624,7 @@ local highlights = {
     fg = "#555555"
   },
   SpellBad = {
-    sp = "#ff0f0f",
+    sp = "#c81e1e",
     undercurl = true
   },
   SpellCap = {
@@ -2654,7 +2654,7 @@ local highlights = {
     fg = "#42b44a"
   },
   Substitute = {
-    bg = "#ff2b2b",
+    bg = "#c81e1e",
     fg = "#000000"
   },
   SupermavenSuggestion = {
@@ -2766,7 +2766,7 @@ local highlights = {
   VimwikiHeader8 = {
     bg = "NONE",
     bold = true,
-    fg = "#ff2b2b"
+    fg = "#c81e1e"
   },
   VimwikiHeaderChar = {
     bg = "NONE",
@@ -2867,7 +2867,7 @@ local highlights = {
   },
   dosIniLabel = "@property",
   healthError = {
-    fg = "#ff0f0f"
+    fg = "#c81e1e"
   },
   healthSuccess = {
     fg = "#2fbab6"

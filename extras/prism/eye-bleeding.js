@@ -7,7 +7,7 @@ module.exports =  {
     {
       types: ["prolog", "builtin"],
       style: {
-        color: "#ff2b2b",
+        color: "#c81e1e",
       },
     },
     {

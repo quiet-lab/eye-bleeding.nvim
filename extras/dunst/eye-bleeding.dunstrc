@@ -13,5 +13,5 @@
 
 [urgency_critical]
     background = "#1c1c1c"
-    foreground = "#ff0f0f"
-    frame_color = "#ff0f0f"
+    foreground = "#c81e1e"
+    frame_color = "#c81e1e"

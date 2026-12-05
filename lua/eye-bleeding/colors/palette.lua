@@ -36,15 +36,15 @@ local ret = {
   magenta2       = Util.blend("#ff5999", 0.75, bg),
   orange         = "#ff8800",
   purple         = Util.blend(purple, 0.8, bg),
-  red            = "#ff2b2b",
-  red1           = "#ff0f0f",
+  red            = "#c81e1e",
+  red1           = "#c81e1e",
   teal           = teal,
   terminal_black = "#4d4d4d",
   yellow         = "#e3c017",
   git = {
     add    = "#66b280",
     change = "#3d7bbd",
-    delete = Util.blend("#ff2b2b", 0.9, bg),
+    delete = Util.blend("#c81e1e", 0.9, bg),
   },
 }
 return ret
