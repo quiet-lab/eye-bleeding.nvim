@@ -82,9 +82,9 @@ hi GlyphPalette6 guibg=NONE guifg=#2fbab6
 hi GlyphPalette7 guibg=NONE guifg=#a2a2a2
 hi GlyphPalette9 guibg=NONE guifg=#b41b1b
 hi Identifier guibg=NONE guifg=#ba5fe6
-hi IlluminatedWordRead guibg=#313131
-hi IlluminatedWordText guibg=#313131
-hi IlluminatedWordWrite guibg=#313131
+hi IlluminatedWordRead guibg=#010203
+hi IlluminatedWordText guibg=#010203
+hi IlluminatedWordWrite guibg=#010203
 hi IncSearch guibg=#e67a00 guifg=#000000
 hi Italic gui=italic guibg=NONE guifg=#a2a2a2
 hi Keyword guibg=NONE guifg=#00e1e1
@@ -94,15 +94,15 @@ hi LineNrBelow guibg=NONE guifg=#313131
 hi LspCodeLens guibg=NONE guifg=#5c5c5c
 hi LspInfoBorder guibg=#0c0c0c guifg=#00aaca
 hi LspInlayHint guibg=#000609 guifg=#3e3e3e
-hi LspReferenceRead guibg=#313131
-hi LspReferenceText guibg=#313131
-hi LspReferenceWrite guibg=#313131
+hi LspReferenceRead guibg=#010203
+hi LspReferenceText guibg=#010203
+hi LspReferenceWrite guibg=#010203
 hi LspSignatureActiveParameter gui=bold guibg=#001824
 hi MatchParen gui=bold guibg=NONE guifg=#e67a00
 hi MiniAnimateCursor gui=nocombine guibg=NONE
 hi MiniCompletionActiveParameter gui=underline guibg=NONE
-hi MiniCursorword guibg=#313131
-hi MiniCursorwordCurrent guibg=#313131
+hi MiniCursorword guibg=#010203
+hi MiniCursorwordCurrent guibg=#010203
 hi MiniDepsTitleError guibg=#e62727 guifg=#000000
 hi MiniDepsTitleUpdate guibg=#5ca073 guifg=#000000
 hi MiniDiffSignAdd guibg=NONE guifg=#5ca073
@@ -266,8 +266,8 @@ hi helpCommand guibg=#373737 guifg=#009de6
 hi helpExample guibg=NONE guifg=#5c5c5c
 hi htmlH1 gui=bold guibg=NONE guifg=#ba5fe6
 hi htmlH2 gui=bold guibg=NONE guifg=#0077af
-hi illuminatedCurWord guibg=#313131
-hi illuminatedWord guibg=#313131
+hi illuminatedCurWord guibg=#010203
+hi illuminatedWord guibg=#010203
 hi lCursor guibg=#a2a2a2 guifg=#000000
 hi qfFileName guibg=NONE guifg=#009de6
 hi qfLineNr guibg=NONE guifg=#585858

@@ -6,11 +6,11 @@ M.url = "https://github.com/RRethy/vim-illuminate"
 function M.get(c)
   -- stylua: ignore
   return {
-    IlluminatedWordRead  = { bg = c.fg_gutter },
-    IlluminatedWordText  = { bg = c.fg_gutter },
-    IlluminatedWordWrite = { bg = c.fg_gutter },
-    illuminatedCurWord   = { bg = c.fg_gutter },
-    illuminatedWord      = { bg = c.fg_gutter },
+    IlluminatedWordRead  = { bg = "#010203" },
+    IlluminatedWordText  = { bg = "#010203" },
+    IlluminatedWordWrite = { bg = "#010203" },
+    illuminatedCurWord   = { bg = "#010203" },
+    illuminatedWord      = { bg = "#010203" },
   }
 end
 
