@@ -26,7 +26,7 @@ return {
   ["@type.builtin"] = { fg = "#b89c13", bold = true, nocombine = true },
   ["@constructor"] = { fg = "#42b44a", italic = true, nocombine = true },
   ["@attribute"] = { fg = "#78b31a" },
-  ["@attribute.builtin"] = { fg = "#78b31a", bold = true },
+  ["@attribute.builtin"] = { fg = "#639315", bold = true },
   ["@variable.parameter"] = { fg = "#bababa", nocombine = true },
   ["@variable.parameter.builtin"] = { fg = "#bababa", bold = true, nocombine = true },
   ["@variable.builtin.dunder.invalid"] = { fg = "#ff2b2b", strikethrough = true, nocombine = true },
