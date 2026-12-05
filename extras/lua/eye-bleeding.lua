@@ -1353,7 +1353,7 @@ local highlights = {
     fg = "#3e3e3e"
   },
   IblIndent = {
-    fg = "#191919",
+    fg = "#0d0d0d",
     nocombine = true
   },
   IblScope = {
@@ -1377,7 +1377,7 @@ local highlights = {
     fg = "#000000"
   },
   IndentBlanklineChar = {
-    fg = "#191919",
+    fg = "#0d0d0d",
     nocombine = true
   },
   IndentBlanklineContextChar = {
@@ -1385,7 +1385,7 @@ local highlights = {
     nocombine = true
   },
   IndentLine = {
-    fg = "#191919",
+    fg = "#0d0d0d",
     nocombine = true
   },
   IndentLineCurrent = {
@@ -2447,7 +2447,7 @@ local highlights = {
     fg = "#00bfe4"
   },
   SnacksIndent = {
-    fg = "#191919",
+    fg = "#0d0d0d",
     nocombine = true
   },
   SnacksIndent1 = {

@@ -43,7 +43,7 @@ function M.get(c, opts)
     SnacksFooterDesc          = "SnacksProfilerBadgeInfo",
     SnacksProfilerIconTrace   = { bg = Util.blend_bg(c.blue7, 0.3), fg = c.dark3 },
     SnacksProfilerBadgeTrace  = { bg = Util.blend_bg(c.blue7, 0.1), fg = c.dark3 },
-    SnacksIndent              = { fg = "#191919", nocombine = true },
+    SnacksIndent              = { fg = "#0d0d0d", nocombine = true },
     SnacksIndentScope         = { fg = "#5c5c5c", nocombine = true },
     SnacksZenIcon             = { fg = c.purple },
     SnacksInputIcon           = { fg = c.blue1 },

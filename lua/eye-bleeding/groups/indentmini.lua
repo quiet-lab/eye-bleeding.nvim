@@ -6,7 +6,7 @@ M.url = "https://github.com/nvimdev/indentmini.nvim"
 function M.get(c, opts)
   -- stylua: ignore
   return {
-    IndentLine                 = { fg = "#191919", nocombine = true },
+    IndentLine                 = { fg = "#0d0d0d", nocombine = true },
     IndentLineCurrent          = { fg = "#5c5c5c", nocombine = true },
   }
 end
