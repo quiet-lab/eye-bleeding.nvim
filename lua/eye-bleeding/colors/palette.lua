@@ -2,7 +2,7 @@ local Util = require("eye-bleeding.util")
 
 -- Base colors of the project. Everything below them is derived with `Util.blend`.
 local bg = "#000000"
-local fg = "#939393"
+local fg = "#a2a2a2"
 local blue = "#009de6"
 local cyan = "#00e1e1"
 local teal = "#00a7a2"

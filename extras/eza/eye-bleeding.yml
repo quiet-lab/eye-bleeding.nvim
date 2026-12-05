@@ -1,7 +1,7 @@
 colourful: true
 
 filekinds:
-  normal: { foreground: "#939393" }
+  normal: { foreground: "#a2a2a2" }
   directory: { foreground: "#009de6" }
   symlink: { foreground: "#00bfe4" }
   pipe: { foreground: "#373737" }
@@ -47,7 +47,7 @@ users:
   user_other: { foreground: "#00bfe4" }
   group_yours: { foreground: "#2ad3d3" }
   group_root: { foreground: "#ba5fe6" }
-  group_other: { foreground: "#939393" }
+  group_other: { foreground: "#a2a2a2" }
 
 links:
   normal: { foreground: "#2ad3d3" }

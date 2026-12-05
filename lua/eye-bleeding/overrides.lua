@@ -3,13 +3,13 @@
 -- Формат значения — как у `nvim_set_hl`. Файл создаётся и обновляется
 -- выгрузкой «Модуль плагина» страницы highlight-editor.html.
 return {
-  ["Normal"] = { fg = "#939393", bg = "#000000" },
+  ["Normal"] = { fg = "#a2a2a2", bg = "#000000" },
   ["@variable"] = {},
   ["@variable.builtin"] = { bold = true },
   ["@variable.builtin.python"] = { fg = "#868686", bold = true, nocombine = true },
-  ["@variable.member"] = { fg = "#939393", nocombine = true },
-  ["@property"] = { fg = "#939393", nocombine = true },
-  ["@module"] = { fg = "#939393", nocombine = true },
+  ["@variable.member"] = { fg = "#a2a2a2", nocombine = true },
+  ["@property"] = { fg = "#a2a2a2", nocombine = true },
+  ["@module"] = { fg = "#a2a2a2", nocombine = true },
   ["@module.builtin"] = { fg = "#868686", bold = true, nocombine = true },
   ["@constant"] = { fg = "#a77c52", bold = true, nocombine = true },
   -- Языки, встроенные в строки: символы диапазонов и подобное не считаются константами (прежний вид).
@@ -27,7 +27,7 @@ return {
   ["@constructor"] = { fg = "#3ba243", italic = true, nocombine = true },
   ["@attribute"] = { fg = "#6ca117" },
   ["@attribute.builtin"] = { fg = "#598413", bold = true },
-  ["@variable.parameter"] = { fg = "#939393", nocombine = true },
+  ["@variable.parameter"] = { fg = "#a2a2a2", nocombine = true },
   ["@variable.parameter.builtin"] = { fg = "#868686", bold = true, nocombine = true },
   ["@variable.builtin.dunder.invalid"] = { fg = "#b41b1b", strikethrough = true, nocombine = true },
   ["@function"] = { fg = "#3ba243", nocombine = true },

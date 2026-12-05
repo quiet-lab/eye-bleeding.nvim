@@ -43,7 +43,7 @@ unset_main  = { fg = "#000000", bg = "#a654cc", bold = true }
 unset_alt   = { fg = "#a654cc", bg = "#313131" }
 
 [status]
-overall   = { fg = "#939393", bg = "#0c0c0c" }
+overall   = { fg = "#a2a2a2", bg = "#0c0c0c" }
 sep_left  = { open = "", close = "" }
 sep_right = { open = "", close = "" }
 
@@ -61,8 +61,8 @@ perm_sep   = { fg = "#373737" }
 
 [pick]
 border   = { fg = "#00aaca" }
-active   = { fg = "#939393",  bg = "#003d5a" }
-inactive = { fg = "#939393" }
+active   = { fg = "#a2a2a2",  bg = "#003d5a" }
+inactive = { fg = "#a2a2a2" }
 
 # Input
 [input]
@@ -74,8 +74,8 @@ selected = { bg = "#003d5a" }
 # Completion
 [cmp]
 border   = { fg = "#00a7a2" }
-active   = { fg = "#939393", bg = "#363636" }
-inactive = { fg = "#939393" }
+active   = { fg = "#a2a2a2", bg = "#363636" }
+inactive = { fg = "#a2a2a2" }
 
 icon_file    = ""
 icon_folder  = ""
@@ -85,7 +85,7 @@ icon_command = ""
 [tasks]
 border  = { fg = "#00aaca" }
 title   = { fg = "#00aaca" }
-hovered = { fg = "#939393", bg = "#003d5a" }
+hovered = { fg = "#a2a2a2", bg = "#003d5a" }
 
 # Which
 [which]
@@ -128,7 +128,7 @@ on      = { fg = "#3ba243" }
 run     = { fg = "#ba5fe6" }
 desc    = { fg = "#00e1e1" }
 hovered = { bg = "#1c1c1c" }
-footer  = { fg = "#939393", bg = "#000000" }
+footer  = { fg = "#a2a2a2", bg = "#000000" }
 
 [filetype]
 
@@ -155,6 +155,6 @@ rules = [
 
 	# Fallback
 	{ name = "*/", fg = "#009de6" },
-	{ name = "*", fg = "#939393" }
+	{ name = "*", fg = "#a2a2a2" }
 ]
     

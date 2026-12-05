@@ -38,9 +38,9 @@ keyword = { modifiers = ["bold"] }
 label = { fg = "#009de6" }
 "markup.bold" = { fg = "#868686", modifiers = ["bold"] }
 "markup.heading" = { fg = "#0077af", modifiers = ["bold"] }
-"markup.heading.completion" = { bg = "#0c0c0c", fg = "#939393" }
+"markup.heading.completion" = { bg = "#0c0c0c", fg = "#a2a2a2" }
 "markup.heading.hover" = { bg = "#363636" }
-"markup.italic" = { fg = "#939393", modifiers = ["italic"] }
+"markup.italic" = { fg = "#a2a2a2", modifiers = ["italic"] }
 "markup.link" = { fg = "#00a7a2" }
 "markup.link.label" = { fg = "#00bfe4" }
 "markup.link.text" = { fg = "#00a7a2" }
@@ -51,7 +51,7 @@ label = { fg = "#009de6" }
 "markup.raw" = { fg = "#3ba243" }
 "markup.raw.inline" = { bg = "#373737", fg = "#009de6" }
 "markup.strikethrough" = { modifiers = ["crossed_out"] }
-namespace = { fg = "#939393" }
+namespace = { fg = "#a2a2a2" }
 operator = { fg = "#2ad3d3" }
 special = { fg = "#00bfe4" }
 string = { fg = "#3ba243" }
@@ -64,11 +64,11 @@ type = { fg = "#ccad15" }
 "type.enum.variant" = { fg = "#e67a00" }
 "ui.background" = { bg = "bg" }
 "ui.bufferline.active" = { bg = "bg_visual", fg = "fg" }
-"ui.cursor" = { bg = "#939393", fg = "#000000" }
+"ui.cursor" = { bg = "#a2a2a2", fg = "#000000" }
 "ui.cursor.match" = { fg = "#e67a00", modifiers = ["bold"] }
 "ui.linenr" = { fg = "#313131" }
 "ui.linenr.select" = { fg = "#e67a00", modifiers = ["bold"] }
-"ui.menu" = { bg = "#0c0c0c", fg = "#939393" }
+"ui.menu" = { bg = "#0c0c0c", fg = "#a2a2a2" }
 "ui.menu.scroll" = { bg = 1381653, fg = 4473924 }
 "ui.menu.selected" = { bg = "#363636" }
 "ui.popup" = { bg = "#0c0c0c", fg = "#00aaca" }
@@ -76,16 +76,16 @@ type = { fg = "#ccad15" }
 "ui.statusline" = { bg = "#0c0c0c", fg = "#959595" }
 "ui.statusline.inactive" = { bg = "#0c0c0c", fg = "#313131" }
 "ui.statusline.normal" = { bg = "blue", fg = "black" }
-"ui.text" = { bg = "#000000", fg = "#939393" }
+"ui.text" = { bg = "#000000", fg = "#a2a2a2" }
 "ui.text.focus" = { bg = "#003d5a" }
 "ui.text.inactive" = { fg = "#5c5c5c", modifiers = ["italic"] }
-"ui.text.info" = { bg = "#0c0c0c", fg = "#939393" }
+"ui.text.info" = { bg = "#0c0c0c", fg = "#a2a2a2" }
 "ui.virtual.inlay-hint" = { bg = "#001312", fg = "#00a7a2" }
 "ui.window" = { fg = "#313131", modifiers = ["bold"] }
 variable = 
 "variable.builtin" = { modifiers = ["bold"] }
-"variable.other.member" = { fg = "#939393" }
-"variable.parameter" = { fg = "#939393" }
+"variable.other.member" = { fg = "#a2a2a2" }
+"variable.parameter" = { fg = "#a2a2a2" }
 warning = { fg = "#ccad15" }
 
 [palette]
@@ -118,9 +118,9 @@ dark5 = "#585858"
 "diff.delete" = "#400404"
 "diff.text" = "#003d59"
 error = "#b41b1b"
-fg = "#939393"
+fg = "#a2a2a2"
 fg_dark = "#959595"
-fg_float = "#939393"
+fg_float = "#a2a2a2"
 fg_gutter = "#313131"
 fg_sidebar = "#959595"
 "git.add" = "#5ca073"
@@ -160,7 +160,7 @@ teal = "#00a7a2"
 "terminal.red" = "#b41b1b"
 "terminal.red_bright" = "#ff5555"
 "terminal.white" = "#959595"
-"terminal.white_bright" = "#939393"
+"terminal.white_bright" = "#a2a2a2"
 "terminal.yellow" = "#ccad15"
 "terminal.yellow_bright" = "#ffe49e"
 terminal_black = "#373737"

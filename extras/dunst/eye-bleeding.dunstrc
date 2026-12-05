@@ -3,13 +3,13 @@
 
 [urgency_low]
     background = "#0c0c0c"
-    foreground = "#939393"
-    frame_color = "#939393"
+    foreground = "#a2a2a2"
+    frame_color = "#a2a2a2"
 
 [urgency_normal]
     background = "#000000"
-    foreground = "#939393"
-    frame_color = "#939393"
+    foreground = "#a2a2a2"
+    frame_color = "#a2a2a2"
 
 [urgency_critical]
     background = "#1c1c1c"
