@@ -34,5 +34,5 @@ setw -g window-status-format "#[fg=#0c0c0c,bg=#0c0c0c,nobold,nounderscore,noital
 setw -g window-status-current-format "#[fg=#0c0c0c,bg=#444444,nobold,nounderscore,noitalics]#[fg=#00aeff,bg=#444444,bold] #I  #W #F #[fg=#444444,bg=#0c0c0c,nobold,nounderscore,noitalics]"
 
 # tmux-plugins/tmux-prefix-highlight support
-set -g @prefix_highlight_output_prefix "#[fg=#d9b500]#[bg=#0c0c0c]#[fg=#0c0c0c]#[bg=#d9b500]"
+set -g @prefix_highlight_output_prefix "#[fg=#d9c041]#[bg=#0c0c0c]#[fg=#0c0c0c]#[bg=#d9c041]"
 set -g @prefix_highlight_output_suffix ""

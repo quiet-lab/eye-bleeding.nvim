@@ -10,6 +10,6 @@ completion-menu-current-bg-color: "#1c1c1c"
 
 tool-error-color: "#ff0f0f"
 tool-output-color: "#00aeff"
-tool-warning-color: "#d9b500"
+tool-warning-color: "#d9c041"
 
 user-input-color: "#42b44a"

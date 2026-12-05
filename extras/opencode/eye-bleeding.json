@@ -49,7 +49,7 @@
     "orange": "#ff8800",
     "purple": "#a654cc",
     "rainbow_1": "#00aeff",
-    "rainbow_2": "#d9b500",
+    "rainbow_2": "#d9c041",
     "rainbow_3": "#42b44a",
     "rainbow_4": "#00bab4",
     "rainbow_5": "#cf69ff",
@@ -73,11 +73,11 @@
     "terminal_red_bright": "#ff5555",
     "terminal_white": "#959595",
     "terminal_white_bright": "#bababa",
-    "terminal_yellow": "#d9b500",
+    "terminal_yellow": "#d9c041",
     "terminal_yellow_bright": "#ffe49e",
     "todo": "#00aeff",
-    "warning": "#d9b500",
-    "yellow": "#d9b500"
+    "warning": "#d9c041",
+    "yellow": "#d9c041"
   },
   "theme": {
     "primary": {

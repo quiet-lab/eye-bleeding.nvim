@@ -54,7 +54,7 @@ progress_error  = { fg = "#ff0f0f", bg = "#1c1c1c" }
 
 # Permissions
 perm_type  = { fg = "#00aeff" }
-perm_read  = { fg = "#d9b500" }
+perm_read  = { fg = "#d9c041" }
 perm_write = { fg = "#ff2b2b" }
 perm_exec  = { fg = "#42b44a" }
 perm_sep   = { fg = "#4d4d4d" }
@@ -115,7 +115,7 @@ title   = { fg = "#00aaca" }
 # Notify
 [notify]
 title_info  = { fg = "#00bab4" }
-title_warn  = { fg = "#d9b500" }
+title_warn  = { fg = "#d9c041" }
 title_error = { fg = "#ff0f0f" }
 
 icon_error = ""
@@ -134,7 +134,7 @@ footer  = { fg = "#bababa", bg = "#000000" }
 
 rules = [
 	# Images
-	{ mime = "image/*", fg = "#d9b500" },
+	{ mime = "image/*", fg = "#d9c041" },
 
 	# Media
 	{ mime = "{audio,video}/*", fg = "#cf69ff" },

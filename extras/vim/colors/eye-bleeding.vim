@@ -2,7 +2,7 @@ hi clear
 let g:colors_name = "eye-bleeding"
   
 hi ALEErrorSign guibg=NONE guifg=#ff0f0f
-hi ALEWarningSign guibg=NONE guifg=#d9b500
+hi ALEWarningSign guibg=NONE guifg=#d9c041
 hi BlinkCmpDoc guibg=#0c0c0c guifg=#bababa
 hi BlinkCmpDocBorder guibg=#0c0c0c guifg=#00aaca
 hi BlinkCmpGhostText guibg=NONE guifg=#4d4d4d
@@ -39,13 +39,13 @@ hi DiagnosticInfo guibg=NONE guifg=#00bab4
 hi DiagnosticUnderlineError gui=undercurl guibg=NONE guisp=#ff0f0f
 hi DiagnosticUnderlineHint gui=undercurl guibg=NONE guisp=#00bab4
 hi DiagnosticUnderlineInfo gui=undercurl guibg=NONE guisp=#00bab4
-hi DiagnosticUnderlineWarn gui=undercurl guibg=NONE guisp=#d9b500
+hi DiagnosticUnderlineWarn gui=undercurl guibg=NONE guisp=#d9c041
 hi DiagnosticUnnecessary guibg=NONE guifg=#4d4d4d
 hi DiagnosticVirtualTextError guibg=#1a0202 guifg=#ff0f0f
 hi DiagnosticVirtualTextHint guibg=#001312 guifg=#00bab4
 hi DiagnosticVirtualTextInfo guibg=#001312 guifg=#00bab4
-hi DiagnosticVirtualTextWarn guibg=#1a1500 guifg=#d9b500
-hi DiagnosticWarn guibg=NONE guifg=#d9b500
+hi DiagnosticVirtualTextWarn guibg=#1a1500 guifg=#d9c041
+hi DiagnosticWarn guibg=NONE guifg=#d9c041
 hi DiffAdd guibg=#002826
 hi DiffChange guibg=#00090d
 hi DiffDelete guibg=#400404
@@ -76,7 +76,7 @@ hi GitGutterDelete guibg=NONE guifg=#e62727
 hi GitGutterDeleteLineNr guibg=NONE guifg=#e62727
 hi GlyphPalette1 guibg=NONE guifg=#ff0f0f
 hi GlyphPalette2 guibg=NONE guifg=#42b44a
-hi GlyphPalette3 guibg=NONE guifg=#d9b500
+hi GlyphPalette3 guibg=NONE guifg=#d9c041
 hi GlyphPalette4 guibg=NONE guifg=#00aeff
 hi GlyphPalette6 guibg=NONE guifg=#2fbab6
 hi GlyphPalette7 guibg=NONE guifg=#bababa
@@ -111,7 +111,7 @@ hi MiniDiffSignDelete guibg=NONE guifg=#e62727
 hi MiniFilesFile guibg=NONE guifg=#bababa
 hi MiniFilesTitleFocused gui=bold guibg=#0c0c0c guifg=#00aaca
 hi MiniHipatternsFixme gui=bold guibg=#ff0f0f guifg=#000000
-hi MiniHipatternsHack gui=bold guibg=#d9b500 guifg=#000000
+hi MiniHipatternsHack gui=bold guibg=#d9c041 guifg=#000000
 hi MiniHipatternsNote gui=bold guibg=#00bab4 guifg=#000000
 hi MiniHipatternsTodo gui=bold guibg=#00bab4 guifg=#000000
 hi MiniIconsAzure guibg=NONE guifg=#00bab4
@@ -122,7 +122,7 @@ hi MiniIconsGrey guibg=NONE guifg=#bababa
 hi MiniIconsOrange guibg=NONE guifg=#ff8800
 hi MiniIconsPurple guibg=NONE guifg=#a654cc
 hi MiniIconsRed guibg=NONE guifg=#ff2b2b
-hi MiniIconsYellow guibg=NONE guifg=#d9b500
+hi MiniIconsYellow guibg=NONE guifg=#d9c041
 hi MiniIndentscopePrefix gui=nocombine guibg=NONE
 hi MiniIndentscopeSymbol gui=nocombine guibg=NONE guifg=#00d4fd
 hi MiniJump guibg=#bf4373 guifg=#ffffff
@@ -132,19 +132,19 @@ hi MiniJump2dSpotUnique gui=bold,nocombine guibg=NONE guifg=#ff8800
 hi MiniPickBorderText guibg=#0c0c0c guifg=#00bab4
 hi MiniPickPrompt guibg=#0c0c0c guifg=#00bab4
 hi MiniStarterCurrent gui=nocombine guibg=NONE
-hi MiniStarterFooter gui=italic guibg=NONE guifg=#d9b500
+hi MiniStarterFooter gui=italic guibg=NONE guifg=#d9c041
 hi MiniStarterHeader guibg=NONE guifg=#00aeff
 hi MiniStarterInactive gui=italic guibg=NONE guifg=#666666
 hi MiniStarterItem guibg=#000000 guifg=#bababa
 hi MiniStarterItemBullet guibg=NONE guifg=#00aaca
-hi MiniStarterItemPrefix guibg=NONE guifg=#d9b500
+hi MiniStarterItemPrefix guibg=NONE guifg=#d9c041
 hi MiniStarterQuery guibg=NONE guifg=#00bab4
 hi MiniStarterSection guibg=NONE guifg=#00d4fd
 hi MiniStatuslineDevinfo guibg=#444444 guifg=#959595
 hi MiniStatuslineFileinfo guibg=#444444 guifg=#959595
 hi MiniStatuslineFilename guibg=#1c1c1c guifg=#959595
 hi MiniStatuslineInactive guibg=#0c0c0c guifg=#00aeff
-hi MiniStatuslineModeCommand gui=bold guibg=#d9b500 guifg=#000000
+hi MiniStatuslineModeCommand gui=bold guibg=#d9c041 guifg=#000000
 hi MiniStatuslineModeInsert gui=bold guibg=#42b44a guifg=#000000
 hi MiniStatuslineModeNormal gui=bold guibg=#00aeff guifg=#000000
 hi MiniStatuslineModeOther gui=bold guibg=#00bab4 guifg=#000000
@@ -154,9 +154,9 @@ hi MiniSurround guibg=#ff8800 guifg=#000000
 hi MiniTablineCurrent guibg=#444444 guifg=#bababa
 hi MiniTablineFill guibg=#000000
 hi MiniTablineHidden guibg=#0c0c0c guifg=#7a7a7a
-hi MiniTablineModifiedCurrent guibg=#444444 guifg=#d9b500
+hi MiniTablineModifiedCurrent guibg=#444444 guifg=#d9c041
 hi MiniTablineModifiedHidden guibg=#0c0c0c guifg=#b39500
-hi MiniTablineModifiedVisible guibg=#0c0c0c guifg=#d9b500
+hi MiniTablineModifiedVisible guibg=#0c0c0c guifg=#d9c041
 hi MiniTablineTabpagesection guibg=#444444 guifg=NONE
 hi MiniTablineVisible guibg=#0c0c0c guifg=#bababa
 hi MiniTestEmphasis gui=bold guibg=NONE
@@ -179,12 +179,12 @@ hi NeotestDir guibg=NONE guifg=#00aeff
 hi NeotestExpandMarker guibg=NONE guifg=#959595
 hi NeotestFailed guibg=NONE guifg=#ff2b2b
 hi NeotestFile guibg=NONE guifg=#00bab4
-hi NeotestFocused guibg=NONE guifg=#d9b500
+hi NeotestFocused guibg=NONE guifg=#d9c041
 hi NeotestIndent guibg=NONE guifg=#959595
 hi NeotestMarked guibg=NONE guifg=#00aeff
 hi NeotestNamespace guibg=NONE guifg=#009e99
 hi NeotestPassed guibg=NONE guifg=#42b44a
-hi NeotestRunning guibg=NONE guifg=#d9b500
+hi NeotestRunning guibg=NONE guifg=#d9c041
 hi NeotestSkipped guibg=NONE guifg=#00aeff
 hi NeotestTarget guibg=NONE guifg=#00aeff
 hi NeotestTest guibg=NONE guifg=#959595
@@ -213,7 +213,7 @@ hi SneakScope guibg=#003d5a
 hi Special guibg=NONE guifg=#00d4fd
 hi SpecialKey guibg=NONE guifg=#555555
 hi SpellBad gui=undercurl guibg=NONE guisp=#ff0f0f
-hi SpellCap gui=undercurl guibg=NONE guisp=#d9b500
+hi SpellCap gui=undercurl guibg=NONE guisp=#d9c041
 hi SpellLocal gui=undercurl guibg=NONE guisp=#00bab4
 hi SpellRare gui=undercurl guibg=NONE guisp=#00bab4
 hi Statement guibg=NONE guifg=#cf69ff
@@ -225,27 +225,27 @@ hi TabLine guibg=#0c0c0c guifg=#444444
 hi TabLineFill guibg=#000000
 hi TabLineSel guibg=#00aeff guifg=#000000
 hi Title gui=bold guibg=NONE guifg=#00aeff
-hi Todo guibg=#d9b500 guifg=#000000
-hi Type guibg=NONE guifg=#d9b500
+hi Todo guibg=#d9c041 guifg=#000000
+hi Type guibg=NONE guifg=#d9c041
 hi Underlined gui=underline guibg=NONE
 hi VertSplit guibg=NONE guifg=#444444
-hi VimwikiHR guibg=NONE guifg=#d9b500
+hi VimwikiHR guibg=NONE guifg=#d9c041
 hi VimwikiHeader1 gui=bold guibg=NONE guifg=#00aeff
-hi VimwikiHeader2 gui=bold guibg=NONE guifg=#d9b500
+hi VimwikiHeader2 gui=bold guibg=NONE guifg=#d9c041
 hi VimwikiHeader3 gui=bold guibg=NONE guifg=#42b44a
 hi VimwikiHeader4 gui=bold guibg=NONE guifg=#00bab4
 hi VimwikiHeader5 gui=bold guibg=NONE guifg=#cf69ff
 hi VimwikiHeader6 gui=bold guibg=NONE guifg=#a654cc
 hi VimwikiHeader7 gui=bold guibg=NONE guifg=#ff8800
 hi VimwikiHeader8 gui=bold guibg=NONE guifg=#ff2b2b
-hi VimwikiHeaderChar guibg=NONE guifg=#d9b500
+hi VimwikiHeaderChar guibg=NONE guifg=#d9c041
 hi VimwikiLink guibg=NONE guifg=#00aeff
 hi VimwikiList guibg=NONE guifg=#ff8800
 hi VimwikiMarkers guibg=NONE guifg=#00aeff
 hi VimwikiTag guibg=NONE guifg=#42b44a
 hi Visual guibg=#003d5a
 hi VisualNOS guibg=#003d5a
-hi WarningMsg guibg=NONE guifg=#d9b500
+hi WarningMsg guibg=NONE guifg=#d9c041
 hi Whitespace guibg=NONE guifg=#444444
 hi WildMenu guibg=#003d5a
 hi WinSeparator gui=bold guibg=NONE guifg=#444444
@@ -261,7 +261,7 @@ hi diffOldFile guibg=#400404 guifg=#00d4fd
 hi diffRemoved guibg=#400404 guifg=#e62727
 hi healthError guibg=NONE guifg=#ff0f0f
 hi healthSuccess guibg=NONE guifg=#2fbab6
-hi healthWarning guibg=NONE guifg=#d9b500
+hi healthWarning guibg=NONE guifg=#d9c041
 hi helpCommand guibg=#4d4d4d guifg=#00aeff
 hi helpExample guibg=NONE guifg=#666666
 hi htmlH1 gui=bold guibg=NONE guifg=#cf69ff

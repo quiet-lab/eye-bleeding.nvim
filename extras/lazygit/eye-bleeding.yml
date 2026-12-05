@@ -20,7 +20,7 @@ gui:
     markedBaseCommitFgColor:
       - "#00aeff"
     markedBaseCommitBgColor:
-      - "#d9b500"
+      - "#d9c041"
     unstagedChangesColor:
       - "#ff0f0f"
     defaultFgColor:
