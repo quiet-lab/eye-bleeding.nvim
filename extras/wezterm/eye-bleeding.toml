@@ -10,7 +10,7 @@ split = "#00aeff"
 compose_cursor = "#ff8800"
 scrollbar_thumb = "#1c1c1c"
 
-ansi = ["#000000", "#ff2b2b", "#42b44a", "#d9c041", "#00aeff", "#cf69ff", "#00fafa", "#959595"]
+ansi = ["#000000", "#ff2b2b", "#42b44a", "#ffd91a", "#00aeff", "#cf69ff", "#00fafa", "#959595"]
 brights = ["#4d4d4d", "#ff5555", "#00e82d", "#ffe49e", "#5fbaff", "#d481ff", "#a3ffff", "#bababa"]
 
 [colors.tab_bar]

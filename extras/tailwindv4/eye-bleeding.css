@@ -65,6 +65,6 @@
   --color-eye-bleeding-teal: oklch(from #00bab4 l c h);
   --color-eye-bleeding-todo: var(--color-eye-bleeding-blue);
   --color-eye-bleeding-warning: var(--color-eye-bleeding-yellow);
-  --color-eye-bleeding-yellow: oklch(from #d9c041 l c h);
+  --color-eye-bleeding-yellow: oklch(from #ffd91a l c h);
   --color-eye-bleeding-yellow-bright: oklch(from #ffe49e l c h);
 }

@@ -56,7 +56,7 @@
   "mdHeading2": {
     "bg": "#1a1500",
     "bold": true,
-    "fg": "#d9c041"
+    "fg": "#ffd91a"
   },
   "mdHeading3": {
     "bg": "#081509",
@@ -157,5 +157,5 @@
     "bg": "#0c0c0c",
     "fg": "#bababa"
   },
-  "warn": "#d9c041"
+  "warn": "#ffd91a"
 }
