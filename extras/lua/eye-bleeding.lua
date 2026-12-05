@@ -2390,8 +2390,7 @@ local highlights = {
     fg = "#ccad15"
   },
   Search = {
-    bg = "#04081b",
-    fg = "#a2a2a2"
+    bg = "#04081b"
   },
   SidekickDiffAdd = "DiffAdd",
   SidekickDiffContext = "DiffChange",
