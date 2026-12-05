@@ -205,7 +205,7 @@ hi PmenuThumb guibg=#313131
 hi PreProc guibg=NONE guifg=#00e1e1
 hi Question guibg=NONE guifg=#009de6
 hi QuickFixLine gui=bold guibg=#003d5a
-hi Search guibg=#007ab3 guifg=#a2a2a2
+hi Search guibg=#04020d guifg=#a2a2a2
 hi SignColumn guibg=#000000 guifg=#313131
 hi SignColumnSB guibg=#0c0c0c guifg=#313131
 hi Sneak guibg=#ba5fe6 guifg=#1c1c1c
@@ -271,7 +271,7 @@ hi illuminatedWord guibg=#040608
 hi lCursor guibg=#a2a2a2 guifg=#000000
 hi qfFileName guibg=NONE guifg=#009de6
 hi qfLineNr guibg=NONE guifg=#585858
-hi! link CurSearch IncSearch
+hi CurSearch guibg=#020d0a
 hi! link Delimiter Special
 hi! link Float Number
 hi! link FzfLuaCursor IncSearch

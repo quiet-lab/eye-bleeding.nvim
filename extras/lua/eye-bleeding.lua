@@ -1023,7 +1023,9 @@ local highlights = {
   CopilotSuggestion = {
     fg = "#373737"
   },
-  CurSearch = "IncSearch",
+  CurSearch = {
+    bg = "#020d0a"
+  },
   Cursor = {
     bg = "#a2a2a2",
     fg = "#000000"
@@ -2388,7 +2390,7 @@ local highlights = {
     fg = "#ccad15"
   },
   Search = {
-    bg = "#007ab3",
+    bg = "#04020d",
     fg = "#a2a2a2"
   },
   SidekickDiffAdd = "DiffAdd",
