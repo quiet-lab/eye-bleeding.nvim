@@ -1375,7 +1375,7 @@ local highlights = {
     bg = "#040608"
   },
   IncSearch = {
-    bg = "#e67a00",
+    bg = "#a77c52",
     fg = "#000000"
   },
   IndentBlanklineChar = {

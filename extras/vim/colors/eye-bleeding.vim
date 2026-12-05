@@ -85,7 +85,7 @@ hi Identifier guibg=NONE guifg=#ba5fe6
 hi IlluminatedWordRead guibg=#040608
 hi IlluminatedWordText guibg=#040608
 hi IlluminatedWordWrite guibg=#040608
-hi IncSearch guibg=#e67a00 guifg=#000000
+hi IncSearch guibg=#a77c52 guifg=#000000
 hi Italic gui=italic guibg=NONE guifg=#a2a2a2
 hi Keyword guibg=NONE guifg=#00e1e1
 hi LineNr guibg=NONE guifg=#313131
