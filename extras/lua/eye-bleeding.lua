@@ -42,7 +42,7 @@ local colors = {
     delete = "#e62727",
     ignore = "#555555"
   },
-  green = "#4ed457",
+  green = "#42b44a",
   green1 = "#2fbab6",
   green2 = "#009e99",
   hint = "#00bab4",
@@ -52,7 +52,7 @@ local colors = {
   none = "NONE",
   orange = "#ff8800",
   purple = "#a654cc",
-  rainbow = { "#00aeff", "#d9b500", "#4ed457", "#00bab4", "#cf69ff", "#a654cc", "#ff8800", "#ff2b2b" },
+  rainbow = { "#00aeff", "#d9b500", "#42b44a", "#00bab4", "#cf69ff", "#a654cc", "#ff8800", "#ff2b2b" },
   red = "#ff2b2b",
   red1 = "#ff0f0f",
   teal = "#00bab4",
@@ -63,7 +63,7 @@ local colors = {
     blue_bright = "#5fbaff",
     cyan = "#00fafa",
     cyan_bright = "#a3ffff",
-    green = "#4ed457",
+    green = "#42b44a",
     green_bright = "#00e82d",
     magenta = "#cf69ff",
     magenta_bright = "#d481ff",
@@ -132,7 +132,7 @@ local highlights = {
   },
   ["@constant.builtin"] = {
     bold = true,
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   ["@constant.builtin.luadoc"] = "@comment",
   ["@constant.comment"] = "@comment",
@@ -152,26 +152,26 @@ local highlights = {
   ["@diff.minus"] = "DiffDelete",
   ["@diff.plus"] = "DiffAdd",
   ["@function"] = {
-    fg = "#4ed457",
+    fg = "#42b44a",
     nocombine = true
   },
   ["@function.builtin"] = {
     bold = true,
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   ["@function.builtin.dunder"] = {
     bold = true,
-    fg = "#4ed457",
+    fg = "#42b44a",
     nocombine = true
   },
   ["@function.builtin.dunder.call"] = {
     bold = true,
-    fg = "#4ed457",
+    fg = "#42b44a",
     italic = true,
     nocombine = true
   },
   ["@function.call"] = {
-    fg = "#4ed457",
+    fg = "#42b44a",
     italic = true,
     nocombine = true
   },
@@ -187,11 +187,11 @@ local highlights = {
   },
   ["@function.macro.luadoc"] = "@comment",
   ["@function.method"] = {
-    fg = "#4ed457",
+    fg = "#42b44a",
     nocombine = true
   },
   ["@function.method.call"] = {
-    fg = "#4ed457",
+    fg = "#42b44a",
     italic = true,
     nocombine = true
   },
@@ -225,7 +225,7 @@ local highlights = {
   },
   ["@keyword.function"] = {
     bold = true,
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   ["@keyword.function.luadoc"] = "@comment",
   ["@keyword.import"] = {
@@ -337,7 +337,7 @@ local highlights = {
   ["@markup.heading.3.markdown"] = {
     bg = "#081509",
     bold = true,
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   ["@markup.heading.4.markdown"] = {
     bg = "#001312",
@@ -907,7 +907,7 @@ local highlights = {
     fg = "#d9b500"
   },
   Character = {
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   CmpDocumentation = {
     bg = "#0c0c0c",
@@ -1265,7 +1265,7 @@ local highlights = {
     fg = "#ff0f0f"
   },
   GlyphPalette2 = {
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   GlyphPalette3 = {
     fg = "#d9b500"
@@ -1501,7 +1501,7 @@ local highlights = {
     fg = "#00d4fd"
   },
   LspSagaDefPreviewBorder = {
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   LspSagaFinderSelection = {
     fg = "#003d5a"
@@ -1510,7 +1510,7 @@ local highlights = {
     fg = "#00aeff"
   },
   LspSagaRenameBorder = {
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   LspSagaSignatureHelpBorder = {
     fg = "#ff2b2b"
@@ -1617,7 +1617,7 @@ local highlights = {
     fg = "#00bab4"
   },
   MiniIconsGreen = {
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   MiniIconsGrey = {
     fg = "#bababa"
@@ -1740,7 +1740,7 @@ local highlights = {
     fg = "#000000"
   },
   MiniStatuslineModeInsert = {
-    bg = "#4ed457",
+    bg = "#42b44a",
     bold = true,
     fg = "#000000"
   },
@@ -1808,7 +1808,7 @@ local highlights = {
   },
   MiniTestPass = {
     bold = true,
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   MiniTrailspace = {
     bg = "#ff2b2b"
@@ -1963,7 +1963,7 @@ local highlights = {
     fg = "#009e99"
   },
   NeotestPassed = {
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   NeotestRunning = {
     fg = "#d9b500"
@@ -2243,7 +2243,7 @@ local highlights = {
     fg = "#00fafa"
   },
   RainbowDelimiterGreen = {
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   RainbowDelimiterOrange = {
     fg = "#ff8800"
@@ -2292,7 +2292,7 @@ local highlights = {
   },
   RenderMarkdownH3Fg = {
     bold = true,
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   RenderMarkdownH4Bg = {
     bg = "#001312"
@@ -2459,7 +2459,7 @@ local highlights = {
     nocombine = true
   },
   SnacksIndent3 = {
-    fg = "#4ed457",
+    fg = "#42b44a",
     nocombine = true
   },
   SnacksIndent4 = {
@@ -2651,7 +2651,7 @@ local highlights = {
     fg = "#444444"
   },
   String = {
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   Substitute = {
     bg = "#ff2b2b",
@@ -2741,7 +2741,7 @@ local highlights = {
   VimwikiHeader3 = {
     bg = "NONE",
     bold = true,
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   VimwikiHeader4 = {
     bg = "NONE",
@@ -2786,7 +2786,7 @@ local highlights = {
   },
   VimwikiTag = {
     bg = "NONE",
-    fg = "#4ed457"
+    fg = "#42b44a"
   },
   Visual = {
     bg = "#003d5a"

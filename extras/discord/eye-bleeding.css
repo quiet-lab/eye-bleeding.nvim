@@ -30,7 +30,7 @@
   --background-modifier-selected: #55555532;
   --background-modifier-accent: #55555542;
   --background-modifier-active: #5555552B;
-  --info-positive-background: #4ed45726;
+  --info-positive-background: #42b44a26;
   --info-positive-foreground: #00bab4;
   --info-positive-text: #bababa;
   --brand-500: #007ab3;
@@ -107,12 +107,12 @@
   --button-outline-positive-text: #bababa;
   --button-outline-positive-border: #00bab4;
   --button-outline-positive-background: transparent;
-  --button-outline-positive-background-hover: #4ed457;
+  --button-outline-positive-background-hover: #42b44a;
   --button-outline-positive-text-hover: #000000;
-  --button-outline-positive-border-hover: #4ed457;
+  --button-outline-positive-border-hover: #42b44a;
   --button-outline-positive-background-active: #2fbab6;
   --button-outline-positive-text-active: #000000;
-  --button-outline-positive-border-active: #4ed457;
+  --button-outline-positive-border-active: #42b44a;
   --button-outline-brand-text: #bababa;
   --button-outline-brand-border: #00aeff;
   --button-outline-brand-background: transparent;
@@ -209,7 +209,7 @@ rect[mask="url(#svg-mask-status-offline)"] {
   --color-1: #ff2b2b;
   --color-2: #ff8800;
   --color-3: #d9b500;
-  --color-4: #4ed457;
+  --color-4: #42b44a;
   --color-5: #2fbab6;
   --color-6: #79d0d0;
   --color-7: #00bab4;

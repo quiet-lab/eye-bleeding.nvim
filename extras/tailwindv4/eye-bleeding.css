@@ -40,7 +40,7 @@
   --color-eye-bleeding-git-change: oklch(from #3d7bbd l c h);
   --color-eye-bleeding-git-delete: oklch(from #e62727 l c h);
   --color-eye-bleeding-git-ignore: var(--color-eye-bleeding-dark3);
-  --color-eye-bleeding-green: oklch(from #4ed457 l c h);
+  --color-eye-bleeding-green: oklch(from #42b44a l c h);
   --color-eye-bleeding-green-bright: oklch(from #00e82d l c h);
   --color-eye-bleeding-green1: oklch(from #2fbab6 l c h);
   --color-eye-bleeding-green2: oklch(from #009e99 l c h);

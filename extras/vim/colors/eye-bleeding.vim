@@ -19,7 +19,7 @@ hi BlinkCmpMenuBorder guibg=#0c0c0c guifg=#00aaca
 hi BlinkCmpSignatureHelp guibg=#0c0c0c guifg=#bababa
 hi BlinkCmpSignatureHelpBorder guibg=#0c0c0c guifg=#00aaca
 hi Bold gui=bold guibg=NONE guifg=#bababa
-hi Character guibg=NONE guifg=#4ed457
+hi Character guibg=NONE guifg=#42b44a
 hi ColorColumn guibg=#1c1c1c
 hi Comment gui=italic guibg=NONE guifg=#666666
 hi ComplHint guibg=NONE guifg=#4d4d4d
@@ -75,7 +75,7 @@ hi GitGutterChangeLineNr guibg=NONE guifg=#3d7bbd
 hi GitGutterDelete guibg=NONE guifg=#e62727
 hi GitGutterDeleteLineNr guibg=NONE guifg=#e62727
 hi GlyphPalette1 guibg=NONE guifg=#ff0f0f
-hi GlyphPalette2 guibg=NONE guifg=#4ed457
+hi GlyphPalette2 guibg=NONE guifg=#42b44a
 hi GlyphPalette3 guibg=NONE guifg=#d9b500
 hi GlyphPalette4 guibg=NONE guifg=#00aeff
 hi GlyphPalette6 guibg=NONE guifg=#2fbab6
@@ -117,7 +117,7 @@ hi MiniHipatternsTodo gui=bold guibg=#00bab4 guifg=#000000
 hi MiniIconsAzure guibg=NONE guifg=#00bab4
 hi MiniIconsBlue guibg=NONE guifg=#00aeff
 hi MiniIconsCyan guibg=NONE guifg=#00bab4
-hi MiniIconsGreen guibg=NONE guifg=#4ed457
+hi MiniIconsGreen guibg=NONE guifg=#42b44a
 hi MiniIconsGrey guibg=NONE guifg=#bababa
 hi MiniIconsOrange guibg=NONE guifg=#ff8800
 hi MiniIconsPurple guibg=NONE guifg=#a654cc
@@ -145,7 +145,7 @@ hi MiniStatuslineFileinfo guibg=#444444 guifg=#959595
 hi MiniStatuslineFilename guibg=#1c1c1c guifg=#959595
 hi MiniStatuslineInactive guibg=#0c0c0c guifg=#00aeff
 hi MiniStatuslineModeCommand gui=bold guibg=#d9b500 guifg=#000000
-hi MiniStatuslineModeInsert gui=bold guibg=#4ed457 guifg=#000000
+hi MiniStatuslineModeInsert gui=bold guibg=#42b44a guifg=#000000
 hi MiniStatuslineModeNormal gui=bold guibg=#00aeff guifg=#000000
 hi MiniStatuslineModeOther gui=bold guibg=#00bab4 guifg=#000000
 hi MiniStatuslineModeReplace gui=bold guibg=#ff2b2b guifg=#000000
@@ -161,7 +161,7 @@ hi MiniTablineTabpagesection guibg=#444444 guifg=NONE
 hi MiniTablineVisible guibg=#0c0c0c guifg=#bababa
 hi MiniTestEmphasis gui=bold guibg=NONE
 hi MiniTestFail gui=bold guibg=NONE guifg=#ff2b2b
-hi MiniTestPass gui=bold guibg=NONE guifg=#4ed457
+hi MiniTestPass gui=bold guibg=NONE guifg=#42b44a
 hi MiniTrailspace guibg=#ff2b2b
 hi ModeMsg gui=bold guibg=NONE guifg=#959595
 hi MoreMsg guibg=NONE guifg=#00aeff
@@ -183,7 +183,7 @@ hi NeotestFocused guibg=NONE guifg=#d9b500
 hi NeotestIndent guibg=NONE guifg=#959595
 hi NeotestMarked guibg=NONE guifg=#00aeff
 hi NeotestNamespace guibg=NONE guifg=#009e99
-hi NeotestPassed guibg=NONE guifg=#4ed457
+hi NeotestPassed guibg=NONE guifg=#42b44a
 hi NeotestRunning guibg=NONE guifg=#d9b500
 hi NeotestSkipped guibg=NONE guifg=#00aeff
 hi NeotestTarget guibg=NONE guifg=#00aeff
@@ -219,7 +219,7 @@ hi SpellRare gui=undercurl guibg=NONE guisp=#00bab4
 hi Statement guibg=NONE guifg=#cf69ff
 hi StatusLine guibg=#0c0c0c guifg=#959595
 hi StatusLineNC guibg=#0c0c0c guifg=#444444
-hi String guibg=NONE guifg=#4ed457
+hi String guibg=NONE guifg=#42b44a
 hi Substitute guibg=#ff2b2b guifg=#000000
 hi TabLine guibg=#0c0c0c guifg=#444444
 hi TabLineFill guibg=#000000
@@ -232,7 +232,7 @@ hi VertSplit guibg=NONE guifg=#444444
 hi VimwikiHR guibg=NONE guifg=#d9b500
 hi VimwikiHeader1 gui=bold guibg=NONE guifg=#00aeff
 hi VimwikiHeader2 gui=bold guibg=NONE guifg=#d9b500
-hi VimwikiHeader3 gui=bold guibg=NONE guifg=#4ed457
+hi VimwikiHeader3 gui=bold guibg=NONE guifg=#42b44a
 hi VimwikiHeader4 gui=bold guibg=NONE guifg=#00bab4
 hi VimwikiHeader5 gui=bold guibg=NONE guifg=#cf69ff
 hi VimwikiHeader6 gui=bold guibg=NONE guifg=#a654cc
@@ -242,7 +242,7 @@ hi VimwikiHeaderChar guibg=NONE guifg=#d9b500
 hi VimwikiLink guibg=NONE guifg=#00aeff
 hi VimwikiList guibg=NONE guifg=#ff8800
 hi VimwikiMarkers guibg=NONE guifg=#00aeff
-hi VimwikiTag guibg=NONE guifg=#4ed457
+hi VimwikiTag guibg=NONE guifg=#42b44a
 hi Visual guibg=#003d5a
 hi VisualNOS guibg=#003d5a
 hi WarningMsg guibg=NONE guifg=#d9b500

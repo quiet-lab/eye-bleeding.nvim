@@ -24,7 +24,7 @@ set inputbar-fg "#bababa"
 set statusbar-bg "#000000"
 set statusbar-fg "#bababa"
 set highlight-color "#d9b500"
-set highlight-active-color "#4ed457"
+set highlight-active-color "#42b44a"
 set default-bg "#000000"
 set default-fg "#bababa"
 set render-loading true

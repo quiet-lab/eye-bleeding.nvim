@@ -2,9 +2,9 @@ attribute = { fg = "#acff26" }
 comment = { fg = "#666666", modifiers = ["italic"] }
 "comment.block.documentation" = { fg = "#699852", modifiers = ["italic"] }
 constant = { fg = "#ff8800" }
-"constant.builtin" = { fg = "#4ed457", modifiers = ["bold"] }
+"constant.builtin" = { fg = "#42b44a", modifiers = ["bold"] }
 "constant.builtin.boolean" = { fg = "#ff8800" }
-"constant.character" = { fg = "#4ed457" }
+"constant.character" = { fg = "#42b44a" }
 "constant.character.escape" = { fg = "#cf69ff" }
 "constant.numeric" = { fg = "#ff8800", modifiers = ["italic"] }
 "constant.numeric.float" = { fg = "#ff8800", modifiers = ["italic"] }
@@ -20,9 +20,9 @@ constructor = { fg = "#d9b500" }
 "diff.plus" = { bg = "#002826", fg = "#66b280" }
 error = { fg = "#ff0f0f" }
 function = { fg = "#00aeff" }
-"function.builtin" = { fg = "#4ed457", modifiers = ["bold"] }
+"function.builtin" = { fg = "#42b44a", modifiers = ["bold"] }
 "function.macro" = { fg = "#ff0303" }
-"function.method" = { fg = "#4ed457" }
+"function.method" = { fg = "#42b44a" }
 "function.special" = { fg = "#00fafa" }
 hint = { fg = "#00bab4" }
 info = { fg = "#00bab4" }
@@ -33,7 +33,7 @@ keyword = { modifiers = ["bold"] }
 "keyword.control.repeat" = { fg = "#cf69ff" }
 "keyword.control.return" = { fg = "#ff29c6", modifiers = ["bold"] }
 "keyword.directive" = { fg = "#00fafa" }
-"keyword.function" = { fg = "#4ed457", modifiers = ["bold"] }
+"keyword.function" = { fg = "#42b44a", modifiers = ["bold"] }
 "keyword.operator" = { fg = "#cf69ff" }
 label = { fg = "#00aeff" }
 "markup.bold" = { fg = "#bababa", modifiers = ["bold"] }
@@ -48,13 +48,13 @@ label = { fg = "#00aeff" }
 "markup.list" = { fg = "#2feaea" }
 "markup.normal.completion" = { fg = "#666666" }
 "markup.normal.hover" = { fg = "#959595" }
-"markup.raw" = { fg = "#4ed457" }
+"markup.raw" = { fg = "#42b44a" }
 "markup.raw.inline" = { bg = "#4d4d4d", fg = "#00aeff" }
 "markup.strikethrough" = { modifiers = ["crossed_out"] }
 namespace = { fg = "#bababa" }
 operator = { fg = "#2feaea" }
 special = { fg = "#00d4fd" }
-string = { fg = "#4ed457" }
+string = { fg = "#42b44a" }
 "string.regexp" = { fg = "#ff5999" }
 "string.special" = { fg = "#00d4fd" }
 tag = { fg = "#cf69ff" }
@@ -127,7 +127,7 @@ fg_sidebar = "#959595"
 "git.change" = "#3d7bbd"
 "git.delete" = "#e62727"
 "git.ignore" = "#555555"
-green = "#4ed457"
+green = "#42b44a"
 green1 = "#2fbab6"
 green2 = "#009e99"
 hint = "#00bab4"
@@ -138,7 +138,7 @@ orange = "#ff8800"
 purple = "#a654cc"
 rainbow = "#00aeff"
 "rainbow.2" = "#d9b500"
-"rainbow.3" = "#4ed457"
+"rainbow.3" = "#42b44a"
 "rainbow.4" = "#00bab4"
 "rainbow.5" = "#cf69ff"
 "rainbow.6" = "#a654cc"
@@ -153,7 +153,7 @@ teal = "#00bab4"
 "terminal.blue_bright" = "#5fbaff"
 "terminal.cyan" = "#00fafa"
 "terminal.cyan_bright" = "#a3ffff"
-"terminal.green" = "#4ed457"
+"terminal.green" = "#42b44a"
 "terminal.green_bright" = "#00e82d"
 "terminal.magenta" = "#cf69ff"
 "terminal.magenta_bright" = "#d481ff"

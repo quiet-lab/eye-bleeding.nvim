@@ -14,13 +14,13 @@ style:
     fgColor: '#00aeff'
     fgWarning: '#d9b500'
     fgPending: '#555555'
-    fgCompleted: '#4ed457'
+    fgCompleted: '#42b44a'
     fgError: '#ff0f0f'
     headerFgColor: '#bababa'
   help:
     fgColor: '#00d4fd'
     keyColor: '#bababa'
-    hlColor: '#4ed457'
+    hlColor: '#42b44a'
     categoryFgColor: '#2feaea'
   dialog:
     fgColor: '#00d4fd'

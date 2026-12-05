@@ -13,7 +13,7 @@ fish_color_param a654cc
 fish_color_comment 666666
 fish_color_selection --background=003d5a
 fish_color_search_match --background=003d5a
-fish_color_operator 4ed457
+fish_color_operator 42b44a
 fish_color_escape cf69ff
 fish_color_autosuggestion 666666
 

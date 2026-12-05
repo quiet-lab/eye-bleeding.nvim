@@ -31,7 +31,7 @@ module.exports =  {
     {
       types: ["string", "char", "tag", "selector"],
       style: {
-        color: "#4ed457",
+        color: "#42b44a",
       },
     },
     {

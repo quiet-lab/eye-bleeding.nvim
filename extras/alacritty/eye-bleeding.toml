@@ -12,7 +12,7 @@ foreground = '#bababa'
 [colors.normal]
 black = '#000000'
 red = '#ff2b2b'
-green = '#4ed457'
+green = '#42b44a'
 yellow = '#d9b500'
 blue = '#00aeff'
 magenta = '#cf69ff'

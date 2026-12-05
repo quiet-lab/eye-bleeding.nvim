@@ -13,13 +13,13 @@ find_keyword  = { fg = "#0c0c0c", bg = "#ff8800", bold = true }
 find_position = { fg = "#00bab4", bg = "#001312", bold = true }
 
 # Marker
-marker_copied   = { fg = "#4ed457", bg = "#4ed457" }
+marker_copied   = { fg = "#42b44a", bg = "#42b44a" }
 marker_cut      = { fg = "#ff2b2b", bg = "#ff2b2b" }
 marker_marked   = { fg = "#cf69ff", bg = "#cf69ff" }
 marker_selected = { fg = "#00aeff", bg = "#00aeff" }
 
 # Count
-count_copied   = { fg = "#0c0c0c", bg = "#4ed457" }
+count_copied   = { fg = "#0c0c0c", bg = "#42b44a" }
 count_cut      = { fg = "#0c0c0c", bg = "#ff2b2b" }
 count_selected = { fg = "#0c0c0c", bg = "#00aeff" }
 
@@ -56,7 +56,7 @@ progress_error  = { fg = "#ff0f0f", bg = "#1c1c1c" }
 perm_type  = { fg = "#00aeff" }
 perm_read  = { fg = "#d9b500" }
 perm_write = { fg = "#ff2b2b" }
-perm_exec  = { fg = "#4ed457" }
+perm_exec  = { fg = "#42b44a" }
 perm_sep   = { fg = "#4d4d4d" }
 
 [pick]
@@ -124,7 +124,7 @@ icon_info = ""
 
 # Help
 [help]
-on      = { fg = "#4ed457" }
+on      = { fg = "#42b44a" }
 run     = { fg = "#cf69ff" }
 desc    = { fg = "#00fafa" }
 hovered = { bg = "#1c1c1c" }
@@ -151,7 +151,7 @@ rules = [
 
 	# Special files
 	{ name = "*", is = "orphan", bg = "#ff2b2b" },
-	{ name = "*", is = "exec"  , fg = "#4ed457" },
+	{ name = "*", is = "exec"  , fg = "#42b44a" },
 
 	# Fallback
 	{ name = "*/", fg = "#00aeff" },

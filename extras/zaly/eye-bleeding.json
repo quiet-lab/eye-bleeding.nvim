@@ -61,7 +61,7 @@
   "mdHeading3": {
     "bg": "#081509",
     "bold": true,
-    "fg": "#4ed457"
+    "fg": "#42b44a"
   },
   "mdHeading4": {
     "bg": "#001312",
@@ -147,7 +147,7 @@
     "fg": "#00d4fd"
   },
   "syntaxString": {
-    "fg": "#4ed457"
+    "fg": "#42b44a"
   },
   "title": {
     "bold": true,

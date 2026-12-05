@@ -5,7 +5,7 @@ set -l comment 666666
 set -l red ff2b2b
 set -l orange ff8800
 set -l yellow d9b500
-set -l green 4ed457
+set -l green 42b44a
 set -l purple a654cc
 set -l cyan 00fafa
 set -l pink cf69ff
