@@ -25,9 +25,9 @@ function M.get(c, opts)
     ["@constant.macro"]             = "Define",
     ["@constructor"]                = { fg = c.magenta }, -- For constructor calls and definitions: `= { }` in Lua, and Java constructors.
     -- queries/python/highlights.scm: special methods and attributes
-    ["@function.builtin.dunder"]    = { fg = "#358f3b", bold = true, nocombine = true }, -- declaration
-    ["@function.builtin.dunder.call"] = { fg = "#358f3b", bold = true, italic = true, nocombine = true }, -- call
-    ["@variable.builtin.dunder"]    = { fg = "#868686", bold = true, nocombine = true }, -- other uses, special attributes
+    ["@function.builtin.dunder"]    = { fg = "#2a722f", bold = true, nocombine = true }, -- declaration
+    ["@function.builtin.dunder.call"] = { fg = "#2a722f", bold = true, italic = true, nocombine = true }, -- call
+    ["@variable.builtin.dunder"]    = { fg = "#6b6b6b", bold = true, nocombine = true }, -- other uses, special attributes
     ["@constructor.lua"]            = { fg = c.magenta }, -- braces of tables, not class calls
     ["@constructor.tsx"]            = { fg = c.blue1 },
     ["@diff.delta"]                 = "DiffChange",
@@ -84,7 +84,7 @@ function M.get(c, opts)
     ["@punctuation.bracket"]        = { fg = c.fg_dark }, -- For brackets and parens.
     ["@punctuation.delimiter"]      = { fg = c.blue5 }, -- For delimiters ie: `.`
     ["@punctuation.special"]        = { fg = c.blue5 }, -- For special symbols (e.g. `{}` in string interpolation)
-    ["@punctuation.special.interpolation"] = { fg = "#868686", bold = true, nocombine = true }, -- `{}` of Python f-string interpolations: plain code look (see queries/python/highlights.scm)
+    ["@punctuation.special.interpolation"] = { fg = "#6b6b6b", bold = true, nocombine = true }, -- `{}` of Python f-string interpolations: plain code look (see queries/python/highlights.scm)
     ["@punctuation.special.markdown"] = { fg = c.orange }, -- For special symbols (e.g. `{}` in string interpolation)
     ["@string"]                     = "String",
     ["@string.documentation"]       = { fg = c.yellow },
@@ -156,7 +156,7 @@ function M.get(c, opts)
 
   for i, color in ipairs(c.rainbow) do
     -- bold level-2 heading keeps the former (darker) yellow
-    local hc = i == 2 and "#a68c11" or i == 1 and "#0077af" or color
+    local hc = i == 2 and "#85700e" or i == 1 and "#005f8c" or color
     ret["@markup.heading." .. i .. ".markdown"] = { fg = hc, bold = true, bg = Util.blend_bg(hc, 0.1) }
   end
   return ret

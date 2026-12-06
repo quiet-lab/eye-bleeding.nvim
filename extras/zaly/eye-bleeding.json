@@ -1,10 +1,10 @@
 {
-  "accent": "#e67a00",
+  "accent": "#b86200",
   "bg": "#000000",
-  "border": "#00aaca",
+  "border": "#0088a2",
   "borderTitle": {
     "bold": true,
-    "fg": "#00aaca"
+    "fg": "#0088a2"
   },
   "code": {
     "bg": "#0c0c0c-1"
@@ -14,148 +14,148 @@
     "italic": true
   },
   "delim": {
-    "fg": "#2ad3d3"
+    "fg": "#22a9a9"
   },
   "diffAdd": {
-    "bg": "#002826"
+    "bg": "#00201e"
   },
   "diffContext": {
-    "bg": "#00090d"
+    "bg": "#00070a"
   },
   "diffDel": {
-    "bg": "#400404"
+    "bg": "#330303"
   },
-  "divider": "#00aaca",
-  "error": "#b41b1b",
-  "fg": "#a2a2a2",
-  "gutter": "#313131",
+  "divider": "#0088a2",
+  "error": "#901616",
+  "fg": "#828282",
+  "gutter": "#272727",
   "highlight": {
     "bg": "#1c1c1c",
-    "fg": "#a2a2a2"
+    "fg": "#828282"
   },
   "id": "eye-bleeding",
-  "info": "#00a7a2",
+  "info": "#008682",
   "mdCode": {
-    "bg": "#373737",
-    "fg": "#009de6"
+    "bg": "#2c2c2c",
+    "fg": "#007eb8"
   },
   "mdCodeBlock": {
     "bg": "#0c0c0c-1",
-    "fg": "#a2a2a2"
+    "fg": "#828282"
   },
   "mdHeading": {
-    "bg": "#00111a",
+    "bg": "#000e15",
     "bold": true,
-    "fg": "#0077af"
+    "fg": "#005f8c"
   },
   "mdHeading1": {
-    "bg": "#00111a",
+    "bg": "#000e15",
     "bold": true,
-    "fg": "#0077af"
+    "fg": "#005f8c"
   },
   "mdHeading2": {
-    "bg": "#1a1500",
+    "bg": "#151100",
     "bold": true,
-    "fg": "#a68c11"
+    "fg": "#85700e"
   },
   "mdHeading3": {
-    "bg": "#081509",
+    "bg": "#061107",
     "bold": true,
-    "fg": "#3ba243"
+    "fg": "#2f8236"
   },
   "mdHeading4": {
-    "bg": "#001312",
+    "bg": "#000f0e",
     "bold": true,
-    "fg": "#00a7a2"
+    "fg": "#008682"
   },
   "mdHeading5": {
-    "bg": "#150b1a",
+    "bg": "#110915",
     "bold": true,
-    "fg": "#ba5fe6"
+    "fg": "#954cb8"
   },
   "mdHeading6": {
-    "bg": "#110814",
+    "bg": "#0e0610",
     "bold": true,
-    "fg": "#a654cc"
+    "fg": "#8543a3"
   },
   "mdHr": {
     "bold": true,
-    "fg": "#e67a00"
+    "fg": "#b86200"
   },
   "mdLink": {
-    "fg": "#00a7a2",
+    "fg": "#008682",
     "underline": true
   },
   "mdListBullet": {
-    "fg": "#e67a00"
+    "fg": "#b86200"
   },
   "mdListChecked": {
-    "fg": "#2fbab6"
+    "fg": "#269592"
   },
   "mdListUnchecked": {
-    "fg": "#009de6"
+    "fg": "#007eb8"
   },
   "mdQuote": {
     "fg": "#5c5c5c",
     "italic": false
   },
-  "mdTable": "#e67a00",
+  "mdTable": "#b86200",
   "mdTag": {
-    "fg": "#b41b1b"
+    "fg": "#901616"
   },
   "mdTagDelimiter": {
-    "fg": "#00bfe4"
+    "fg": "#0099b6"
   },
-  "muted": "#3e3e3e",
+  "muted": "#323232",
   "name": "Eye Bleeding",
   "overlay": {
     "bg": "#0c0c0c",
-    "fg": "#a2a2a2"
+    "fg": "#828282"
   },
-  "primary": "#009de6",
+  "primary": "#007eb8",
   "quiet": {
     "dim": true,
-    "fg": "#3e3e3e",
+    "fg": "#323232",
     "italic": true
   },
   "selection": {
     "bg": "#003d5a"
   },
-  "success": "#00a7a2",
+  "success": "#008682",
   "syntaxBoolean": {
-    "fg": "#00bfe4"
+    "fg": "#0099b6"
   },
   "syntaxBracket": {
-    "fg": "#959595"
+    "fg": "#777777"
   },
   "syntaxConstant": {
-    "fg": "#a654cc"
+    "fg": "#8543a3"
   },
   "syntaxDelimiter": {
-    "fg": "#2ad3d3"
+    "fg": "#22a9a9"
   },
   "syntaxField": {
     "fg": "inherit"
   },
   "syntaxFunction": {
-    "fg": "#009de6"
+    "fg": "#007eb8"
   },
   "syntaxNumber": {
-    "fg": "#e67a00"
+    "fg": "#b86200"
   },
   "syntaxSpecial": {
-    "fg": "#00bfe4"
+    "fg": "#0099b6"
   },
   "syntaxString": {
-    "fg": "#3ba243"
+    "fg": "#2f8236"
   },
   "title": {
     "bold": true,
-    "fg": "#009de6"
+    "fg": "#007eb8"
   },
   "ui": {
     "bg": "#0c0c0c",
-    "fg": "#a2a2a2"
+    "fg": "#828282"
   },
-  "warn": "#ccad15"
+  "warn": "#a38a11"
 }

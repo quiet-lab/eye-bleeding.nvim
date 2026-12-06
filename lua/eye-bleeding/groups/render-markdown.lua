@@ -17,7 +17,7 @@ function M.get(c, opts)
   }
   for i, color in ipairs(c.rainbow) do
     -- bold level-2 heading keeps the former (darker) yellow
-    local hc = i == 2 and "#a68c11" or i == 1 and "#0077af" or color
+    local hc = i == 2 and "#85700e" or i == 1 and "#005f8c" or color
     ret["RenderMarkdownH" .. i .. "Bg"] = { bg = Util.blend_bg(hc, 0.1) }
     ret["RenderMarkdownH" .. i .. "Fg"] = { fg = hc, bold = true }
   end

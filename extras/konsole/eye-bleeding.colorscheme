@@ -5,59 +5,59 @@ Color=0,0,0
 Color=0,61,90
 
 [Foreground]
-Color=162,162,162
+Color=130,130,130
 
 [ForegroundIntense]
 Bold=true
-Color=162,162,162
+Color=130,130,130
 
 [Color0]
 Color=#000000
 
 [Color0Intense]
-Color=#373737
+Color=#2c2c2c
 
 [Color1]
-Color=#b41b1b
+Color=#901616
 
 [Color1Intense]
-Color=#ff5555
+Color=#cc4444
 
 [Color2]
-Color=#3ba243
+Color=#2f8236
 
 [Color2Intense]
-Color=#00e82d
+Color=#00ba24
 
 [Color3]
-Color=#ccad15
+Color=#a38a11
 
 [Color3Intense]
-Color=#ffe49e
+Color=#ccb67e
 
 [Color4]
-Color=#009de6
+Color=#007eb8
 
 [Color4Intense]
-Color=#5fbaff
+Color=#4c95cc
 
 [Color5]
-Color=#ba5fe6
+Color=#954cb8
 
 [Color5Intense]
-Color=#d481ff
+Color=#aa67cc
 
 [Color6]
-Color=#00e1e1
+Color=#00b4b4
 
 [Color6Intense]
-Color=#a3ffff
+Color=#82cccc
 
 [Color7]
-Color=#959595
+Color=#777777
 
 [Color7Intense]
-Color=#a2a2a2
+Color=#828282
 
 [General]
 Description=Eye Bleeding

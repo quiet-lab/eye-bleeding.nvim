@@ -6,91 +6,91 @@ local colors = {
   bg_float = "#0c0c0c",
   bg_highlight = "#1c1c1c",
   bg_popup = "#0c0c0c",
-  bg_search = "#007ab3",
+  bg_search = "#00628f",
   bg_sidebar = "#0c0c0c",
   bg_statusline = "#0c0c0c",
   bg_visual = "#003d5a",
   black = "#000000",
-  blue = "#009de6",
-  blue0 = "#007ab3",
-  blue1 = "#00bfe4",
-  blue2 = "#00a7a2",
-  blue5 = "#2ad3d3",
-  blue6 = "#79d0d0",
-  blue7 = "#003d59",
-  border = "#313131",
-  border_highlight = "#00aaca",
+  blue = "#007eb8",
+  blue0 = "#00628f",
+  blue1 = "#0099b6",
+  blue2 = "#008682",
+  blue5 = "#22a9a9",
+  blue6 = "#61a6a6",
+  blue7 = "#003147",
+  border = "#272727",
+  border_highlight = "#0088a2",
   comment = "#5c5c5c",
-  cyan = "#00e1e1",
-  dark3 = "#3e3e3e",
-  dark5 = "#585858",
+  cyan = "#00b4b4",
+  dark3 = "#323232",
+  dark5 = "#464646",
   diff = {
-    add = "#002826",
-    change = "#00090d",
-    delete = "#400404",
-    text = "#003d59"
+    add = "#00201e",
+    change = "#00070a",
+    delete = "#330303",
+    text = "#003147"
   },
-  error = "#b41b1b",
-  fg = "#a2a2a2",
-  fg_dark = "#959595",
-  fg_float = "#a2a2a2",
-  fg_gutter = "#313131",
-  fg_sidebar = "#959595",
+  error = "#901616",
+  fg = "#828282",
+  fg_dark = "#777777",
+  fg_float = "#828282",
+  fg_gutter = "#272727",
+  fg_sidebar = "#777777",
   git = {
-    add = "#5ca073",
-    change = "#376faa",
-    delete = "#e62727",
-    ignore = "#3e3e3e"
+    add = "#4a805c",
+    change = "#2c5988",
+    delete = "#b81f1f",
+    ignore = "#323232"
   },
-  green = "#3ba243",
-  green1 = "#2fbab6",
-  green2 = "#009e99",
-  hint = "#00a7a2",
-  info = "#00a7a2",
-  magenta = "#ba5fe6",
-  magenta2 = "#bf4373",
+  green = "#2f8236",
+  green1 = "#269592",
+  green2 = "#007e7a",
+  hint = "#008682",
+  info = "#008682",
+  magenta = "#954cb8",
+  magenta2 = "#99365c",
   none = "NONE",
-  orange = "#e67a00",
-  purple = "#a654cc",
-  rainbow = { "#009de6", "#ccad15", "#3ba243", "#00a7a2", "#ba5fe6", "#a654cc", "#e67a00", "#b41b1b" },
-  red = "#b41b1b",
-  red1 = "#b41b1b",
-  teal = "#00a7a2",
+  orange = "#b86200",
+  purple = "#8543a3",
+  rainbow = { "#007eb8", "#a38a11", "#2f8236", "#008682", "#954cb8", "#8543a3", "#b86200", "#901616" },
+  red = "#901616",
+  red1 = "#901616",
+  teal = "#008682",
   terminal = {
     black = "#000000",
-    black_bright = "#373737",
-    blue = "#009de6",
-    blue_bright = "#5fbaff",
-    cyan = "#00e1e1",
-    cyan_bright = "#a3ffff",
-    green = "#3ba243",
-    green_bright = "#00e82d",
-    magenta = "#ba5fe6",
-    magenta_bright = "#d481ff",
-    red = "#b41b1b",
-    red_bright = "#ff5555",
-    white = "#959595",
-    white_bright = "#a2a2a2",
-    yellow = "#ccad15",
-    yellow_bright = "#ffe49e"
+    black_bright = "#2c2c2c",
+    blue = "#007eb8",
+    blue_bright = "#4c95cc",
+    cyan = "#00b4b4",
+    cyan_bright = "#82cccc",
+    green = "#2f8236",
+    green_bright = "#00ba24",
+    magenta = "#954cb8",
+    magenta_bright = "#aa67cc",
+    red = "#901616",
+    red_bright = "#cc4444",
+    white = "#777777",
+    white_bright = "#828282",
+    yellow = "#a38a11",
+    yellow_bright = "#ccb67e"
   },
-  terminal_black = "#373737",
-  todo = "#009de6",
-  warning = "#ccad15",
-  yellow = "#ccad15"
+  terminal_black = "#2c2c2c",
+  todo = "#007eb8",
+  warning = "#a38a11",
+  yellow = "#a38a11"
 }
 
 local highlights = {
   ["@annotation"] = "PreProc",
   ["@attribute"] = {
-    fg = "#6ca117"
+    fg = "#568112"
   },
   ["@attribute.builtin"] = {
     bold = true
   },
   ["@boolean"] = {
     bold = true,
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   ["@character"] = "Character",
   ["@character.printf"] = "SpecialChar",
@@ -106,92 +106,92 @@ local highlights = {
   },
   ["@comment.error"] = {
     bold = true,
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   ["@comment.hint"] = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   ["@comment.info"] = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   ["@comment.luadoc"] = "@comment",
   ["@comment.note"] = {
     bold = true,
-    fg = "#868686"
+    fg = "#6b6b6b"
   },
   ["@comment.todo"] = {
     bold = true,
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   ["@comment.warning"] = {
     bold = true,
-    fg = "#d16100"
+    fg = "#a74e00"
   },
   ["@constant"] = {
-    fg = "#e67a00"
+    fg = "#866342"
   },
   ["@constant.builtin"] = {
     bold = true,
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   ["@constant.builtin.luadoc"] = "@comment",
   ["@constant.comment"] = "@comment",
   ["@constant.macro"] = "Define",
   ["@constructor"] = {
-    fg = "#ccad15",
+    fg = "#a38a11",
     italic = true,
     nocombine = true
   },
   ["@constructor.lua"] = {
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   ["@constructor.tsx"] = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   ["@diff.delta"] = "DiffChange",
   ["@diff.minus"] = "DiffDelete",
   ["@diff.plus"] = "DiffAdd",
   ["@function"] = {
-    fg = "#3ba243",
+    fg = "#2f8236",
     nocombine = true
   },
   ["@function.builtin"] = {
     bold = true,
-    fg = "#3ba243"
+    fg = "#2a722f"
   },
   ["@function.builtin.dunder"] = {
     bold = true,
-    fg = "#3ba243",
+    fg = "#2f8236",
     nocombine = true
   },
   ["@function.builtin.dunder.call"] = {
     bold = true,
-    fg = "#3ba243",
+    fg = "#2f8236",
     italic = true,
     nocombine = true
   },
   ["@function.call"] = {
-    fg = "#3ba243",
+    fg = "#2f8236",
     italic = true,
     nocombine = true
   },
   ["@function.jsdoc"] = "@comment",
   ["@function.macro"] = {
-    fg = "#b41b1b",
+    fg = "#901616",
     nocombine = true
   },
   ["@function.macro.builtin"] = {
     bold = true,
-    fg = "#b41b1b",
+    fg = "#901616",
     nocombine = true
   },
   ["@function.macro.luadoc"] = "@comment",
   ["@function.method"] = {
-    fg = "#3ba243",
+    fg = "#2f8236",
     nocombine = true
   },
   ["@function.method.call"] = {
-    fg = "#3ba243",
+    fg = "#2f8236",
     italic = true,
     nocombine = true
   },
@@ -200,37 +200,37 @@ local highlights = {
   },
   ["@keyword.conditional"] = {
     bold = true,
-    fg = "#00e1e1"
+    fg = "#6a3ea6"
   },
   ["@keyword.coroutine"] = {
     bold = true,
-    fg = "#91a720"
+    fg = "#74861a"
   },
   ["@keyword.coroutine.luadoc"] = "@comment",
   ["@keyword.debug"] = {
     bold = true,
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   ["@keyword.directive"] = {
     bold = true,
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   ["@keyword.directive.define"] = {
     bold = true,
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   ["@keyword.exception"] = {
     bold = true,
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   ["@keyword.function"] = {
     bold = true,
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   ["@keyword.function.luadoc"] = "@comment",
   ["@keyword.import"] = {
     bold = true,
-    fg = "#5ca073"
+    fg = "#4a805c"
   },
   ["@keyword.import.luadoc"] = "@comment",
   ["@keyword.jsdoc"] = "@comment",
@@ -238,27 +238,27 @@ local highlights = {
   ["@keyword.modifier.luadoc"] = "@comment",
   ["@keyword.operator"] = {
     bold = true,
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   ["@keyword.repeat"] = {
     bold = true,
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   ["@keyword.return"] = {
     bold = true,
-    fg = "#b11989"
+    fg = "#8e146e"
   },
   ["@keyword.return.luadoc"] = "@comment",
   ["@keyword.storage"] = {
     bold = true,
-    fg = "#a68c11"
+    fg = "#85700e"
   },
   ["@keyword.type"] = {
     bold = true,
-    fg = "#a68c11"
+    fg = "#85700e"
   },
   ["@label"] = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   ["@lsp.type.boolean"] = "@boolean",
   ["@lsp.type.builtinType"] = {},
@@ -291,7 +291,7 @@ local highlights = {
   ["@lsp.type.typeAlias"] = {},
   ["@lsp.type.typeParameter"] = {},
   ["@lsp.type.unresolvedReference"] = {
-    sp = "#b41b1b",
+    sp = "#901616",
     undercurl = true
   },
   ["@lsp.type.variable"] = {},
@@ -325,72 +325,72 @@ local highlights = {
   ["@markup.environment.name"] = "Type",
   ["@markup.heading"] = "Title",
   ["@markup.heading.1.markdown"] = {
-    bg = "#00111a",
+    bg = "#000e15",
     bold = true,
-    fg = "#0077af"
+    fg = "#005f8c"
   },
   ["@markup.heading.2.markdown"] = {
-    bg = "#1a1500",
+    bg = "#151100",
     bold = true,
-    fg = "#a68c11"
+    fg = "#85700e"
   },
   ["@markup.heading.3.markdown"] = {
-    bg = "#081509",
+    bg = "#061107",
     bold = true,
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   ["@markup.heading.4.markdown"] = {
-    bg = "#001312",
+    bg = "#000f0e",
     bold = true,
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   ["@markup.heading.5.markdown"] = {
-    bg = "#150b1a",
+    bg = "#110915",
     bold = true,
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   ["@markup.heading.6.markdown"] = {
-    bg = "#110814",
+    bg = "#0e0610",
     bold = true,
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   ["@markup.heading.7.markdown"] = {
-    bg = "#1a0e00",
+    bg = "#150b00",
     bold = true,
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   ["@markup.heading.8.markdown"] = {
-    bg = "#1a0404",
+    bg = "#150303",
     bold = true,
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   ["@markup.italic"] = {
     italic = true
   },
   ["@markup.link"] = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   ["@markup.link.label"] = "SpecialChar",
   ["@markup.link.label.symbol"] = "Identifier",
   ["@markup.link.url"] = "Underlined",
   ["@markup.list"] = {
-    fg = "#2ad3d3"
+    fg = "#22a9a9"
   },
   ["@markup.list.checked"] = {
-    fg = "#2fbab6"
+    fg = "#269592"
   },
   ["@markup.list.markdown"] = {
     bold = true,
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   ["@markup.list.unchecked"] = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   ["@markup.math"] = "Special",
   ["@markup.raw"] = "String",
   ["@markup.raw.markdown_inline"] = {
-    bg = "#373737",
-    fg = "#009de6"
+    bg = "#2c2c2c",
+    fg = "#007eb8"
   },
   ["@markup.strikethrough"] = {
     strikethrough = true
@@ -402,18 +402,18 @@ local highlights = {
     underline = true
   },
   ["@module"] = {
-    fg = "#a2a2a2",
+    fg = "#828282",
     nocombine = true
   },
   ["@module.builtin"] = {
     bold = true,
-    fg = "#868686",
+    fg = "#6b6b6b",
     nocombine = true
   },
   ["@module.luadoc"] = "@comment",
   ["@namespace.builtin"] = "@variable.builtin",
   ["@none"] = {
-    fg = "#a2a2a2",
+    fg = "#828282",
     nocombine = true
   },
   ["@number"] = "Number",
@@ -421,11 +421,11 @@ local highlights = {
   ["@number.float"] = "Float",
   ["@number.luadoc"] = "@comment",
   ["@operator"] = {
-    fg = "#2ad3d3"
+    fg = "#22a9a9"
   },
   ["@operator.luadoc"] = "@comment",
   ["@property"] = {
-    fg = "#a2a2a2",
+    fg = "#828282",
     nocombine = true
   },
   ["@property.jsdoc"] = "@comment",
@@ -439,67 +439,67 @@ local highlights = {
   ["@punctuation.bracket.jsdoc"] = "@comment",
   ["@punctuation.bracket.luadoc"] = "@comment",
   ["@punctuation.delimiter"] = {
-    fg = "#2ad3d3"
+    fg = "#22a9a9"
   },
   ["@punctuation.delimiter.comment"] = "@comment",
   ["@punctuation.delimiter.jsdoc"] = "@comment",
   ["@punctuation.delimiter.luadoc"] = "@comment",
   ["@punctuation.special"] = {
-    fg = "#2ad3d3"
+    fg = "#22a9a9"
   },
   ["@punctuation.special.luadoc"] = "@comment",
   ["@punctuation.special.markdown"] = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   ["@string"] = {
-    fg = "#009de6",
+    fg = "#007eb8",
     italic = true
   },
   ["@string.documentation"] = {
-    fg = "#5f894a",
+    fg = "#4c6e3b",
     italic = true
   },
   ["@string.escape"] = {
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   ["@string.luadoc"] = "@comment",
   ["@string.regexp"] = {
-    fg = "#e6508a"
+    fg = "#b8406e"
   },
   ["@string.special.path.luadoc"] = "@comment",
   ["@string.special.url.comment"] = "@comment",
   ["@tag"] = "Label",
   ["@tag.attribute"] = {
-    fg = "#2fbab6"
+    fg = "#269592"
   },
   ["@tag.builtin"] = {
     bold = true,
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   ["@tag.delimiter"] = "Delimiter",
   ["@tag.delimiter.tsx"] = {
-    fg = "#007ab3"
+    fg = "#00628f"
   },
   ["@tag.javascript"] = {
-    fg = "#b41b1b",
+    fg = "#901616",
     nocombine = true
   },
   ["@tag.tsx"] = {
-    fg = "#b41b1b",
+    fg = "#901616",
     nocombine = true
   },
   ["@type"] = {
-    fg = "#ccad15",
+    fg = "#a38a11",
     nocombine = true
   },
   ["@type.builtin"] = {
     bold = true,
-    fg = "#a68c11",
+    fg = "#85700e",
     nocombine = true
   },
   ["@type.builtin.luadoc"] = "@comment",
   ["@type.definition"] = {
-    fg = "#ccad15",
+    fg = "#a38a11",
     nocombine = true
   },
   ["@type.jsdoc"] = "@comment",
@@ -511,11 +511,11 @@ local highlights = {
   },
   ["@variable.builtin.dunder"] = {
     bold = true,
-    fg = "#868686",
+    fg = "#6b6b6b",
     nocombine = true
   },
   ["@variable.builtin.dunder.invalid"] = {
-    fg = "#b41b1b",
+    fg = "#901616",
     nocombine = true,
     strikethrough = true
   },
@@ -523,26 +523,26 @@ local highlights = {
   ["@variable.jsdoc"] = "@comment",
   ["@variable.luadoc"] = "@comment",
   ["@variable.member"] = {
-    fg = "#a2a2a2",
+    fg = "#828282",
     nocombine = true
   },
   ["@variable.member.luadoc"] = "@comment",
   ["@variable.parameter"] = {
-    fg = "#a2a2a2",
+    fg = "#828282",
     nocombine = true
   },
   ["@variable.parameter.builtin"] = {
     bold = true,
-    fg = "#868686",
+    fg = "#6b6b6b",
     nocombine = true
   },
   ["@variable.parameter.jsdoc"] = "@comment",
   ["@variable.parameter.luadoc"] = "@comment",
   ALEErrorSign = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   ALEWarningSign = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   AerialArrayIcon = "LspKindArray",
   AerialBooleanIcon = "LspKindBoolean",
@@ -558,21 +558,21 @@ local highlights = {
   AerialFolderIcon = "LspKindFolder",
   AerialFunctionIcon = "LspKindFunction",
   AerialGuide = {
-    fg = "#313131"
+    fg = "#272727"
   },
   AerialInterfaceIcon = "LspKindInterface",
   AerialKeyIcon = "LspKindKey",
   AerialKeywordIcon = "LspKindKeyword",
   AerialLine = {
-    bg = "#000608",
-    fg = "#3e3e3e"
+    bg = "#000506",
+    fg = "#323232"
   },
   AerialMethodIcon = "LspKindMethod",
   AerialModuleIcon = "LspKindModule",
   AerialNamespaceIcon = "LspKindNamespace",
   AerialNormal = {
     bg = "NONE",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   AerialNullIcon = "LspKindNull",
   AerialNumberIcon = "LspKindNumber",
@@ -590,48 +590,48 @@ local highlights = {
   AerialValueIcon = "LspKindValue",
   AerialVariableIcon = "LspKindVariable",
   AlphaButtons = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   AlphaFooter = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   AlphaHeader = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   AlphaHeaderLabel = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   AlphaShortcut = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   BlinkCmpDoc = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   BlinkCmpDocBorder = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   BlinkCmpGhostText = {
-    fg = "#373737"
+    fg = "#2c2c2c"
   },
   BlinkCmpKindArray = "LspKindArray",
   BlinkCmpKindBoolean = "LspKindBoolean",
   BlinkCmpKindClass = "LspKindClass",
   BlinkCmpKindCodeium = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BlinkCmpKindColor = "LspKindColor",
   BlinkCmpKindConstant = "LspKindConstant",
   BlinkCmpKindConstructor = "LspKindConstructor",
   BlinkCmpKindCopilot = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BlinkCmpKindDefault = {
     bg = "NONE",
-    fg = "#959595"
+    fg = "#777777"
   },
   BlinkCmpKindEnum = "LspKindEnum",
   BlinkCmpKindEnumMember = "LspKindEnumMember",
@@ -658,11 +658,11 @@ local highlights = {
   BlinkCmpKindStruct = "LspKindStruct",
   BlinkCmpKindSupermaven = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BlinkCmpKindTabNine = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BlinkCmpKindText = "LspKindText",
   BlinkCmpKindTypeParameter = "LspKindTypeParameter",
@@ -671,120 +671,120 @@ local highlights = {
   BlinkCmpKindVariable = "LspKindVariable",
   BlinkCmpLabel = {
     bg = "NONE",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   BlinkCmpLabelDeprecated = {
     bg = "NONE",
-    fg = "#313131",
+    fg = "#272727",
     strikethrough = true
   },
   BlinkCmpLabelMatch = {
     bg = "NONE",
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   BlinkCmpMenu = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   BlinkCmpMenuBorder = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   BlinkCmpSignatureHelp = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   BlinkCmpSignatureHelpBorder = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   Bold = {
     bold = true,
-    fg = "#868686"
+    fg = "#6b6b6b"
   },
   BufferAlternate = {
-    bg = "#313131",
-    fg = "#a2a2a2"
+    bg = "#272727",
+    fg = "#828282"
   },
   BufferAlternateADDED = {
-    bg = "#313131",
-    fg = "#5ca073"
+    bg = "#272727",
+    fg = "#4a805c"
   },
   BufferAlternateCHANGED = {
-    bg = "#313131",
-    fg = "#376faa"
+    bg = "#272727",
+    fg = "#2c5988"
   },
   BufferAlternateDELETED = {
-    bg = "#313131",
-    fg = "#e62727"
+    bg = "#272727",
+    fg = "#b81f1f"
   },
   BufferAlternateERROR = {
-    bg = "#313131",
-    fg = "#b41b1b"
+    bg = "#272727",
+    fg = "#901616"
   },
   BufferAlternateHINT = {
-    bg = "#313131",
-    fg = "#00a7a2"
+    bg = "#272727",
+    fg = "#008682"
   },
   BufferAlternateINFO = {
-    bg = "#313131",
-    fg = "#00a7a2"
+    bg = "#272727",
+    fg = "#008682"
   },
   BufferAlternateIndex = {
-    bg = "#313131",
-    fg = "#00a7a2"
+    bg = "#272727",
+    fg = "#008682"
   },
   BufferAlternateMod = {
-    bg = "#313131",
-    fg = "#ccad15"
+    bg = "#272727",
+    fg = "#a38a11"
   },
   BufferAlternateSign = {
-    bg = "#313131",
-    fg = "#00a7a2"
+    bg = "#272727",
+    fg = "#008682"
   },
   BufferAlternateTarget = {
-    bg = "#313131",
-    fg = "#b41b1b"
+    bg = "#272727",
+    fg = "#901616"
   },
   BufferAlternateWARN = {
-    bg = "#313131",
-    fg = "#ccad15"
+    bg = "#272727",
+    fg = "#a38a11"
   },
   BufferCurrent = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   BufferCurrentADDED = {
     bg = "#000000",
-    fg = "#5ca073"
+    fg = "#4a805c"
   },
   BufferCurrentCHANGED = {
     bg = "#000000",
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   BufferCurrentDELETED = {
     bg = "#000000",
-    fg = "#e62727"
+    fg = "#b81f1f"
   },
   BufferCurrentERROR = {
     bg = "#000000",
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   BufferCurrentHINT = {
     bg = "#000000",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BufferCurrentINFO = {
     bg = "#000000",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BufferCurrentIndex = {
     bg = "#000000",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BufferCurrentMod = {
     bg = "#000000",
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   BufferCurrentSign = {
     bg = "#000000",
@@ -792,70 +792,70 @@ local highlights = {
   },
   BufferCurrentTarget = {
     bg = "#000000",
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   BufferCurrentWARN = {
     bg = "#000000",
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   BufferInactive = {
-    bg = "#0b0b0b",
-    fg = "#626262"
+    bg = "#090909",
+    fg = "#4e4e4e"
   },
   BufferInactiveADDED = {
-    bg = "#0b0b0b",
-    fg = "#528e66"
+    bg = "#090909",
+    fg = "#427252"
   },
   BufferInactiveCHANGED = {
-    bg = "#0b0b0b",
-    fg = "#316297"
+    bg = "#090909",
+    fg = "#274e79"
   },
   BufferInactiveDELETED = {
-    bg = "#0b0b0b",
-    fg = "#b81f1f"
+    bg = "#090909",
+    fg = "#931919"
   },
   BufferInactiveERROR = {
-    bg = "#0b0b0b",
-    fg = "#cc0c0c"
+    bg = "#090909",
+    fg = "#a30a0a"
   },
   BufferInactiveHINT = {
-    bg = "#0b0b0b",
-    fg = "#009590"
+    bg = "#090909",
+    fg = "#007773"
   },
   BufferInactiveINFO = {
-    bg = "#0b0b0b",
-    fg = "#009590"
+    bg = "#090909",
+    fg = "#007773"
   },
   BufferInactiveIndex = {
-    bg = "#0b0b0b",
-    fg = "#585858"
+    bg = "#090909",
+    fg = "#464646"
   },
   BufferInactiveMod = {
-    bg = "#0b0b0b",
-    fg = "#ccaa00"
+    bg = "#090909",
+    fg = "#a38800"
   },
   BufferInactiveSign = {
-    bg = "#0b0b0b",
+    bg = "#090909",
     fg = "#000000"
   },
   BufferInactiveTarget = {
-    bg = "#0b0b0b",
-    fg = "#b41b1b"
+    bg = "#090909",
+    fg = "#901616"
   },
   BufferInactiveWARN = {
-    bg = "#0b0b0b",
-    fg = "#ccaa00"
+    bg = "#090909",
+    fg = "#a38800"
   },
   BufferLineIndicatorSelected = {
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   BufferOffset = {
     bg = "#0c0c0c",
-    fg = "#585858"
+    fg = "#464646"
   },
   BufferTabpageFill = {
-    bg = "#161616",
-    fg = "#585858"
+    bg = "#121212",
+    fg = "#464646"
   },
   BufferTabpages = {
     bg = "#0c0c0c",
@@ -863,100 +863,100 @@ local highlights = {
   },
   BufferVisible = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   BufferVisibleADDED = {
     bg = "#0c0c0c",
-    fg = "#5ca073"
+    fg = "#4a805c"
   },
   BufferVisibleCHANGED = {
     bg = "#0c0c0c",
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   BufferVisibleDELETED = {
     bg = "#0c0c0c",
-    fg = "#e62727"
+    fg = "#b81f1f"
   },
   BufferVisibleERROR = {
     bg = "#0c0c0c",
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   BufferVisibleHINT = {
     bg = "#0c0c0c",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BufferVisibleINFO = {
     bg = "#0c0c0c",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BufferVisibleIndex = {
     bg = "#0c0c0c",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BufferVisibleMod = {
     bg = "#0c0c0c",
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   BufferVisibleSign = {
     bg = "#0c0c0c",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   BufferVisibleTarget = {
     bg = "#0c0c0c",
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   BufferVisibleWARN = {
     bg = "#0c0c0c",
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   Character = {
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   CmpDocumentation = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   CmpDocumentationBorder = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   CmpGhostText = {
-    fg = "#373737"
+    fg = "#2c2c2c"
   },
   CmpItemAbbr = {
     bg = "NONE",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   CmpItemAbbrDeprecated = {
     bg = "NONE",
-    fg = "#313131",
+    fg = "#272727",
     strikethrough = true
   },
   CmpItemAbbrMatch = {
     bg = "NONE",
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   CmpItemAbbrMatchFuzzy = {
     bg = "NONE",
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   CmpItemKindArray = "LspKindArray",
   CmpItemKindBoolean = "LspKindBoolean",
   CmpItemKindClass = "LspKindClass",
   CmpItemKindCodeium = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   CmpItemKindColor = "LspKindColor",
   CmpItemKindConstant = "LspKindConstant",
   CmpItemKindConstructor = "LspKindConstructor",
   CmpItemKindCopilot = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   CmpItemKindDefault = {
     bg = "NONE",
-    fg = "#959595"
+    fg = "#777777"
   },
   CmpItemKindEnum = "LspKindEnum",
   CmpItemKindEnumMember = "LspKindEnumMember",
@@ -983,11 +983,11 @@ local highlights = {
   CmpItemKindStruct = "LspKindStruct",
   CmpItemKindSupermaven = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   CmpItemKindTabNine = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   CmpItemKindText = "LspKindText",
   CmpItemKindTypeParameter = "LspKindTypeParameter",
@@ -1002,7 +1002,7 @@ local highlights = {
     bg = "#0c0c0c"
   },
   CodeiumSuggestion = {
-    fg = "#373737"
+    fg = "#2c2c2c"
   },
   ColorColumn = {
     bg = "#1c1c1c"
@@ -1012,32 +1012,32 @@ local highlights = {
     italic = true
   },
   ComplHint = {
-    fg = "#373737"
+    fg = "#2c2c2c"
   },
   Conceal = {
-    fg = "#585858"
+    fg = "#464646"
   },
   Constant = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   CopilotAnnotation = {
-    fg = "#373737"
+    fg = "#2c2c2c"
   },
   CopilotSuggestion = {
-    fg = "#373737"
+    fg = "#2c2c2c"
   },
   CurSearch = {
     bg = "#020d0a"
   },
   Cursor = {
-    bg = "#a2a2a2",
+    bg = "#828282",
     fg = "#000000"
   },
   CursorColumn = {
     bg = "#1c1c1c"
   },
   CursorIM = {
-    bg = "#a2a2a2",
+    bg = "#828282",
     fg = "#000000"
   },
   CursorLine = {
@@ -1045,330 +1045,330 @@ local highlights = {
   },
   CursorLineNr = {
     bold = true,
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   DapStoppedLine = {
-    bg = "#1a1500"
+    bg = "#151100"
   },
   DashboardDesc = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   DashboardFiles = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   DashboardFooter = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   DashboardHeader = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   DashboardIcon = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   DashboardKey = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   DashboardMruIcon = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   DashboardMruTitle = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   DashboardProjectIcon = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   DashboardProjectTitle = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   DashboardProjectTitleIcon = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   DashboardShortCut = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   DashboardShortCutIcon = {
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   Debug = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   DefinitionCount = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   DefinitionIcon = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   Delimiter = "Special",
   DiagnosticError = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   DiagnosticHint = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   DiagnosticInfo = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   DiagnosticInformation = "DiagnosticInfo",
   DiagnosticUnderlineError = {
-    sp = "#b41b1b",
+    sp = "#901616",
     undercurl = true
   },
   DiagnosticUnderlineHint = {
-    sp = "#00a7a2",
+    sp = "#008682",
     undercurl = true
   },
   DiagnosticUnderlineInfo = {
-    sp = "#00a7a2",
+    sp = "#008682",
     undercurl = true
   },
   DiagnosticUnderlineWarn = {
-    sp = "#ccad15",
+    sp = "#a38a11",
     undercurl = true
   },
   DiagnosticUnnecessary = {},
   DiagnosticVirtualTextError = {
-    fg = "#b41b1b",
+    fg = "#901616",
     italic = true,
     underdotted = true
   },
   DiagnosticVirtualTextHint = {
-    fg = "#00a7a2",
+    fg = "#008682",
     italic = true,
     underdotted = true
   },
   DiagnosticVirtualTextInfo = {
-    fg = "#00a7a2",
+    fg = "#008682",
     italic = true,
     underdotted = true
   },
   DiagnosticVirtualTextWarn = {
-    fg = "#ccad15",
+    fg = "#a38a11",
     italic = true,
     underdotted = true
   },
   DiagnosticWarn = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   DiagnosticWarning = "DiagnosticWarn",
   DiffAdd = {
-    bg = "#002826"
+    bg = "#00201e"
   },
   DiffChange = {
-    bg = "#00090d"
+    bg = "#00070a"
   },
   DiffDelete = {
-    bg = "#400404"
+    bg = "#330303"
   },
   DiffText = {
-    bg = "#003d59"
+    bg = "#003147"
   },
   Directory = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   EndOfBuffer = {
     fg = "#000000"
   },
   Error = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   ErrorMsg = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   FlashBackdrop = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   FlashLabel = {
-    bg = "#bf4373",
+    bg = "#99365c",
     bold = true,
-    fg = "#868686"
+    fg = "#6b6b6b"
   },
   Float = "Number",
   FloatBorder = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   FloatTitle = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   FoldColumn = {
     bg = "#000000",
     fg = "#5c5c5c"
   },
   Folded = {
-    bg = "#313131",
-    fg = "#009de6"
+    bg = "#272727",
+    fg = "#007eb8"
   },
   Foo = {
-    bg = "#bf4373",
-    fg = "#a2a2a2"
+    bg = "#99365c",
+    fg = "#828282"
   },
   Function = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   FzfLuaBorder = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   FzfLuaCursor = "IncSearch",
   FzfLuaDirPart = {
-    fg = "#959595"
+    fg = "#777777"
   },
   FzfLuaFilePart = "FzfLuaFzfNormal",
   FzfLuaFzfCursorLine = "Visual",
   FzfLuaFzfNormal = {
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   FzfLuaFzfPointer = {
-    fg = "#bf4373"
+    fg = "#99365c"
   },
   FzfLuaFzfSeparator = {
     bg = "#0c0c0c",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   FzfLuaHeaderBind = "@punctuation.special",
   FzfLuaHeaderText = "Title",
   FzfLuaNormal = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   FzfLuaPath = "Directory",
   FzfLuaPreviewTitle = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   FzfLuaTitle = {
     bg = "#0c0c0c",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   GitGutterAdd = {
-    fg = "#5ca073"
+    fg = "#4a805c"
   },
   GitGutterAddLineNr = {
-    fg = "#5ca073"
+    fg = "#4a805c"
   },
   GitGutterChange = {
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   GitGutterChangeLineNr = {
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   GitGutterDelete = {
-    fg = "#e62727"
+    fg = "#b81f1f"
   },
   GitGutterDeleteLineNr = {
-    fg = "#e62727"
+    fg = "#b81f1f"
   },
   GitSignsAdd = {
-    fg = "#5ca073"
+    fg = "#4a805c"
   },
   GitSignsChange = {
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   GitSignsDelete = {
-    fg = "#e62727"
+    fg = "#b81f1f"
   },
   GlyphPalette1 = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   GlyphPalette2 = {
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   GlyphPalette3 = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   GlyphPalette4 = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   GlyphPalette6 = {
-    fg = "#2fbab6"
+    fg = "#269592"
   },
   GlyphPalette7 = {
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   GlyphPalette9 = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   GrugFarHelpHeader = {
     fg = "#5c5c5c"
   },
   GrugFarHelpHeaderKey = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   GrugFarInputLabel = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   GrugFarInputPlaceholder = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   GrugFarResultsChangeIndicator = {
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   GrugFarResultsHeader = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   GrugFarResultsLineColumn = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   GrugFarResultsLineNo = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   GrugFarResultsMatch = {
-    bg = "#b41b1b",
+    bg = "#901616",
     fg = "#000000"
   },
   GrugFarResultsStats = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   Headline = "Headline1",
   Headline1 = {
-    bg = "#00090d"
+    bg = "#00070a"
   },
   Headline2 = {
-    bg = "#0d0b00"
+    bg = "#0a0900"
   },
   Headline3 = {
-    bg = "#040b04"
+    bg = "#030903"
   },
   Headline4 = {
-    bg = "#000909"
+    bg = "#000707"
   },
   Headline5 = {
-    bg = "#0a050d"
-  },
-  Headline6 = {
     bg = "#08040a"
   },
+  Headline6 = {
+    bg = "#060308"
+  },
   Headline7 = {
-    bg = "#0d0700"
+    bg = "#0a0600"
   },
   Headline8 = {
-    bg = "#0d0202"
+    bg = "#0a0202"
   },
   HopNextKey = {
     bold = true,
-    fg = "#bf4373"
+    fg = "#99365c"
   },
   HopNextKey1 = {
     bold = true,
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   HopNextKey2 = {
-    fg = "#00706c"
+    fg = "#005a56"
   },
   HopUnmatched = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   IblIndent = {
-    fg = "#070707",
+    fg = "#060606",
     nocombine = true
   },
   IblScope = {
-    fg = "#2e2e2e",
+    fg = "#252525",
     nocombine = true
   },
   Identifier = {
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   IlluminatedWordRead = {
     bg = "#040608"
@@ -1380,76 +1380,76 @@ local highlights = {
     bg = "#040608"
   },
   IncSearch = {
-    bg = "#a77c52",
+    bg = "#866342",
     fg = "#000000"
   },
   IndentBlanklineChar = {
-    fg = "#070707",
+    fg = "#060606",
     nocombine = true
   },
   IndentBlanklineContextChar = {
-    fg = "#2e2e2e",
+    fg = "#252525",
     nocombine = true
   },
   IndentLine = {
-    fg = "#070707",
+    fg = "#060606",
     nocombine = true
   },
   IndentLineCurrent = {
-    fg = "#2e2e2e",
+    fg = "#252525",
     nocombine = true
   },
   Italic = {
-    fg = "#a2a2a2",
+    fg = "#828282",
     italic = true
   },
   Keyword = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   LazyProgressDone = {
     bold = true,
-    fg = "#bf4373"
+    fg = "#99365c"
   },
   LazyProgressTodo = {
     bold = true,
-    fg = "#313131"
+    fg = "#272727"
   },
   LeapBackdrop = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   LeapLabel = {
     bold = true,
-    fg = "#bf4373"
+    fg = "#99365c"
   },
   LeapMatch = {
-    bg = "#bf4373",
+    bg = "#99365c",
     bold = true,
-    fg = "#868686"
+    fg = "#6b6b6b"
   },
   LineNr = {
-    fg = "#313131"
+    fg = "#272727"
   },
   LineNrAbove = {
-    fg = "#313131"
+    fg = "#272727"
   },
   LineNrBelow = {
-    fg = "#313131"
+    fg = "#272727"
   },
   LspCodeLens = {
     fg = "#5c5c5c"
   },
   LspFloatWinBorder = {
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   LspFloatWinNormal = {
     bg = "#0c0c0c"
   },
   LspInfoBorder = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   LspInlayHint = {
-    fg = "#3e3e3e",
+    fg = "#323232",
     italic = true,
     underdotted = true
   },
@@ -1497,39 +1497,39 @@ local highlights = {
     bg = "#040608"
   },
   LspSagaBorderTitle = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   LspSagaCodeActionBorder = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   LspSagaCodeActionContent = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   LspSagaCodeActionTitle = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   LspSagaDefPreviewBorder = {
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   LspSagaFinderSelection = {
     fg = "#0f0000"
   },
   LspSagaHoverBorder = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   LspSagaRenameBorder = {
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   LspSagaSignatureHelpBorder = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   LspSignatureActiveParameter = {
-    bg = "#060000",
+    bg = "#050000",
     bold = true
   },
   MatchParen = {
     bold = true,
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   MiniAnimateCursor = {
     nocombine = true,
@@ -1560,12 +1560,12 @@ local highlights = {
   MiniDepsPlaceholder = "Comment",
   MiniDepsTitle = "Title",
   MiniDepsTitleError = {
-    bg = "#e62727",
+    bg = "#b81f1f",
     fg = "#000000"
   },
   MiniDepsTitleSame = "Comment",
   MiniDepsTitleUpdate = {
-    bg = "#5ca073",
+    bg = "#4a805c",
     fg = "#000000"
   },
   MiniDiffOverAdd = "DiffAdd",
@@ -1573,100 +1573,100 @@ local highlights = {
   MiniDiffOverContext = "DiffChange",
   MiniDiffOverDelete = "DiffDelete",
   MiniDiffSignAdd = {
-    fg = "#5ca073"
+    fg = "#4a805c"
   },
   MiniDiffSignChange = {
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   MiniDiffSignDelete = {
-    fg = "#e62727"
+    fg = "#b81f1f"
   },
   MiniFilesBorder = "FloatBorder",
   MiniFilesBorderModified = "DiagnosticFloatingWarn",
   MiniFilesCursorLine = "CursorLine",
   MiniFilesDirectory = "Directory",
   MiniFilesFile = {
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   MiniFilesNormal = "NormalFloat",
   MiniFilesTitle = "FloatTitle",
   MiniFilesTitleFocused = {
     bg = "#0c0c0c",
     bold = true,
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   MiniHipatternsFixme = {
-    bg = "#b41b1b",
+    bg = "#901616",
     bold = true,
     fg = "#000000"
   },
   MiniHipatternsHack = {
-    bg = "#a68c11",
+    bg = "#85700e",
     bold = true,
     fg = "#000000"
   },
   MiniHipatternsNote = {
-    bg = "#00a7a2",
+    bg = "#008682",
     bold = true,
     fg = "#000000"
   },
   MiniHipatternsTodo = {
-    bg = "#00a7a2",
+    bg = "#008682",
     bold = true,
     fg = "#000000"
   },
   MiniIconsAzure = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   MiniIconsBlue = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   MiniIconsCyan = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   MiniIconsGreen = {
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   MiniIconsGrey = {
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   MiniIconsOrange = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   MiniIconsPurple = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   MiniIconsRed = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   MiniIconsYellow = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   MiniIndentscopePrefix = {
     nocombine = true
   },
   MiniIndentscopeSymbol = {
-    fg = "#2e2e2e",
+    fg = "#252525",
     nocombine = true
   },
   MiniJump = {
-    bg = "#bf4373",
-    fg = "#ffffff"
+    bg = "#99365c",
+    fg = "#cccccc"
   },
   MiniJump2dDim = "Comment",
   MiniJump2dSpot = {
     bold = true,
-    fg = "#bf4373",
+    fg = "#99365c",
     nocombine = true
   },
   MiniJump2dSpotAhead = {
     bg = "#0c0c0c",
-    fg = "#00a7a2",
+    fg = "#008682",
     nocombine = true
   },
   MiniJump2dSpotUnique = {
     bold = true,
-    fg = "#e67a00",
+    fg = "#b86200",
     nocombine = true
   },
   MiniMapNormal = "NormalFloat",
@@ -1681,7 +1681,7 @@ local highlights = {
   MiniPickBorderBusy = "DiagnosticFloatingWarn",
   MiniPickBorderText = {
     bg = "#0c0c0c",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   MiniPickHeader = "DiagnosticFloatingHint",
   MiniPickIconDirectory = "Directory",
@@ -1694,17 +1694,17 @@ local highlights = {
   MiniPickPreviewRegion = "IncSearch",
   MiniPickPrompt = {
     bg = "#0c0c0c",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   MiniStarterCurrent = {
     nocombine = true
   },
   MiniStarterFooter = {
-    fg = "#ccad15",
+    fg = "#a38a11",
     italic = true
   },
   MiniStarterHeader = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   MiniStarterInactive = {
     fg = "#5c5c5c",
@@ -1712,124 +1712,124 @@ local highlights = {
   },
   MiniStarterItem = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   MiniStarterItemBullet = {
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   MiniStarterItemPrefix = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   MiniStarterQuery = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   MiniStarterSection = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   MiniStatuslineDevinfo = {
-    bg = "#313131",
-    fg = "#959595"
+    bg = "#272727",
+    fg = "#777777"
   },
   MiniStatuslineFileinfo = {
-    bg = "#313131",
-    fg = "#959595"
+    bg = "#272727",
+    fg = "#777777"
   },
   MiniStatuslineFilename = {
     bg = "#1c1c1c",
-    fg = "#959595"
+    fg = "#777777"
   },
   MiniStatuslineInactive = {
     bg = "#0c0c0c",
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   MiniStatuslineModeCommand = {
-    bg = "#a68c11",
+    bg = "#85700e",
     bold = true,
     fg = "#000000"
   },
   MiniStatuslineModeInsert = {
-    bg = "#3ba243",
+    bg = "#2f8236",
     bold = true,
     fg = "#000000"
   },
   MiniStatuslineModeNormal = {
-    bg = "#0077af",
+    bg = "#005f8c",
     bold = true,
     fg = "#000000"
   },
   MiniStatuslineModeOther = {
-    bg = "#00a7a2",
+    bg = "#008682",
     bold = true,
     fg = "#000000"
   },
   MiniStatuslineModeReplace = {
-    bg = "#b41b1b",
+    bg = "#901616",
     bold = true,
     fg = "#000000"
   },
   MiniStatuslineModeVisual = {
-    bg = "#ba5fe6",
+    bg = "#954cb8",
     bold = true,
     fg = "#000000"
   },
   MiniSurround = {
-    bg = "#e67a00",
+    bg = "#b86200",
     fg = "#000000"
   },
   MiniTablineCurrent = {
-    bg = "#313131",
-    fg = "#a2a2a2"
+    bg = "#272727",
+    fg = "#828282"
   },
   MiniTablineFill = {
     bg = "#000000"
   },
   MiniTablineHidden = {
     bg = "#0c0c0c",
-    fg = "#585858"
+    fg = "#464646"
   },
   MiniTablineModifiedCurrent = {
-    bg = "#313131",
-    fg = "#ccad15"
+    bg = "#272727",
+    fg = "#a38a11"
   },
   MiniTablineModifiedHidden = {
     bg = "#0c0c0c",
-    fg = "#b39500"
+    fg = "#8f7700"
   },
   MiniTablineModifiedVisible = {
     bg = "#0c0c0c",
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   MiniTablineTabpagesection = {
-    bg = "#313131",
+    bg = "#272727",
     fg = "NONE"
   },
   MiniTablineVisible = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   MiniTestEmphasis = {
     bold = true
   },
   MiniTestFail = {
     bold = true,
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   MiniTestPass = {
     bold = true,
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   MiniTrailspace = {
-    bg = "#b41b1b"
+    bg = "#901616"
   },
   ModeMsg = {
     bold = true,
-    fg = "#959595"
+    fg = "#777777"
   },
   MoreMsg = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   MsgArea = {
-    fg = "#959595"
+    fg = "#777777"
   },
   NavicIconsArray = "LspKindArray",
   NavicIconsBoolean = "LspKindBoolean",
@@ -1867,144 +1867,144 @@ local highlights = {
   NavicIconsVariable = "LspKindVariable",
   NavicSeparator = {
     bg = "NONE",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NavicText = {
     bg = "NONE",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NeoTreeDimText = {
-    fg = "#313131"
+    fg = "#272727"
   },
   NeoTreeFileName = {
-    fg = "#959595"
+    fg = "#777777"
   },
   NeoTreeGitModified = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   NeoTreeGitStaged = {
-    fg = "#2fbab6"
+    fg = "#269592"
   },
   NeoTreeGitUntracked = {
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   NeoTreeNormal = {
     bg = "#0c0c0c",
-    fg = "#959595"
+    fg = "#777777"
   },
   NeoTreeNormalNC = {
     bg = "#0c0c0c",
-    fg = "#959595"
+    fg = "#777777"
   },
   NeoTreeTabActive = {
     bg = "#0c0c0c",
     bold = true,
-    fg = "#0077af"
+    fg = "#005f8c"
   },
   NeoTreeTabInactive = {
-    bg = "#0a0a0a",
-    fg = "#3e3e3e"
+    bg = "#080808",
+    fg = "#323232"
   },
   NeoTreeTabSeparatorActive = {
     bg = "#0c0c0c",
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   NeoTreeTabSeparatorInactive = {
-    bg = "#0a0a0a",
+    bg = "#080808",
     fg = "#000000"
   },
   NeogitBranch = {
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   NeogitDiffAddHighlight = {
-    bg = "#002826",
-    fg = "#5ca073"
+    bg = "#00201e",
+    fg = "#4a805c"
   },
   NeogitDiffContextHighlight = {
-    bg = "#222222",
-    fg = "#959595"
+    bg = "#1b1b1b",
+    fg = "#777777"
   },
   NeogitDiffDeleteHighlight = {
-    bg = "#400404",
-    fg = "#e62727"
+    bg = "#330303",
+    fg = "#b81f1f"
   },
   NeogitHunkHeader = {
     bg = "#1c1c1c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NeogitHunkHeaderHighlight = {
-    bg = "#313131",
-    fg = "#009de6"
+    bg = "#272727",
+    fg = "#007eb8"
   },
   NeogitRemote = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   NeotestAdapterName = {
     bold = true,
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   NeotestBorder = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   NeotestDir = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   NeotestExpandMarker = {
-    fg = "#959595"
+    fg = "#777777"
   },
   NeotestFailed = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   NeotestFile = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   NeotestFocused = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   NeotestIndent = {
-    fg = "#959595"
+    fg = "#777777"
   },
   NeotestMarked = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   NeotestNamespace = {
-    fg = "#009e99"
+    fg = "#007e7a"
   },
   NeotestPassed = {
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   NeotestRunning = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   NeotestSkipped = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   NeotestTarget = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   NeotestTest = {
-    fg = "#959595"
+    fg = "#777777"
   },
   NeotestWinSelect = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   NoiceCmdlineIconInput = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   NoiceCmdlineIconLua = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   NoiceCmdlinePopupBorderInput = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   NoiceCmdlinePopupBorderLua = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   NoiceCmdlinePopupTitleInput = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   NoiceCmdlinePopupTitleLua = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   NoiceCompletionItemKindArray = "LspKindArray",
   NoiceCompletionItemKindBoolean = "LspKindBoolean",
@@ -2014,7 +2014,7 @@ local highlights = {
   NoiceCompletionItemKindConstructor = "LspKindConstructor",
   NoiceCompletionItemKindDefault = {
     bg = "NONE",
-    fg = "#959595"
+    fg = "#777777"
   },
   NoiceCompletionItemKindEnum = "LspKindEnum",
   NoiceCompletionItemKindEnumMember = "LspKindEnumMember",
@@ -2045,47 +2045,47 @@ local highlights = {
   NoiceCompletionItemKindValue = "LspKindValue",
   NoiceCompletionItemKindVariable = "LspKindVariable",
   NoiceFormatLevelError = {
-    bg = "#120303",
-    fg = "#b41b1b"
+    bg = "#0e0202",
+    fg = "#901616"
   },
   NoiceFormatLevelInfo = {
-    bg = "#001110",
-    fg = "#00a7a2"
+    bg = "#000e0d",
+    fg = "#008682"
   },
   NoiceFormatLevelWarn = {
-    bg = "#141102",
-    fg = "#ccad15"
+    bg = "#100e02",
+    fg = "#a38a11"
   },
   NonText = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   Normal = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NormalFloat = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NormalNC = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NormalSB = {
     bg = "#0c0c0c",
-    fg = "#959595"
+    fg = "#777777"
   },
   NotifyBackground = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NotifyDEBUGBody = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NotifyDEBUGBorder = {
     bg = "#000000",
-    fg = "#1f1f1f"
+    fg = "#191919"
   },
   NotifyDEBUGIcon = {
     fg = "#5c5c5c"
@@ -2095,104 +2095,104 @@ local highlights = {
   },
   NotifyERRORBody = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NotifyERRORBorder = {
     bg = "#000000",
-    fg = "#4d0505"
+    fg = "#3e0404"
   },
   NotifyERRORIcon = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   NotifyERRORTitle = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   NotifyINFOBody = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NotifyINFOBorder = {
     bg = "#000000",
-    fg = "#003836"
+    fg = "#002d2b"
   },
   NotifyINFOIcon = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   NotifyINFOTitle = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   NotifyTRACEBody = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NotifyTRACEBorder = {
     bg = "#000000",
-    fg = "#32193d"
+    fg = "#281431"
   },
   NotifyTRACEIcon = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   NotifyTRACETitle = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   NotifyWARNBody = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   NotifyWARNBorder = {
     bg = "#000000",
-    fg = "#4d4000"
+    fg = "#3e3300"
   },
   NotifyWARNIcon = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   NotifyWARNTitle = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   Number = {
-    fg = "#e67a00",
+    fg = "#b86200",
     italic = true
   },
   NvimTreeFolderIcon = {
     bg = "NONE",
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   NvimTreeGitDeleted = {
-    fg = "#e62727"
+    fg = "#b81f1f"
   },
   NvimTreeGitDirty = {
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   NvimTreeGitNew = {
-    fg = "#5ca073"
+    fg = "#4a805c"
   },
   NvimTreeImageFile = {
-    fg = "#959595"
+    fg = "#777777"
   },
   NvimTreeIndentMarker = {
-    fg = "#313131"
+    fg = "#272727"
   },
   NvimTreeNormal = {
     bg = "#0c0c0c",
-    fg = "#959595"
+    fg = "#777777"
   },
   NvimTreeNormalNC = {
     bg = "#0c0c0c",
-    fg = "#959595"
+    fg = "#777777"
   },
   NvimTreeOpenedFile = {
     bg = "#1c1c1c"
   },
   NvimTreeRootFolder = {
     bold = true,
-    fg = "#0077af"
+    fg = "#005f8c"
   },
   NvimTreeSpecialFile = {
-    fg = "#a654cc",
+    fg = "#8543a3",
     underline = true
   },
   NvimTreeSymlink = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   NvimTreeWinSeparator = {
     bg = "#0c0c0c",
@@ -2200,180 +2200,180 @@ local highlights = {
   },
   OctoDetailsLabel = {
     bold = true,
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   OctoDetailsValue = "@variable.member",
   OctoDirty = {
     bold = true,
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   OctoIssueTitle = {
     bold = true,
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   OctoStateChangesRequested = {
-    bg = "#141102",
-    fg = "#ccad15"
+    bg = "#100e02",
+    fg = "#a38a11"
   },
   OctoStateClosed = {
-    bg = "#120303",
-    fg = "#b41b1b"
+    bg = "#0e0202",
+    fg = "#901616"
   },
   OctoStateMerged = {
-    bg = "#150b1a",
-    fg = "#ba5fe6"
+    bg = "#110915",
+    fg = "#954cb8"
   },
   OctoStateOpen = {
-    bg = "#001110",
-    fg = "#00a7a2"
+    bg = "#000e0d",
+    fg = "#008682"
   },
   OctoStatePending = {
-    bg = "#141102",
-    fg = "#ccad15"
+    bg = "#100e02",
+    fg = "#a38a11"
   },
   OctoStatusColumn = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   Operator = {
-    fg = "#2ad3d3"
+    fg = "#22a9a9"
   },
   Pmenu = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   PmenuMatch = {
     bg = "#0c0c0c",
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   PmenuMatchSel = {
-    bg = "#363636",
-    fg = "#00bfe4"
+    bg = "#2b2b2b",
+    fg = "#0099b6"
   },
   PmenuSbar = {
-    bg = "#151515"
+    bg = "#111111"
   },
   PmenuSel = {
-    bg = "#363636"
+    bg = "#2b2b2b"
   },
   PmenuThumb = {
-    bg = "#313131"
+    bg = "#272727"
   },
   PreProc = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   Question = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   QuickFixLine = {
     bg = "#0f0000",
     bold = true
   },
   RainbowDelimiterBlue = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   RainbowDelimiterCyan = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   RainbowDelimiterGreen = {
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   RainbowDelimiterOrange = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   RainbowDelimiterRed = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   RainbowDelimiterViolet = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   RainbowDelimiterYellow = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   ReferencesCount = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   ReferencesIcon = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   RenderMarkdownBullet = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   RenderMarkdownCode = {
     bg = "#0c0c0c"
   },
   RenderMarkdownCodeInline = "@markup.raw.markdown_inline",
   RenderMarkdownDash = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   RenderMarkdownH1Bg = {
-    bg = "#00111a"
+    bg = "#000e15"
   },
   RenderMarkdownH1Fg = {
     bold = true,
-    fg = "#0077af"
+    fg = "#005f8c"
   },
   RenderMarkdownH2Bg = {
-    bg = "#1a1500"
+    bg = "#151100"
   },
   RenderMarkdownH2Fg = {
     bold = true,
-    fg = "#a68c11"
+    fg = "#85700e"
   },
   RenderMarkdownH3Bg = {
-    bg = "#081509"
+    bg = "#061107"
   },
   RenderMarkdownH3Fg = {
     bold = true,
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   RenderMarkdownH4Bg = {
-    bg = "#001312"
+    bg = "#000f0e"
   },
   RenderMarkdownH4Fg = {
     bold = true,
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   RenderMarkdownH5Bg = {
-    bg = "#150b1a"
+    bg = "#110915"
   },
   RenderMarkdownH5Fg = {
     bold = true,
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   RenderMarkdownH6Bg = {
-    bg = "#110814"
+    bg = "#0e0610"
   },
   RenderMarkdownH6Fg = {
     bold = true,
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   RenderMarkdownH7Bg = {
-    bg = "#1a0e00"
+    bg = "#150b00"
   },
   RenderMarkdownH7Fg = {
     bold = true,
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   RenderMarkdownH8Bg = {
-    bg = "#1a0404"
+    bg = "#150303"
   },
   RenderMarkdownH8Fg = {
     bold = true,
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   RenderMarkdownTableHead = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   RenderMarkdownTableRow = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   ScrollbarError = {
     bg = "NONE",
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   ScrollbarErrorHandle = {
     bg = "#1c1c1c",
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   ScrollbarHandle = {
     bg = "#1c1c1c",
@@ -2381,43 +2381,43 @@ local highlights = {
   },
   ScrollbarHint = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   ScrollbarHintHandle = {
     bg = "#1c1c1c",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   ScrollbarInfo = {
     bg = "NONE",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   ScrollbarInfoHandle = {
     bg = "#1c1c1c",
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   ScrollbarMisc = {
     bg = "NONE",
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   ScrollbarMiscHandle = {
     bg = "#1c1c1c",
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   ScrollbarSearch = {
     bg = "NONE",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   ScrollbarSearchHandle = {
     bg = "#1c1c1c",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   ScrollbarWarn = {
     bg = "NONE",
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   ScrollbarWarnHandle = {
     bg = "#1c1c1c",
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   Search = {
     bg = "#04081b"
@@ -2426,322 +2426,322 @@ local highlights = {
   SidekickDiffContext = "DiffChange",
   SidekickDiffDelete = "DiffDelete",
   SidekickSignAdd = {
-    fg = "#5ca073"
+    fg = "#4a805c"
   },
   SidekickSignChange = {
-    fg = "#376faa"
+    fg = "#2c5988"
   },
   SidekickSignDelete = {
-    fg = "#e62727"
+    fg = "#b81f1f"
   },
   SignColumn = {
     bg = "#000000",
-    fg = "#313131"
+    fg = "#272727"
   },
   SignColumnSB = {
     bg = "#0c0c0c",
-    fg = "#313131"
+    fg = "#272727"
   },
   SnacksDashboardDesc = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   SnacksDashboardDir = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   SnacksDashboardFooter = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   SnacksDashboardHeader = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   SnacksDashboardIcon = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   SnacksDashboardKey = {
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   SnacksDashboardSpecial = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   SnacksDiffConflict = {
-    bg = "#141102",
-    fg = "#ccad15"
+    bg = "#100e02",
+    fg = "#a38a11"
   },
   SnacksDiffConflictLineNr = {
-    bg = "#141102",
-    fg = "#ccad15"
+    bg = "#100e02",
+    fg = "#a38a11"
   },
   SnacksDiffHeader = {
-    bg = "#001110",
-    fg = "#00a7a2"
+    bg = "#000e0d",
+    fg = "#008682"
   },
   SnacksDiffLabel = {
     bold = true,
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   SnacksFooterDesc = "SnacksProfilerBadgeInfo",
   SnacksFooterKey = "SnacksProfilerIconInfo",
   SnacksGhDiffHeader = {
-    bg = "#001519",
-    fg = "#00bfe4"
+    bg = "#001114",
+    fg = "#0099b6"
   },
   SnacksGhLabel = {
     bold = true,
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   SnacksIndent = {
-    fg = "#070707",
+    fg = "#060606",
     nocombine = true
   },
   SnacksIndent1 = {
-    fg = "#009de6",
+    fg = "#007eb8",
     nocombine = true
   },
   SnacksIndent2 = {
-    fg = "#ccad15",
+    fg = "#a38a11",
     nocombine = true
   },
   SnacksIndent3 = {
-    fg = "#3ba243",
+    fg = "#2f8236",
     nocombine = true
   },
   SnacksIndent4 = {
-    fg = "#00a7a2",
+    fg = "#008682",
     nocombine = true
   },
   SnacksIndent5 = {
-    fg = "#ba5fe6",
+    fg = "#954cb8",
     nocombine = true
   },
   SnacksIndent6 = {
-    fg = "#a654cc",
+    fg = "#8543a3",
     nocombine = true
   },
   SnacksIndent7 = {
-    fg = "#e67a00",
+    fg = "#b86200",
     nocombine = true
   },
   SnacksIndent8 = {
-    fg = "#b41b1b",
+    fg = "#901616",
     nocombine = true
   },
   SnacksIndentScope = {
-    fg = "#2e2e2e",
+    fg = "#252525",
     nocombine = true
   },
   SnacksInputBorder = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   SnacksInputIcon = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   SnacksInputTitle = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   SnacksNotifierBorderDebug = {
     bg = "#000000",
-    fg = "#292929"
+    fg = "#212121"
   },
   SnacksNotifierBorderError = {
     bg = "#000000",
-    fg = "#660606"
+    fg = "#520505"
   },
   SnacksNotifierBorderInfo = {
     bg = "#000000",
-    fg = "#004a48"
+    fg = "#003b3a"
   },
   SnacksNotifierBorderTrace = {
     bg = "#000000",
-    fg = "#422252"
+    fg = "#351b42"
   },
   SnacksNotifierBorderWarn = {
     bg = "#000000",
-    fg = "#665500"
+    fg = "#524400"
   },
   SnacksNotifierDebug = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   SnacksNotifierError = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   SnacksNotifierIconDebug = {
     fg = "#5c5c5c"
   },
   SnacksNotifierIconError = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   SnacksNotifierIconInfo = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   SnacksNotifierIconTrace = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   SnacksNotifierIconWarn = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   SnacksNotifierInfo = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   SnacksNotifierTitleDebug = {
     fg = "#5c5c5c"
   },
   SnacksNotifierTitleError = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   SnacksNotifierTitleInfo = {
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   SnacksNotifierTitleTrace = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   SnacksNotifierTitleWarn = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   SnacksNotifierTrace = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   SnacksNotifierWarn = {
     bg = "#000000",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   SnacksPickerBoxTitle = {
     bg = "#0c0c0c",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   SnacksPickerInputBorder = {
     bg = "#0c0c0c",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   SnacksPickerInputTitle = {
     bg = "#0c0c0c",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   SnacksPickerPickWin = {
-    bg = "#007ab3",
+    bg = "#00628f",
     bold = true,
-    fg = "#868686"
+    fg = "#6b6b6b"
   },
   SnacksPickerPickWinCurrent = {
-    bg = "#bf4373",
+    bg = "#99365c",
     bold = true,
-    fg = "#868686"
+    fg = "#6b6b6b"
   },
   SnacksPickerSelected = {
-    fg = "#bf4373"
+    fg = "#99365c"
   },
   SnacksPickerToggle = "SnacksProfilerBadgeInfo",
   SnacksProfilerBadgeInfo = {
-    bg = "#001519",
-    fg = "#00bfe4"
+    bg = "#001114",
+    fg = "#0099b6"
   },
   SnacksProfilerBadgeTrace = {
-    bg = "#000609",
-    fg = "#3e3e3e"
+    bg = "#000507",
+    fg = "#323232"
   },
   SnacksProfilerIconInfo = {
-    bg = "#00404c",
-    fg = "#00bfe4"
+    bg = "#00333d",
+    fg = "#0099b6"
   },
   SnacksProfilerIconTrace = {
-    bg = "#00121b",
-    fg = "#3e3e3e"
+    bg = "#000e16",
+    fg = "#323232"
   },
   SnacksZenIcon = {
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   Sneak = {
-    bg = "#ba5fe6",
+    bg = "#954cb8",
     fg = "#1c1c1c"
   },
   SneakScope = {
     bg = "#0f0000"
   },
   Special = {
-    fg = "#00bfe4"
+    fg = "#0099b6"
   },
   SpecialKey = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   SpellBad = {
-    sp = "#b41b1b",
+    sp = "#901616",
     undercurl = true
   },
   SpellCap = {
-    sp = "#ccad15",
+    sp = "#a38a11",
     undercurl = true
   },
   SpellLocal = {
-    sp = "#00a7a2",
+    sp = "#008682",
     undercurl = true
   },
   SpellRare = {
-    sp = "#00a7a2",
+    sp = "#008682",
     undercurl = true
   },
   Statement = {
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   StatusLine = {
     bg = "#0c0c0c",
-    fg = "#959595"
+    fg = "#777777"
   },
   StatusLineNC = {
     bg = "#0c0c0c",
-    fg = "#313131"
+    fg = "#272727"
   },
   String = {
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   Substitute = {
-    bg = "#b41b1b",
+    bg = "#901616",
     fg = "#000000"
   },
   SupermavenSuggestion = {
-    fg = "#373737"
+    fg = "#2c2c2c"
   },
   TabLine = {
     bg = "#0c0c0c",
-    fg = "#313131"
+    fg = "#272727"
   },
   TabLineFill = {
     bg = "#000000"
   },
   TabLineSel = {
     bg = "#030405",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   TargetWord = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   TelescopeBorder = {
     bg = "#0c0c0c",
-    fg = "#00aaca"
+    fg = "#0088a2"
   },
   TelescopeNormal = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   TelescopePromptBorder = {
     bg = "#0c0c0c",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   TelescopePromptTitle = {
     bg = "#0c0c0c",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   TelescopeResultsComment = {
-    fg = "#3e3e3e"
+    fg = "#323232"
   },
   Title = {
     bold = true,
-    fg = "#0077af"
+    fg = "#005f8c"
   },
   Todo = {
-    bg = "#ccad15",
+    bg = "#a38a11",
     fg = "#000000"
   },
   TreesitterContext = {
@@ -2749,91 +2749,91 @@ local highlights = {
   },
   TreesitterContextLineNumber = {
     bg = "#030405",
-    fg = "#313131"
+    fg = "#272727"
   },
   TroubleCount = {
-    bg = "#313131",
-    fg = "#ba5fe6"
+    bg = "#272727",
+    fg = "#954cb8"
   },
   TroubleNormal = {
     bg = "#0c0c0c",
-    fg = "#a2a2a2"
+    fg = "#828282"
   },
   TroubleText = {
-    fg = "#959595"
+    fg = "#777777"
   },
   Type = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   Underlined = {
     underline = true
   },
   VertSplit = {
-    fg = "#313131"
+    fg = "#272727"
   },
   VimwikiHR = {
     bg = "NONE",
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   VimwikiHeader1 = {
     bg = "NONE",
     bold = true,
-    fg = "#0077af"
+    fg = "#005f8c"
   },
   VimwikiHeader2 = {
     bg = "NONE",
     bold = true,
-    fg = "#a68c11"
+    fg = "#85700e"
   },
   VimwikiHeader3 = {
     bg = "NONE",
     bold = true,
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   VimwikiHeader4 = {
     bg = "NONE",
     bold = true,
-    fg = "#00a7a2"
+    fg = "#008682"
   },
   VimwikiHeader5 = {
     bg = "NONE",
     bold = true,
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   VimwikiHeader6 = {
     bg = "NONE",
     bold = true,
-    fg = "#a654cc"
+    fg = "#8543a3"
   },
   VimwikiHeader7 = {
     bg = "NONE",
     bold = true,
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   VimwikiHeader8 = {
     bg = "NONE",
     bold = true,
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   VimwikiHeaderChar = {
     bg = "NONE",
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   VimwikiLink = {
     bg = "NONE",
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   VimwikiList = {
     bg = "NONE",
-    fg = "#e67a00"
+    fg = "#b86200"
   },
   VimwikiMarkers = {
     bg = "NONE",
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   VimwikiTag = {
     bg = "NONE",
-    fg = "#3ba243"
+    fg = "#2f8236"
   },
   Visual = {
     bg = "#0f0000"
@@ -2842,16 +2842,16 @@ local highlights = {
     bg = "#0f0000"
   },
   WarningMsg = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   WhichKey = {
-    fg = "#00e1e1"
+    fg = "#00b4b4"
   },
   WhichKeyDesc = {
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   WhichKeyGroup = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   WhichKeyNormal = {
     bg = "#0c0c0c"
@@ -2860,85 +2860,85 @@ local highlights = {
     fg = "#5c5c5c"
   },
   WhichKeyValue = {
-    fg = "#585858"
+    fg = "#464646"
   },
   Whitespace = {
-    fg = "#313131"
+    fg = "#272727"
   },
   WildMenu = {
     bg = "#0f0000"
   },
   WinBar = {
     bg = "#030405",
-    fg = "#828282"
+    fg = "#686868"
   },
   WinBarNC = "StatusLineNC",
   WinSeparator = {
     bold = true,
-    fg = "#313131"
+    fg = "#272727"
   },
   YankyPut = "Search",
   YankyYanked = "IncSearch",
   debugBreakpoint = {
-    bg = "#001312",
-    fg = "#00a7a2"
+    bg = "#000f0e",
+    fg = "#008682"
   },
   debugPC = {
     bg = "#0c0c0c"
   },
   diffAdded = {
-    bg = "#002826",
-    fg = "#5ca073"
+    bg = "#00201e",
+    fg = "#4a805c"
   },
   diffChanged = {
-    bg = "#00090d",
-    fg = "#376faa"
+    bg = "#00070a",
+    fg = "#2c5988"
   },
   diffFile = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   diffIndexLine = {
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   diffLine = {
     fg = "#5c5c5c"
   },
   diffNewFile = {
-    bg = "#002826",
-    fg = "#00bfe4"
+    bg = "#00201e",
+    fg = "#0099b6"
   },
   diffOldFile = {
-    bg = "#400404",
-    fg = "#00bfe4"
+    bg = "#330303",
+    fg = "#0099b6"
   },
   diffRemoved = {
-    bg = "#400404",
-    fg = "#e62727"
+    bg = "#330303",
+    fg = "#b81f1f"
   },
   dosIniLabel = "@property",
   healthError = {
-    fg = "#b41b1b"
+    fg = "#901616"
   },
   healthSuccess = {
-    fg = "#2fbab6"
+    fg = "#269592"
   },
   healthWarning = {
-    fg = "#ccad15"
+    fg = "#a38a11"
   },
   helpCommand = {
-    bg = "#373737",
-    fg = "#009de6"
+    bg = "#2c2c2c",
+    fg = "#007eb8"
   },
   helpExample = {
     fg = "#5c5c5c"
   },
   htmlH1 = {
     bold = true,
-    fg = "#ba5fe6"
+    fg = "#954cb8"
   },
   htmlH2 = {
     bold = true,
-    fg = "#0077af"
+    fg = "#005f8c"
   },
   illuminatedCurWord = {
     bg = "#040608"
@@ -2947,13 +2947,13 @@ local highlights = {
     bg = "#040608"
   },
   lCursor = {
-    bg = "#a2a2a2",
+    bg = "#828282",
     fg = "#000000"
   },
   qfFileName = {
-    fg = "#009de6"
+    fg = "#007eb8"
   },
   qfLineNr = {
-    fg = "#585858"
+    fg = "#464646"
   }
 }

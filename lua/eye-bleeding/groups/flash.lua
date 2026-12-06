@@ -7,7 +7,7 @@ function M.get(c, opts)
   -- stylua: ignore
   return {
     FlashBackdrop = { fg = c.dark3 },
-    FlashLabel    = { bg = c.magenta2, bold = true, fg = "#868686" },
+    FlashLabel    = { bg = c.magenta2, bold = true, fg = "#6b6b6b" },
   }
 end
 

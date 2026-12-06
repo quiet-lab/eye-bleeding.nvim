@@ -16,7 +16,7 @@ function M.get(c, opts)
     NeoTreeGitUntracked        = { fg = c.magenta },
     NeoTreeNormal              = { fg = c.fg_sidebar, bg = c.bg_sidebar },
     NeoTreeNormalNC            = { fg = c.fg_sidebar, bg = c.bg_sidebar },
-    NeoTreeTabActive           = { fg = "#0077af", bg = c.bg_dark, bold = true },
+    NeoTreeTabActive           = { fg = "#005f8c", bg = c.bg_dark, bold = true },
     NeoTreeTabInactive         = { fg = c.dark3, bg = dark },
     NeoTreeTabSeparatorActive  = { fg = c.blue, bg = c.bg_dark },
     NeoTreeTabSeparatorInactive= { fg = c.bg, bg = dark },

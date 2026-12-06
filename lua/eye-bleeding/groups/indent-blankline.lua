@@ -6,10 +6,10 @@ M.url = "https://github.com/lukas-reineke/indent-blankline.nvim"
 function M.get(c, opts)
   -- stylua: ignore
   return {
-    IndentBlanklineChar        = { fg = "#070707", nocombine = true },
-    IndentBlanklineContextChar = { fg = "#2e2e2e", nocombine = true },
-    IblIndent                  = { fg = "#070707", nocombine = true },
-    IblScope                   = { fg = "#2e2e2e", nocombine = true },
+    IndentBlanklineChar        = { fg = "#060606", nocombine = true },
+    IndentBlanklineContextChar = { fg = "#252525", nocombine = true },
+    IblIndent                  = { fg = "#060606", nocombine = true },
+    IblScope                   = { fg = "#252525", nocombine = true },
   }
 end
 

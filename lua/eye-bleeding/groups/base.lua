@@ -54,7 +54,7 @@ function M.get(c, opts)
     Question                    = { fg = c.blue }, -- |hit-enter| prompt and yes/no questions
     QuickFixLine                = { bg = c.bg_visual, bold = true }, -- Current |quickfix| item in the quickfix window. Combined with |hl-CursorLine| when the cursor is there.
     Search                      = { bg = "#04081b" }, -- Last search pattern highlighting (see 'hlsearch').  Also used for similar items that need to stand out.
-    IncSearch                   = { bg = "#a77c52", fg = c.black }, -- 'incsearch' highlighting; also used for the text replaced with ":s///c"; bg is the @constant color
+    IncSearch                   = { bg = "#866342", fg = c.black }, -- 'incsearch' highlighting; also used for the text replaced with ":s///c"; bg is the @constant color
     CurSearch                   = { bg = "#020d0a" },
     SpecialKey                  = { fg = c.dark3 }, -- Unprintable characters: text displayed differently from what it really is.  But not 'listchars' whitespace. |hl-Whitespace|
     SpellBad                    = { sp = c.error, undercurl = true }, -- Word that is not recognized by the spellchecker. |spell| Combined with the highlighting used otherwise.
@@ -66,7 +66,7 @@ function M.get(c, opts)
     TabLine                     = { bg = c.bg_statusline, fg = c.fg_gutter }, -- tab pages line, not active tab page label
     TabLineFill                 = { bg = opts.transparent and c.none or c.black }, -- tab pages line, where there are no labels
     TabLineSel                  = { fg = c.fg, bg = "#030405" }, -- tab pages line, active tab page label
-    Title                       = { fg = "#0077af", bold = true }, -- titles for output from ":set all", ":autocmd" etc.
+    Title                       = { fg = "#005f8c", bold = true }, -- titles for output from ":set all", ":autocmd" etc.
     Visual                      = { bg = c.bg_visual }, -- Visual mode selection
     VisualNOS                   = { bg = c.bg_visual }, -- Visual mode selection when vim is "Not Owning the Selection".
     WarningMsg                  = { fg = c.warning }, -- warning messages
@@ -75,24 +75,24 @@ function M.get(c, opts)
     WinBar                      = { fg = c.fg_sidebar, bg = "#030405" }, -- window bar
     WinBarNC                    = "StatusLineNC", -- window bar in inactive windows
 
-    Bold                        = { bold = true, fg = "#868686" }, -- (preferred) any bold text
+    Bold                        = { bold = true, fg = "#6b6b6b" }, -- (preferred) any bold text
     Character                   = { fg = c.green }, --  a character constant: 'c', '\n'
     Constant                    = { fg = c.orange }, -- (preferred) any constant
     Debug                       = { fg = c.orange }, --    debugging statements
-    Delimiter                   = { fg = "#868686", bold = true, nocombine = true }, --  character that needs attention
+    Delimiter                   = { fg = "#6b6b6b", bold = true, nocombine = true }, --  character that needs attention
     Error                       = { fg = c.error }, -- (preferred) any erroneous construct
     Function                    = { fg = c.blue, style = opts.styles.functions }, -- function name (also: methods for classes)
     Identifier                  = { fg = c.magenta, style = opts.styles.variables }, -- (preferred) any variable name
     Italic                      = { italic = true, fg = c.fg }, -- (preferred) any italic text
     Keyword                     = { fg = c.cyan, style = opts.styles.keywords }, --  any other keyword
-    Number                      = { fg = "#0077af", bold = true, italic = true }, -- a number constant: 234, 0xff
+    Number                      = { fg = "#005f8c", bold = true, italic = true }, -- a number constant: 234, 0xff
     Float                       = "Number", -- a floating point constant: 2.3e10
-    Operator                    = { fg = "#868686", bold = true, nocombine = true }, -- "sizeof", "+", "*", etc.
+    Operator                    = { fg = "#6b6b6b", bold = true, nocombine = true }, -- "sizeof", "+", "*", etc.
     PreProc                     = { fg = c.cyan }, -- (preferred) generic Preprocessor
     Special                     = { fg = c.blue1 }, -- (preferred) any special symbol
     Statement                   = { fg = c.magenta }, -- (preferred) any statement
     String                      = { fg = c.green }, --   a string constant: "this is a string"
-    Todo                        = { fg = "#00a7a2", bold = true }, -- (preferred) anything that needs extra attention; mostly the keywords TODO FIXME and XXX
+    Todo                        = { fg = "#008682", bold = true }, -- (preferred) anything that needs extra attention; mostly the keywords TODO FIXME and XXX
     Type                        = { fg = c.yellow }, -- (preferred) int, long, char, etc.
     Underlined                  = { underline = true }, -- (preferred) text that stands out, HTML links
     debugBreakpoint             = { bg = Util.blend_bg(c.info, 0.1), fg = c.info }, -- used for breakpoint colors in terminal-debug
@@ -100,7 +100,7 @@ function M.get(c, opts)
     dosIniLabel                 = "@property",
     helpCommand                 = { bg = c.terminal_black, fg = c.blue },
     htmlH1                      = { fg = c.magenta, bold = true },
-    htmlH2                      = { fg = "#0077af", bold = true },
+    htmlH2                      = { fg = "#005f8c", bold = true },
     qfFileName                  = { fg = c.blue },
     qfLineNr                    = { fg = c.dark5 },
 
